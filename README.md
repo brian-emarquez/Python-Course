@@ -1,2449 +1,575 @@
+<div align="center">
 
-<h2 align="center">Learn Python Programming from Zero to Hero #1 | Building Projects </h2>
+# Curso de Python
 
-<p align="center">
-   </a>
-    <img src="https://img.shields.io/github/languages/top/brian-emarquez/Python-Course?color=yellow">
-  </a>
-  <a href="https://github.com/brian-emarquez/Python-Course/stargazers">
-    <img src="https://img.shields.io/github/stars/brian-emarquez/Python-Course.svg?style=flat" alt="Stars">
-  </a>
-  <a href="https://github.com/brian-emarquez/Python-Course/network">
-    <img src="https://img.shields.io/github/forks/brian-emarquez/Python-Course.svg?style=flat" alt="Forks">
-  </a>
-    <img src="https://img.shields.io/github/v/tag/brian-emarquez/Python-Course?color=red&label=Version&logo=python">
-  </a>
-  </a>
-    <img src="https://img.shields.io/github/languages/code-size/brian-emarquez/Python-Course">
-  </a>
-  </a>
-    <img src="https://img.shields.io/github/downloads/brian-emarquez/Python-Course/total?color=green">
-  </a>
-   </a>
-   <a href="https://github.com/brian-emarquez/Python-Course/network">
-    <img src="https://img.shields.io/badge/Plataform-Windows-blue">
-  </a><br>
- 
-  <img src="https://img.shields.io/github/last-commit/brian-emarquez/Python-Course?color=yellow&style=for-the-badge">
-  <img src="https://img.shields.io/github/languages/count/brian-emarquez/Python-Course?style=for-the-badge">
-  
-</p>
-  
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/python-logo.gif" />
-      <h4 align="center"> Pythonista or Pythoneer </h4>
-    </td>
-  </tr>
-</table>
+**Aprende Python desde cero con ejemplos, ejercicios y proyectos**
 
+![Lenguaje principal](https://img.shields.io/github/languages/top/brian-emarquez/Python-Course?color=yellow)
+[![Estrellas](https://img.shields.io/github/stars/brian-emarquez/Python-Course?style=flat)](https://github.com/brian-emarquez/Python-Course)
+[![Forks](https://img.shields.io/github/forks/brian-emarquez/Python-Course?style=flat)](https://github.com/brian-emarquez/Python-Course/network/members)
+![Último commit](https://img.shields.io/github/last-commit/brian-emarquez/Python-Course)
+[![Licencia: MIT](https://img.shields.io/badge/licencia-MIT-green)](./LICENCE)
 
-## HackerRank Python Certificate
+<img src="./Images/python-logo.gif" alt="Logo de Python">
 
-<a href="Skills%20Certification/PythonBasic.png">
-      <img src="Skills Certification/Badges/python_basic_skill.png" alt="Python (Basic) Certificate"/>
+</div>
 
-<a href="Skills%20Certification/Badges/python_5_star.png">
-      <img src="Skills Certification/Badges/python_5_star.png" alt="Python (Basic) Certificate"/>
-</a>
+Este repositorio reúne el material con el que he ido aprendiendo Python: desde variables y bucles hasta interfaces gráficas, bases de datos y automatización. Cada carpeta es un tema independiente, así que puedes seguir el orden propuesto o ir directamente a lo que necesites.
 
+## Contenido
 
-## Tabla de contenidos
+- [Empezar](#empezar)
+- [Temario](#temario)
+  - [Fundamentos](#fundamentos)
+  - [Colecciones](#colecciones)
+  - [Funciones y módulos](#funciones-y-módulos)
+  - [Programación orientada a objetos](#programación-orientada-a-objetos)
+  - [Errores, pruebas y validación](#errores-pruebas-y-validación)
+  - [Archivos y bases de datos](#archivos-y-bases-de-datos)
+  - [Ejercicios](#ejercicios)
+- [Proyectos y automatización](#proyectos-y-automatización)
+- [Tkinter](#tkinter)
+- [Qt Designer](#qt-designer)
+- [Temas avanzados](#temas-avanzados)
+- [Guías rápidas](#guías-rápidas)
+- [Otros cursos](#otros-cursos)
+- [Libros recomendados](#libros-recomendados)
+- [Certificados](#certificados)
+- [Créditos](#créditos)
+- [Apoya el proyecto](#apoya-el-proyecto)
+- [Licencia](#licencia)
 
- Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  003   |:heavy_check_mark: | [Creador](#Creador)  | :hourglass: |<img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [ Atras](https://github.com/brian-emarquez) |  
-|  005   |:heavy_check_mark: | [Ejemplos](#Ejemplos)  | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  006   |:heavy_check_mark: | [Comandos](#Comandos) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  007   |:heavy_check_mark: | [Variables](#Variables ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  008   |:heavy_check_mark: | [Tuplas](#Tuplas ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  009   |:heavy_check_mark: | [Instalación](#Instalación)  | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  010   |:heavy_check_mark: | [Ramas](#Ramas)  | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  011   |:heavy_check_mark: | [POO Programación orientada a objetos](#POO-Programación-orientada-a-objetos)  | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  012   |:heavy_check_mark: | [Install Jupyter Notebook](#Install-Jupyter-Notebook) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  013   |:heavy_check_mark: | [Anaconda](#Anaconda) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  014   |:heavy_check_mark: | [Buenas Practicas En Commits De Git](#Buenas-Practicas-En-Commits-De-Git) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  015  |:heavy_check_mark: | [Build A Foreign Language Flashcard App](#Build-A-Foreign-Language-Flashcard-App) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  016   |:heavy_check_mark: | [Archivos Externos I](#Archivos-Externos-I)| :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  017   |:heavy_check_mark: | [Archivos Externos II](#Archivos-Externos-II)| :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  018   |:heavy_check_mark: | [BBDD](#BBDD) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  019   |:heavy_check_mark: | [A I Programming with Python](#A-I-Programming-with-Python) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  020  |:heavy_check_mark: | [Bucles](#Bucles) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  021  |:heavy_check_mark: | [Cadenas](#Cadenas) | :hourglass: |  <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">| 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  022  |:heavy_check_mark: | [Christmas Tree](#Christmas-tree) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  023  |:heavy_check_mark: | [Colas](#colas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  024  |:heavy_check_mark: | [Condicionales](#Condicionales) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  025  |:heavy_check_mark: | [Conjuntos](#Conjuntos) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  026  |:heavy_check_mark: | [Datos por teclado](#Datos-por-teclado) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  027  |:heavy_check_mark: | [Decoradores](#Decoradores) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  028  |:heavy_check_mark: | [Diccionarios](#Diccionarios) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  029  |:heavy_check_mark: | [Documentacion y Pruebas](#Documentacion-y-Pruebas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> |💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  030  |:heavy_check_mark: | [Email](#Email) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | - |  [  Atras](https://github.com/brian-emarquez) | 
-|  031  |:heavy_check_mark: | [Errores y Excepciones](#Errores-y-Excepciones) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  032  |:heavy_check_mark: | [Estructura General](#Estructura-General) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  033  |:heavy_check_mark: | [Excepciones](#Excepciones) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  034  |:heavy_check_mark: | [Estructura General](#Estructura-General) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  035  |:heavy_check_mark: | [Funciones Establecidas](#Funciones-Establecidas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [ Atras](https://github.com/brian-emarquez) |  
-|  036  |:heavy_check_mark: | [Funciones](#Funciones) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [ Atras](https://github.com/brian-emarquez) |  
-|  037  |:heavy_check_mark: | [Git](#Git) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  038  |:heavy_check_mark: | [Generadores](#Generadores) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  039  |:heavy_check_mark: | [Generacion Ejecutables](#Generacion-Ejecutables) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  040  |:heavy_check_mark: | [Geographic Map of Peru](#Geographic-Map-of-Peru) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  041  |:heavy_check_mark: | [Geographical plottings](#Geographical-plottings) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |  
-|  042  |:heavy_check_mark: | [Guardado Permanenete](#Guardado-Permanenete) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  043  |:heavy_check_mark: | [Interfas Grafica](#Interfas-Grafica) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  044  |:heavy_check_mark: | [Listas](#Listas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  045  |:heavy_check_mark: | [Metodos de Cadenas](#Metodos-de-Cadenas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  046  |:heavy_check_mark: | [Modulos Usabiidad](#Modulos-Usabiidad) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  047  |:heavy_check_mark: | [Modulos](#Modulos) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  048  |:heavy_check_mark: | [POO](#POO) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  049  |:heavy_check_mark: | [Paquetes](#Paquetes) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  050  |:heavy_check_mark: | [Paquetes Distribuibles](#Paquetes-Distribuibles) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  051  |:heavy_check_mark: | [Simulando Pilas](#Simulando-Pilas) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  052  |:heavy_check_mark: | [Plotly and cufflinks](#Plotly-and-cufflinks) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  053  |:heavy_check_mark: | [Practica Guiada ](#Practica-Guiada ) | :hourglass: |<img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  054  |:heavy_check_mark: | [Proyect Dictionary](#Proyect-Dictionary ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  055  |:heavy_check_mark: | [Proyect Game hangmen](#Proyect-Game-hangmen ) | :hourglass: |<img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  056  |:heavy_check_mark: | [Reconocimiento Facial](#Reconocimiento-Facial ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  057  |:heavy_check_mark: | [Robot](#Robot ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  058  |:heavy_check_mark: | [Salida por pantalla](#Salida-por-pantalla ) | :hourglass: |<img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  059  |:heavy_check_mark: | [Screenpet](#Screenpet ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  060  |:heavy_check_mark: | [Serializacion](#Serializacion ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  062  |:heavy_check_mark: | [Sets](#Sets ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾|  [  Atras](https://github.com/brian-emarquez) |
-|  062  |:heavy_check_mark: | [Strings](#Strings ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  063  |:heavy_check_mark: | [Test SQLServer](#Test-SQLServer ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">| 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  064  |:heavy_check_mark: | [Tipos de datos](#Tipos-de-datos ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px">| 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  065  |:heavy_check_mark: | [ValidacionEmail](#ValidacionEmail ) | :hourglass: | <img src="https://media.giphy.com/media/StdESh75dRFjhQNemF/giphy.gif" width="25px"> | 💾 |  [ Atras](https://github.com/brian-emarquez) |
+## Empezar
 
-## Pyhotn QT Designer
+### Requisitos
 
- Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  066   |:heavy_check_mark: | [QT Designer](#QT-Designer) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  067  |:heavy_check_mark: | [QT-Formulario](#QT-Formulario ) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  068  |:heavy_check_mark: | [QT-Formulario](#QT-Formulario ) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  069  |:heavy_check_mark: | [QT-PySide](#QT-PySide ) | :hourglass: | ✅ |💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  070  |:heavy_check_mark: | [QT-RegisterUI](#QT-RegisterUI ) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  071  |:heavy_check_mark: | [QT-RenderTimeCalculator](#QT-RenderTimeCalculator ) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) |
-|  072  |:heavy_check_mark: | [QT-Toogle Menu](#QT-Toogle-Menu ) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) |
+- [Python 3](https://www.python.org/downloads/)
+- [Git](https://git-scm.com/downloads)
+- Un editor, como [Visual Studio Code](https://code.visualstudio.com/) o [PyCharm](https://www.jetbrains.com/es-es/pycharm/)
 
-## Pyhotn Tkinter
+El curso está hecho en Windows. La mayoría de los ejemplos también funciona en Linux y macOS, salvo los que usan programas de Windows, como Outlook.
 
- Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  073   |:heavy_check_mark: | [Interface Grafica TKINTER](#Interface-Grafica-TKINTER) | :hourglass: | ✅ | 💾 |  [  Atras](https://github.com/brian-emarquez) | 
-|  074   |:heavy_check_mark: | [Pyhton Tkinter Add ZipCode](#Pyhton-Tkinter-Add-ZipCode)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  074   |:heavy_check_mark: | [Pyhton Tkinter Get Height and Width](#Pyhton-Tkinter-Get-Height-and-Width)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  075   |:heavy_check_mark: | [Python TKinter Build An MP3 Player](#Python-TKinter-Build-An-MP3-Player)  | :hourglass:     | ✅ | 💾 | [  Atras ](https://github.com/brian-emarquez) | 
-|  076   |:heavy_check_mark: | [Python TKinter Button Bitmaps](#Python-TKinter-Button-Bitmaps)  | :hourglass:     | ✅ | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  077   |:heavy_check_mark: | [Python TKinter Changing The Mouse Cursor](#Python-TKinter-Changing-The-Mouse-Cursor)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  078   |:heavy_check_mark: | [Python TKinter How To Ring The System Bell](#Python-TKinter-How-To-Ring-The-System-Bell)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  079   |:heavy_check_mark: | [Python TKinter Using Entry Boxes On Canvas](#Python-TKinter-Using-Entry-Boxes-On-Canvas)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  100   |:heavy_check_mark: | [Python TKinter Using config to update widget](#Python-TKinter-Using-config-to-pdate-widget)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  101   |:heavy_check_mark: | [Python Tkinter Add Images to Text Box](#Python-Tkinter-Add-Images-to-Text-Box)  | :hourglass:     | ✅ | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  102   |:heavy_check_mark: | [Python Tkinter Add Input Boxes For Our CRM Tool](#Python-Tkinter-Add-Input-Boxes-For-Our-CRM-Tool)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  103   |:heavy_check_mark: | [Python Tkinter Add Scrollbars to List Boxes](#Python-Tkinter-Add-Scrollbars-to-List-Boxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  104   |:heavy_check_mark: | [Python Tkinter Adding Frames](#Python-Tkinter-Adding-Frames)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  105   |:heavy_check_mark: | [Python Tkinter Adding Full Screen ScrollBar](#Python-Tkinter-Adding-Full-Screen-ScrollBar)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  106   |:heavy_check_mark: | [Python Tkinter Adding a Status Bar](#Python-Tkinter-Adding-a-Status-Bar)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  107   |:heavy_check_mark: | [Python Tkinter All List](#Python-Tkinter-All-List)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  108   |:heavy_check_mark: | [Python Tkinter Ballon Text Tools](#Python-Tkinter-Ballon-Text-Tools)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  109   |:heavy_check_mark: | [Python Tkinter Basic Search and Autofill](#Python-Tkinter-Basic-Search-and-Autofills)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  110   |:heavy_check_mark: | [Python Tkinter Binding Dropdown Menus and Combo Boxes](#Python-Tkinter-Binding-Dropdown-Menus-and-Combo-Boxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  111   |:heavy_check_mark: | [Python Tkinter Bitcoin Price Web Scraper With BeautifulSoup](#Python-Tkinter-Bitcoin-Price-Web-Scraper-With-BeautifulSoup)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  112   |:heavy_check_mark: | [Build A Foreign Language Flashcard App](#Build-A-Foreign-Language-Flashcard-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  123   |:heavy_check_mark: | [Python Tkinter Build A text Editor](#Python-Tkinter-Build-A-text-Editor)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  124   |:heavy_check_mark: | [Python Tkinter Build a Paint APP](#Python-Tkinter-Build-a-Paint-APP)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  125   |:heavy_check_mark: | [Python Tkinter Build an Imagen Viewer](#Python-Tkinter-Build-an-Imagen-Viewer)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  126   |:heavy_check_mark: | [Python Tkinter Building out Database](#Python-Tkinter-Building-out-Database)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  127   |:heavy_check_mark: | [Python Tkinter Button Mouse on Hover Popup Message](#Python-Tkinter-Button-Mouse-on-Hover-Popup-Message)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  128   |:heavy_check_mark: | [Python Tkinter Change Colors Weather App](#Python-Tkinter-Change-Colors-Weather-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  129   |:heavy_check_mark: | [Python Tkinter Checkboxes](#Python-Tkinter-Checkboxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  130   |:heavy_check_mark: | [Python Tkinter Classes](#Python-Tkinter-Classes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  131   |:heavy_check_mark: | [Python Tkinter Color Changing Number Guessing Game](#Python-Tkinter-Color-Changing-Number-Guessing-Game)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  132   |:heavy_check_mark: | [Python Tkinter Color Picker](#Python-Tkinter-Color-Picker)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  133   |:heavy_check_mark: | [Python Tkinter Create CRM database Tool](#Python-Tkinter-Create-CRM-database-Tool)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  134   |:heavy_check_mark: | [Python Tkinter Create New Windows](#Python-Tkinter-Create-New-Windows)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  135   |:heavy_check_mark: | [Python Tkinter Create Tab in Your GUI](#Python-Tkinter-Create-Tab-in-Your-GUI)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  136   |:heavy_check_mark: | [Python Tkinter Create a Data Picker Calendar](#Python-Tkinter-Create-a-Data-Picker-Calendar)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  137   |:heavy_check_mark: | [Python Tkinter Create a Database and Table CRM](#Python-Tkinter-Create-a-Database-and-Table-CRM)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  138   |:heavy_check_mark: | [Python Tkinter Creating Buttons](#Python-Tkinter-Creating-Buttons)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  139   |:heavy_check_mark: | [Python Tkinter Creating Input fields ](#Python-Tkinter-Creating-Input-fields )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  140   |:heavy_check_mark: | [Python Tkinter Creating Multiple Entry Boxes Automatically ](#Python-Tkinter-Creating-Multiple-Entry-Boxes-Automatically )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  141   |:heavy_check_mark: | [Python-Tkinter-Custom-Message-Box-Popups](#Python-Tkinter-Custom-Message-Box-Popups )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  142   |:heavy_check_mark: | [Python Tkinter Dates and 2020 Countdown App ](#Python-Tkinter-Dates-and-2020-Countdown-App )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  143   |:heavy_check_mark: | [Python Tkinter Delete Frame Children Widgets ](#Python-Tkinter-Delete-Frame-Children-Widgets )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  144   |:heavy_check_mark: | [Python Tkinter Delete Frame Children Widgets ](#Python-Tkinter-Delete-Frame-Children-Widgets )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) |
-|  145   |:heavy_check_mark: | [Python Tkinter Delete a Record](#Python-Tkinter-Delete-a-Record)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  146   |:heavy_check_mark: | [Python Tkinter Dependent Drop Downs and List Boxes](#Python-Tkinter-Dependent-Drop-Downs-and-List-Boxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  147   |:heavy_check_mark: | [Python Tkinter Dont Packon the same Line](#Python-Tkinter-Dont-Packon-the-same-Line)  | :hourglass:     | ✅ | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  148   |:heavy_check_mark: | [Python Tkinter Drag and Drop Images With the Mouse](#Python-Tkinter-Drag-and-Drop-Images-With-the-Mouse)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  149   |:heavy_check_mark: | [Python Tkinter Drag and Drop Images With the Mouse](#Python-Tkinter-Drag-and-Drop-Images-With-the-Mouse)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  150   |:heavy_check_mark: | [Python Tkinter Drop Box Database Search CRM](#Python-Tkinter-Drop-Box-Database-Search-CRM)  | :hourglass:     | ✅ | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  151   |:heavy_check_mark: | [Python Tkinter Dropdown Menus](#Python-Tkinter-Dropdown-Menus)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  152   |:heavy_check_mark: | [Python Tkinter Dybamically Resize Buttons when Resizing a Window](#Python-Tkinter-Dybamically-Resize-Buttons-when-Resizing-a-Windows)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  153   |:heavy_check_mark: | [Python Tkinter Dynamically Resize Background Images](#Python-Tkinter-Dynamically-Resize-Background-Images)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  154   |:heavy_check_mark: | [Python Tkinter Export CRM Database to Excel File](#Python-Tkinter-Export-CRM-Database-to-Excel-File)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  155   |:heavy_check_mark: | [Python Tkinter How Draw Lines and Shapes with Canvas](#Python-Tkinter-How-Draw-Lines-and-Shapes-with-Canvas)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  156   |:heavy_check_mark: | [Python Tkinter How To Animate Widgets](#Python-Tkinter-How-To-Animate-Widgets)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  157   |:heavy_check_mark: | [Python Tkinter How To Define Custom Fonts](Python-Tkinter-How-To-Define-Custom-Fonts)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  158   |:heavy_check_mark: | [Python Tkinter How To Dynamically Resize Button Text](#Python-Tkinter-How-To-Dynamically-Resize-Button-Text)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  159   |:heavy_check_mark: | [Python Tkinter How To Read A PDF File](#Python-Tkinter-How-To-Read-A-PDF-ile)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  160   |:heavy_check_mark: | [Python Tkinter How To Resize Your App With The Sizegrip Widget](#Python-Tkinter-How-To-Resize-Your-App-With-The-Sizegrip-Widget)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  161   |:heavy_check_mark: | [Python Tkinter How To Risize Entry Box heigh](#Python-Tkinter-How-To-Risize-Entry-Box-heigh)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  162   |:heavy_check_mark: | [Python Tkinter How To Use HTML In Your Tkinter App](#Python-Tkinter-How-To-Use-HTML-In-Your-Tkinter-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  163   |:heavy_check_mark: | [Python Tkinter How To Use Images as Backgrounds](#Python-Tkinter-How-To-Use-Images-as-Backgrounds)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  164   |:heavy_check_mark: | [Python Tkinter How To Use The Message Widget For Blocks of Text](#Python-Tkinter-How-To-Use-he-Message-Widget-For-Blocks-of-Texts)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  165   |:heavy_check_mark: | [Python Tkinter How To add Excel Spreadsheet columns to listbox](#Python-Tkinter-How-To-add-Excel-Spreadsheet-columns-to-listbox)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  166   |:heavy_check_mark: | [Python Tkinter How To ser Tab Order and Focus](#Python-Tkinter-How-To-ser-Tab-Order-and-Focus)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  167   |:heavy_check_mark: | [Python Tkinter How Validate an Entry Widget Integer](#Python-Tkinter-How-Validate-an-Entry-Widget-Integer)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  168   |:heavy_check_mark: | [Python Tkinter How to Center Windows on the Screen](#Python-Tkinter-How-to-Center-Windows-on-the-Screen)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  169   |:heavy_check_mark: | [Python Tkinter How to Open External Programns](#Python-Tkinter-How-to-Open-External-Programns)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  170   |:heavy_check_mark: | [Python Tkinter How to Reset a Spinbox with Tkinter](#Python-Tkinter-How-to-Reset-a-Spinbox-with-Tkinter)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  171   |:heavy_check_mark: | [Python Tkinter How to Resize Images](#Python-Tkinter-How-to-Resize-Images)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  172   |:heavy_check_mark: | [Python Tkinter How to Resize a Window Dynamically](#Python-Tkinter-How-to-Resize-a-Window-Dynamically)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  173   |:heavy_check_mark: | [Python Tkinter How to Unlock the Hidden Keys of f a Widget](#Python-Tkinter-How-to-Unlock-the-Hidden-Keys-of-f-a-Widget)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  174   |:heavy_check_mark: | [Python Tkinter Image Buttons and Rounded Buttons](#Python-Tkinter-Image-Buttons-and-Rounded-Buttons)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  175   |:heavy_check_mark: | [Python Tkinter Keyboard Event Binding](#Python-Tkinter-Keyboard-Event-Bindings)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  176   |:heavy_check_mark: | [Python Tkinter List Boxes](#Python-Tkinter-List-Boxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  177   |:heavy_check_mark: | [Python Tkinter Lookup Customer By Last Name CRM](#Python-Tkinter-Lookup-Customer-By-Last-Name-CRM)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  178   |:heavy_check_mark: | [Python Tkinter Lookup all CustomersCRM](#Python-Tkinter-Lookup-all-CustomersCRM)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  179   |:heavy_check_mark: | [Python Tkinter MariaDB](#Python-Tkinter-MariaDB)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  180   |:heavy_check_mark: | [Python Tkinter Matplolib Charts](#Python-Tkinter-Matplolib-Charts)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  181   |:heavy_check_mark: | [Python Tkinter Menu Bars](#Python-Tkinter-Menu-Bars)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  182   |:heavy_check_mark: | [Python Tkinter Message Boxes](#Python-Tkinter-Message-Boxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  183   |:heavy_check_mark: | [Python Tkinter Mouse On Hover Image Animation](#Python-Tkinter-Mouse-On-Hover-Image-Animation)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  184   |:heavy_check_mark: | [Python Tkinter Move Canvas shapes with Arrow Keys](#Python-Tkinter-Move-Canvas-shapes-with-Arrow-Keys)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  185   |:heavy_check_mark: | [Python Tkinter Multiple CRM search Results](#Python-Tkinter-Multiple-CRM-search-Results)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  186   |:heavy_check_mark: | [Python Tkinter On Off Button Switch](#Python-Tkinter-On-Off-Button-Switch)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  187   |:heavy_check_mark: | [Python Tkinter Open Excell Spreadsheet](#Python-Tkinter-Open-Excell-Spreadsheet)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  188   |:heavy_check_mark: | [Python Tkinter Open Files Dialog Box](#Python-Tkinter-Open-Files-Dialog-Box)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  189   |:heavy_check_mark: | [Python Tkinter Overwrite Grid Labels](#Python-Tkinter-Overwrite-Grid-Labels)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  190   |:heavy_check_mark: | [Python Tkinter Paned Windows ](#Python-Tkinter-Paned-Windows)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  191   |:heavy_check_mark: | [Python Tkinter Positioning ](#Python-Tkinter-Positioning )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  192   |:heavy_check_mark: | [Python Tkinter Progress Bars](#Python-Tkinter-Progress-Bars)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  193   |:heavy_check_mark: | [Python Tkinter Radio Butttons](#Python-Tkinter-Radio-Butttons)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  194   |:heavy_check_mark: | [Python Tkinter Random Winner Generador](#Python-Tkinter-Random-Winner-Generador)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  195   |:heavy_check_mark: | [Python Tkinter Read and Write to Text Files](#Python-Tkinter-Read-and-Write-to-Text-Files)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  196   |:heavy_check_mark: | [Python Tkinter Remove Labels](#ython-Tkinter-Remove-Labels)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  197   |:heavy_check_mark: | [Python Tkinter Right Click Menu Popups](#Python-Tkinter-Right-Click-Menu-Popups)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  198   |:heavy_check_mark: | [Python Tkinter Rock Paper Scissors Game ](#Python-Tkinter-Rock-Paper-Scissors-Game )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  199   |:heavy_check_mark: | [Python Tkinter Save To Dat File Instead of Databases](#Python-Tkinter-Save-To-Dat-File-Instead-of-Databases)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  200   |:heavy_check_mark: | [Python Tkinter Secret Label Copying Hach](#Python-Tkinter-Secret-Label-Copying-Hach)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  201   |:heavy_check_mark: | [Python Tkinter Sliders](#Python-Tkinter-Sliders)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  202   |:heavy_check_mark: | [Python Tkinter Sounds and Music](#Python-Tkinter-Sounds-and-Music)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  203   |:heavy_check_mark: | [Python Tkinter Spinboxes](#Python-Tkinter-Spinboxes)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  204   |:heavy_check_mark: | [Python Tkinter Standalone EXE Executable ](#Python-Tkinter-Standalone-EXE-Executable)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  205   |:heavy_check_mark: | [Python Tkinter Text Box](#Python-Tkinter-Text-Box )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  206   |:heavy_check_mark: | [Python Tkinter Threading](#Python-Tkinter-Threading)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  207   |:heavy_check_mark: | [Python Tkinter Tic Tac Toe Game](#Python-Tkinter-Tic-Tac-Toe-Game)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  208   |:heavy_check_mark: | [Python Tkinter Tile Matching Game ](#Python-Tkinter-Tile-Matching-Game )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  209   |:heavy_check_mark: | [Python Tkinter Timers and Clocks ](#Python-Tkinter-Timers-and-Clocks )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  210   |:heavy_check_mark: | [Python Tkinter Transparent Windows](#Python-Tkinter-Transparent-Windows)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  211   |:heavy_check_mark: | [Python Tkinter Treeview](#Python-Tkinter-Treeview)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  213   |:heavy_check_mark: | [Python Tkinter Undo and Redo Text Button ](#Python-Tkinter-Undo-and-Redo-Text-Button )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  214   |:heavy_check_mark: | [Python Tkinter Unicode Character & Special Characters](#Python-Tkinter-Unicode-Character-&-Special-Characters)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  215   |:heavy_check_mark: | [Python ](#Python-Tkinter-Unicode-Character-&-Special-Characters)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  216   |:heavy_check_mark: | [Python Tkinter Unicode Character & Special Characters](#Python-Tkinter-Unicode-Character-&-Special-Characters)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  217   |:heavy_check_mark: | [Python Tkinter Update MariaDb records](#Python-Tkinter-Update-MariaDb-records)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  218   |:heavy_check_mark: | [Python Tkinter Update a Record](#Python-Tkinter-Update-a-Record)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  219   |:heavy_check_mark: | [Python Tkinter Using Config to update](#Python-Tkinter-Using-Config-to-update)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  220   |:heavy_check_mark: | [Python Tkinter Using Database](#Python-Tkinter-Using-Database)  | :hourglass:     | ✅ | 💾 | [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  221   |:heavy_check_mark: | [Python Tkinter Using Excel Spreadsheets](#PPython-Tkinter-Using-Excel-Spreadsheets)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  222   |:heavy_check_mark: | [Python Tkinter Using Frames with Menus](#[Python-Tkinter-Using-Frames-with-Menus)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  223   |:heavy_check_mark: | [Python Tkinter Using Icons Image](#Python-Tkinter-Using-Icons-Image)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  224   |:heavy_check_mark: | [Python Tkinter Using Other Python Programs in you App](#Python-Tkinter-Using-Other-Python-Programs-in-you-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  225   |:heavy_check_mark: | [Python Tkinter Window Resizer Control Panel](#Python-Tkinter-Window-Resizer-Control-Panel)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  226   |:heavy_check_mark: | [Python Tkinter Word Jumble Game ](#Python-Tkinter-Word-Jumble-Game )  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  227   |:heavy_check_mark: | [Python Tkinter how To Create a Splash Screen](#Python-Tkinter-how-To-Create-a-Splash-Screen)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  228   |:heavy_check_mark: | [Python Tkinter one SIded Widget Padding](#Python-Tkinter-one-SIded-Widget-Padding)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  229   |:heavy_check_mark: | [Python tkinter How to Disable or Delete a Menu item](#Python-tkinter-How-to-Disable-or-Delete-a-Menu-item)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  230   |:heavy_check_mark: | [Build A Wikipedia Search App](#Build-A-Wikipedia-Search-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  231   |:heavy_check_mark: | [Build A Strong Password Generator App](#Build-A-Strong-Password-Generator-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  232   |:heavy_check_mark: | [Python Tkinter Build A Currency Converter App](#Python-Tkinter-Build-A-Currency-Converter-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  233   |:heavy_check_mark: | [ Add Functionality To Treeview CRM App](#Add-Functionality-To-Treeview-CRM-App)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
+### Instalación
 
+```powershell
+git clone https://github.com/brian-emarquez/Python-Course.git
+cd Python-Course
 
----
+# Crear y activar un entorno virtual
+python -m venv .venv
+.venv\Scripts\activate
+```
 
-## Python Advance
+En Linux o macOS, el entorno se activa con `source .venv/bin/activate`.
 
- Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- |
-|  B1   |:heavy_check_mark: | [ Easy recognition](#Easy-recognition)  | :hourglass:     | ✅ | 💾 | [  Atras](https://github.com/brian-emarquez) | 
-|  B2   |:heavy_check_mark: | [Keylogger](#Keylogger) | :hourglass: | ✅ | 💾 |  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
+### Ejecutar un ejemplo
 
+```powershell
+python "Dado/dicestimulator.py"
+```
 
----
+Las comillas son necesarias cuando el nombre de la carpeta tiene espacios. Algunos ejemplos cargan imágenes, iconos o bases de datos con rutas relativas: si aparece un error de archivo no encontrado, entra primero en la carpeta del ejemplo y ejecútalo desde ahí.
 
-## Extra
+### Librerías
 
- Numeration   | Check  |    Topic      |   Quantization   |    Edit Gitpot    |    Downloads    |  link  |
-| ------------ |--------|-------------- |----------------- |------------------ |---------------- |-------- | 
-|  A    |:heavy_check_mark: | [A I Programming with Python](#A-I-Programming-with-Python)| :hourglass: | ✅ | 💾|  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  B    |:heavy_check_mark: | [Python Django](#Python-Django)| :hourglass: | ✅ | 💾|  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  C    |:heavy_check_mark: | [Python-Kivy](#Pytho-Kivy)| :hourglass: | ✅ | 💾|  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  D    |:heavy_check_mark: | [Play List Spotify](#Spotify) | :hourglass: | ✅ | 💾 |  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
-|  E    |:heavy_check_mark: | [Book](#book)| :hourglass: | ✅ | 💾|  [ ⬅️ Atras](https://github.com/brian-emarquez) | 
+Los temas básicos no necesitan instalar nada. Para el resto, instala solo lo que uses:
 
----
+| Para qué | Comando |
+|---|---|
+| Imágenes en Tkinter | `pip install pillow` |
+| Calendario, HTML y PDF en Tkinter | `pip install tkcalendar tkhtmlview PyPDF2` |
+| Audio y reproductor MP3 | `pip install pygame mutagen` |
+| Excel y análisis de datos | `pip install openpyxl pandas numpy matplotlib` |
+| MySQL | `pip install mysql-connector-python` |
+| MariaDB | `pip install mariadb` |
+| SQL Server | `pip install pyodbc` |
+| Web y APIs | `pip install requests beautifulsoup4 wikipedia` |
+| Interfaces Qt | `pip install PyQt5 PySide2` ([ver nota](#qt-designer)) |
+| Visión por computadora | `pip install opencv-contrib-python imutils` |
+| Gráficos interactivos | `pip install plotly cufflinks` |
+| Automatización | `pip install psutil schedule pywhatkit twilio pywin32` |
+| Descarga de videos | `pip install yt-dlp` |
 
-<table>
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/hero.jpg" />
-    </td>
-  </tr>
-</table>
+## Temario
 
----
+### Fundamentos
 
-### Ejemplos
+| Tema | Contenido |
+|---|---|
+| [Python Essentials](./Python%20Essentials) | Repaso completo de lo básico: variables, bucles, listas, funciones y POO |
+| [Variables](./Variables) | Declaración y uso de variables |
+| [Tipos de datos](./Tipos%20de%20datos) | Números, texto y booleanos |
+| Entrada por teclado: [Datos](./Datos%20por%20teclado) · [Ingreso](./Ingreso%20por%20Teclado) | Lectura de datos con `input()` |
+| Salida por pantalla: [Salida](./Salida%20por%20pantalla) · [Salidas](./Salidas) | Uso de `print()` y formato |
+| [Estructura general](./Estructura%20General) | Estructura de un programa en Python |
+| [Condicionales](./Condicionales) | `if`, `elif` y `else` |
+| [Bucles](./Bucles) | `for` y `while` |
+| Cadenas: [Cadenas](./Cadenas) · [Strings](./Strings) · [Métodos](./Metodos%20de%20Cadenas) | Texto y sus métodos |
+
+### Colecciones
+
+| Tema | Contenido |
+|---|---|
+| [Listas](./Listas) | Creación, recorrido y métodos |
+| [Tuplas](./Tuplas) | Colecciones inmutables |
+| Conjuntos: [Conjuntos](./Conjuntos) · [Sets](./Sets) | Colecciones sin elementos repetidos |
+| Diccionarios: [Diccionarios](./Diccionarios) · [Ejemplo simple](./Diccionario%20Simple) | Pares clave-valor |
+| [Pilas](./Pilas) | Simulación de pilas (LIFO) |
+| [Colas](./Colas) | Simulación de colas (FIFO) |
+
+### Funciones y módulos
+
+| Tema | Contenido |
+|---|---|
+| [Funciones](./Funciones) | Definición, parámetros y retorno |
+| [Funciones integradas](./Funciones%20Integradas) | Funciones incluidas en Python |
+| Funciones lambda: [Parte 1](./Funciones%20Lambda) · [Parte 2](./Lambda) | Funciones anónimas ([explicación](#funciones-lambda)) |
+| [filter()](./Funcion%20Filter) | Filtrado de colecciones |
+| [map()](./Funcion%20Map) | Transformación de colecciones |
+| Decoradores: [I](./Decoradores%20I) · [II](./Decoradores%20II) | Ampliar funciones sin modificarlas |
+| [Generadores](./Generadores) | Uso de `yield` |
+| Módulos: [Módulos](./Modulos) · [Usabilidad](./Modulos%20Usabiidad) | Organización y reutilización de código |
+| Paquetes: [Paquetes](./Paquetes) · [Distribuibles](./Paquetes_Distribuibles) | Creación y distribución de paquetes |
+
+#### Funciones lambda
+
+Una función lambda es una función pequeña y anónima. Se escribe en una sola línea, acepta cualquier número de argumentos y contiene una única expresión, cuyo resultado devuelve.
 
 ```python
-print("Hello, World!")
-```
-
-```js
->>> 2 + 3
-5
-```
----
-## Comandos
-
-_Verifica la versión de Python_
-
-```
-python --version
-```
-_Actualizar Git_
-```
-git update
-```
-
-_Actualiza el  PIP de Python_
-
-```
-python -m pip install --upgrade pip
-```
-
-_Creacion de un Instalador_
-
-```
-pip install pyinstaller
-```
-
-_Creacion de un .exe_
-
-```
-pyinstaller --windowed nombreArchivo.py
-```
-
-_Creacion de un .exe - un solo archivo_
-
-```
-pyinstaller --windowed --onefile nombreArchivo.py
-```
-
-_Listado de Modulos instalados en Python_
-
-```
-pip list 
-```
-
-_Desinstalar Modulos_
-
-```
-pip uninstall nombreModulo
-```
-
-_Conector Base de datos - SQL SERVER_
-
-```
-pip install pyodbc
-```
-
-_Conector Base de datos - MariaDB_
-
-```
-pip3 install mariadb
-```
-
-_Conector Base de datos - Mysql_
-
-```
-pip install mysql-connector
-```
-```
-pip install mysql-connector-python
-```
-```
-pip install mysql-connector-python-rf
-```
-
-_Instalar Pillow_
-
-```
-pip install pillow
-```
-
-_Instalar Requests_
-
-```
-pip install requests
-```
-
-_Instalar Numpy_
-
-```
-pip install numpy
-```
-
-_Instalar Matplotlib_
+# Función normal
+def suma(x, y):
+    return x + y
 
-```
-pip install matplotlib
-```
-
-_Instalar tkcalendar_
-
-```
-pip install tkcalendar
-```
-_Instalar Pyttsx3_
-
-```
-pip install pyttsx3
-```
-_Instalar Pip Riview_
-
-```
-pip install pip-review
-```
-
-_Actualizar todos lo Paquetes_
-
-```
-pip-review --local --interactive
-```
-
-_Instalar Pygame_
-
-```
-pip install pygame
-```
-
-_Instalar Openpyxl_
-
-```
-pip install openpyxl
-```
-
-_Instalar Pandas_
-
-```
-pip install pandas
-```
-
-_Instalar xlrd_
-
-```
-pip install xlrd
-```
-
-_Instalar Jupyter_
-
-```
-pip install jupyter
-```
-
-_Instalar Freeze_
-
-```
-pip install freeze
-```
-
-_Instalar pyqt5_
-
-```
-pip install pyqt5
-```
-
-_Instalar pyside2_
-
-```
-pip install pyside2
-```
+# La misma función como lambda
+suma_lambda = lambda x, y: x + y
 
-_Instalar PyPDF2_
-
-```
-pip install PyPDF2
+print(suma_lambda(2, 3))  # 5
 ```
 
-_Instalar pytimeparse_
+Su uso más habitual es pasarla como argumento a otra función:
 
-```
-pip install pytimeparse
-```
+```python
+numeros = [1, 2, 3, 4]
 
-_BeautifulSoup_
+pares = list(filter(lambda n: n % 2 == 0, numeros))  # [2, 4]
+dobles = list(map(lambda n: n * 2, numeros))         # [2, 4, 6, 8]
 ```
-pip install beautifulsoup4
-```
 
-_Mysqlclient_
-```
-pip install mysqlclient
-```
+También sirve para transformar una columna de pandas sin escribir un bucle:
 
-_pip install requests_
+```python
+import pandas as pd
 
-```
-pip install requests
+df = pd.DataFrame({"precio": [10, 20, 30]})
+df["con_igv"] = df["precio"].apply(lambda p: p * 1.18)
 ```
-
-_Django_
-
-[https://www.djangoproject.com/download/]
 
-_Kivy_
+### Programación orientada a objetos
 
-```
-python -m pip install kivy
-```
+La programación orientada a objetos (POO) organiza el código en objetos que agrupan datos (atributos) y comportamiento (métodos). Sus cuatro pilares son:
 
-_Wikipedia_
+- **Abstracción:** mostrar solo lo esencial de un objeto.
+- **Encapsulación:** proteger los datos internos.
+- **Herencia:** crear clases a partir de otras.
+- **Polimorfismo:** usar un mismo método con comportamientos distintos.
 
-```
-pip install wikipedia
-```
+Un buen diseño busca además alta **cohesión** (cada clase hace una sola cosa) y bajo **acoplamiento** (las clases dependen poco unas de otras).
 
----
-## Instalación
+<img src="./Images/poo.png" alt="Conceptos de la programación orientada a objetos">
 
-📦 [Install Python](https://www.python.org/) Instalador de Python.<br>
-📦 [Install Anaconda](https://www.anaconda.com/) Intalador de Anaconda.<br> [BLOG](https://www.anaconda.com/blog).<br>
-📦 [Install Visual studio Code](https://code.visualstudio.com/) Intalador de Visual Studio Code
-📦 [Install Pycharm](https://www.jetbrains.com/es-es/pycharm/download/#section=windows) Intalador de Pycharm
+| Tema | Contenido |
+|---|---|
+| POO: [I](./POO) · [II](./POO%202) | Clases, objetos, atributos y métodos |
+| Herencia: [I](./POO%202%20-%20Herencia) · [II](./POO2%20-%20Herencia) | Reutilización de clases |
+| [Polimorfismo](./POO%202%20-%20Polimorfismo) | Un mismo método con distintos comportamientos |
 
+### Errores, pruebas y validación
 
-| Caracteristicas            | Visual Code |   Anaconda   |   
-|----------------------------|:-----------:|:------------:|
-| Codigo Abierto             |      ❌     |      ✔️     |      
-| Multiplataforma            |      ✔️     |      ✔️     |     
-| Soporte                    |      ✔️     |      ✔️     |      
-| Ciencia de datos           |      ❌     |      ✔️     |  
-| Rapidez                    |      ✔️     |      ✔️     |     
+| Tema | Contenido |
+|---|---|
+| Errores y excepciones: [Errores](./Errores%20y%20Excepciones) · [Excepciones](./Excepciones) | `try`, `except`, `finally` y `raise` |
+| Documentación y pruebas: [I](./Documentacion%20y%20Pruebas) · [II](./Documentacion%20y%20Pruebas%20II) · [III](./Documentacion%20y%20Pruebas%20III) | Docstrings y `doctest` |
+| Expresiones regulares: [I](./Expresiones%20Regulares%20I) · [II](./Expresiones%20Regulares%20II) · [III](./Expresiones%20ReguLares%20III) · [IV](./Expresiones%20Regulares%20IV) | Búsqueda de patrones con `re` |
+| Validación de correos: [Básica](./Email) · [ValidacionEmail](./ValidacionEmail) | Comprobación de direcciones de email |
 
----
-### Notas 
+### Archivos y bases de datos
 
-- Puedes utilizar otro editor de código pero no tendrás soporte. se recomienda usar los editores mencionados.
+| Tema | Contenido |
+|---|---|
+| Archivos externos: [I](./Archivos%20Externos%20I) · [II](./Archivos%20Externos%20II) | Lectura y escritura de archivos |
+| Serialización: [I](./Serializacion) · [II](./Serializacion%20II) | Guardar objetos con `pickle` |
+| [Guardado permanente](./Guardado%20Permanenete) | Persistencia de objetos en disco |
+| [JSON](./Json) | Extracción de datos en formato JSON |
+| [Importar Excel](./ImportarExcel) | Notas para leer Excel con pandas |
+| Bases de datos: [I](./BBDD%20I) · [II](./BBDD%20II) · [III](./BBDD%20III) · [IV](./BBDD%20IV) | SQLite y MariaDB desde Python |
+| [CRUD por consola](./Crud%20Console) | Crear, leer, actualizar y borrar con SQLite |
+| SQL Server: [Conexión](./Connect-DB) · [Pruebas](./Test%20SQLServer) | Conexión con `pyodbc` |
 
-### Ramas
+### Ejercicios
 
-Ver todas las Ramas [Ramas](https://github.com/brian-emarquez/Python-Course/settings/branches)
----
+| Tema | Contenido |
+|---|---|
+| [Ejercicios básicos](./Ejercicios%20Basicos) | Primeros problemas resueltos |
+| [Ejercicios de condicionales](./Ejercicios%20Condicionales) | Práctica con `if` |
+| [Ejercicios de bucles](./Ejercicios%20Bucles) | Práctica con `for` y `while` |
+| [Ejercicios de colecciones](./Ejercicios%20Colecciones) | Práctica con listas, tuplas y diccionarios |
+| Práctica guiada: [I](./Practica%20Guiada%20I) · [II](./Practica%20Guiada%20II) · [III](./Practica%20Guiada%20III) · [IV](./Practica%20Guiada%20IV) · [V](./Practica%20Guiada%20V) · [VI](./Practica%20Guiada%20VI) | Ejercicio desarrollado paso a paso |
 
-## POO Programación orientada a objetos
+## Proyectos y automatización
 
-La programación orientada a objetos (POO, u OOP según sus siglas en inglés) es un paradigma de programación que viene a innovar la forma de obtener resultados. Los objetos manipulan los datos de entrada para la obtención de datos de salida específicos, donde cada objeto ofrece una funcionalidad especial.
+| Tema | Contenido |
+|---|---|
+| [Descargador de videos](./download-files) | Descarga videos con `yt-dlp` (usa FFmpeg para la máxima calidad) |
+| [Descarga de adjuntos de Outlook](./DownloadMail) | Guarda adjuntos del correo con `pywin32` |
+| [Mensajes de WhatsApp](./sendWhatsApp) | Envío programado con `pywhatkit` y Twilio |
+| [Renombrar archivos](./rename) | Renombra reportes según la fecha |
+| [Copiar archivos](./Copy) | Automatiza la copia de archivos |
+| Espacio en disco: [Script](./Disk_usage) · [Ejecutable](./tamanoDisco) | Muestra el espacio total, usado y libre con `psutil` |
+| [Generar ejecutables](./Generacion%20Ejecutables) | Crear un `.exe` con PyInstaller |
+| [Diccionario](./Proyect%20Dictionary) | Buscador de palabras |
+| [Ahorcado](./Proyect%20Game%20hangmen) | Juego clásico de adivinar palabras |
+| [Dado](./Dado) | Simulador de un dado en consola |
+| [Egg Catcher](./Egg%20Catcher) | Juego de atrapar huevos con Tkinter |
+| [Caterpillar](./Caterpillar) | Juego de la oruga con `turtle` |
+| [Robot](./Robot) | Dibujo de un robot con `turtle` |
+| [Mascota de pantalla](./Screenpet) | Mascota animada con Tkinter |
+| [Árbol de Navidad](./Christmas%20tree) | Árbol dibujado con Python |
 
-- herencia.
-- cohesión.
-- abstracción.
-- polimorfismo.
-- acoplamiento.
-- encapsulación.
+## Tkinter
 
-![python](./Images/poo.png)
+Tkinter es la librería estándar de Python para crear interfaces gráficas. Viene incluida en el instalador de Windows; para comprobar que funciona, ejecuta `python -m tkinter` y debería abrirse una ventana de prueba.
 
+<img src="./Images/Tkinter-Grid2.jpg" alt="Cuadrícula de Tkinter">
 
-Muchos de los objetos prediseñados de los lenguajes de programación actuales permiten la agrupación en bibliotecas o librerías, sin embargo, muchos de estos lenguajes permiten al usuario la creación de sus propias bibliote
+Toda aplicación sigue los mismos pasos: importar el módulo, crear la ventana, añadir los widgets e iniciar el bucle de eventos.
 
-```js
-#!/usr/bin/env python3
+```python
 import tkinter as tk
 
-class Application(tk.Frame):
-    def __init__(self, master=None):
-        tk.Frame.__init__(self, master)
-        self.grid()
-        self.createWidgets()
-    
-    def createWidgets(self):
-        self.mondialLabel = tk.Label(self, text='Hola, Mundo!')
-        self.mondialLabel.config(bg="#00ffff")
-        self.mondialLabel.grid()
-        self.quitButton = tk.Button(self, text='Quit', command=self.quit)
-        self.quitButton.grid()
+ventana = tk.Tk()
+ventana.title("Aplicación de muestra")
 
-if __name__ == '__main__':
-    app = Application()
-    app.master.title('Aplicación de muestra')
-    app.mainloop()
+tk.Label(ventana, text="¡Hola, mundo!").pack(padx=20, pady=10)
+tk.Button(ventana, text="Salir", command=ventana.destroy).pack(pady=10)
+
+ventana.mainloop()
 ```
 
-Los siguientes son los pasos para crear una aplicación Tkinter junto con la sintaxis:
+Haz clic en cada categoría para ver sus ejemplos:
 
-- Primero, necesitamos importar el módulo Tkinter.
-- En segundo lugar, necesitamos crear una ventana de contenedor.
-- Luego, agregamos cualquier número de widgets a la ventana del contenedor.
-- Por último, aplicamos el activador de eventos en los widgets.
+<details>
+<summary><b>Primeros pasos</b></summary>
 
----
-## Buenas Practicas En Commits De Git
+- Interfaz gráfica paso a paso: [I](./interfas%20Grafica%20I%20%28GUI%29) · [II](./Interfas%20Grafica%20II%20%28Gui%29) · [III](./Interfas%20Grafica%20III%20%28GUI%29) · [IV](./Interfas%20Grafica%20IV%20%28GUI%29) · [V](./Interfas%20Grafica%20V%20%28GUI%29) · [VI](./Interfas%20Grafica%20VI%20%28GUI%29) · [VII](./Interfas%20Grafica%20VII%20%28GUI%29) · [VIII](./Interfas%20Grafica%20VIII%20%28GUI%29) · [IX](./Interfas%20Grafica%20IX%20%28GUI%29) · [X](./Interfas%20Grafica%20X%20%28GUI%29) · [XI](./Interfas%20Grafica%20XI%20%28GUI%29) · [XII](./Interfas%20Grafica%20XII%20%28GUI%29) · [XIII](./Interfas%20Grafica%20XIII%20%28GUI%29)
+- [Posicionamiento](./Python%20Tkinter%20Positioning)
+- [Botones](./Python%20Tkinter%20Creating%20Buttons)
+- Campos de entrada: [I](./Python%20Tkinter%20Creating%20Input%20fields) · [II](./Python%20Tkinter%20Creating%20Input%20fields%20II)
+- [Varios campos de entrada automáticos](./Python%20Tkinter%20Creating%20Multiple%20Entry%20Boxes%20Automatically)
+- [Clases](./Python%20Tkinter%20Classes)
+- [Frames](./Python%20Tkinter%20Adding%20Frames)
+- [Iconos e imágenes](./Python%20Tkinter%20Using%20Icons%2C%20Image)
+- Actualizar widgets con `config()`: [I](./Python%20TKinter%20Using%20config%28%29%20to%20update%20widget) · [II](./Python%20Tkinter%20Using%20Config%28%29%20to%20update)
+- [No usar `pack` en la misma línea](./Python%20Tkinter%20Dont%20Packon%20the%20same%20Line)
+- [Hilos (threading)](./Python%20Tkinter%20Threading)
+- [Crear un ejecutable `.exe`](./Python%20Tkinter%20Standalone%20EXE%20Executable)
 
- - Estructura del Mensaje
+</details>
 
-El mensaje de un commit consiste en 3 diferentes partes separadas por una linea en blanco: el titulo, un cuerpo opcional y un pie opcional. Algo como lo siguiente:
+<details>
+<summary><b>Widgets</b></summary>
 
-[Udacity Git Commit Message Style Guide](https://udacity.github.io/git-styleguide/)
+- [Casillas de verificación](./Python%20Tkinter%20Checkboxes)
+- [Botones de opción](./Python%20Tkinter%20Radio%20Butttons)
+- [Botones con imagen y redondeados](./Python%20Tkinter%20Image%20Buttons%20and%20Rounded%20Buttons)
+- [Botones con bitmaps](./Python%20TKinter%20Button%20Bitmaps)
+- [Interruptor encendido/apagado](./Python%20Tkinter%20On-Off%20Button%20Switch)
+- [Deslizadores](./Python%20Tkinter%20Sliders)
+- Spinbox: [Uso](./Python%20Tkinter%20Spinboxes) · [Reiniciar](./Python%20Tkinter%20How%20to%20Reset%20a%20Spinbox%20with%20Tkinter)
+- [Barras de progreso](./Python%20Tkinter%20Progress%20Bars)
+- [Barra de estado](./Python%20Tkinter%20Adding%20a%20Status%20Bar)
+- Listas (Listbox): [Uso](./Python%20Tkinter%20List%20Boxes) · [Scrollbar](./Python%20Tkinter%20Add%20Scrollbars%20to%20List%20Boxes)
+- Menús desplegables: [Uso](./Python%20Tkinter%20Dropdown%20Menus) · [Combo Boxes](./Python%20Tkinter%20Binding%20Dropdown%20Menus%20and%20Combo%20Boxes) · [Dependientes](./Python%20Tkinter%20Dependent%20Drop%20Downs%20and%20List%20Boxes)
+- Barras de menú: [Uso](./Python%20Tkinter%20Menu%20Bars) · [Con frames](./Python%20Tkinter%20Using%20Frames%20with%20Menus) · [Desactivar o borrar opciones](./Python%20tkinter%20How%20to%20Disable%20or%20Delete%20a%20Menu%20item)
+- [Menú con clic derecho](./Python%20Tkinter%20Right%20Click%20Menu%20Popups)
+- [Pestañas](./Python%20Tkinter%20Create%20Tab%20in%20Your%20GUI)
+- [Paneles divididos](./Python%20Tkinter%20Paned%20Windows)
+- [Selector de color](./Python%20Tkinter%20Color%20Picker)
+- [Calendario](./Python%20Tkinter%20Create%20a%20Data%20Picker%20Calendar)
+- Textos de ayuda (tooltips): [Balloon](./Python%20Tkinter%20Ballon%20Text%20Tools) · [Hover](./Python%20Tkinter%20Button%20Mouse%20on-Hover%20Popup%20Message)
+- Treeview: [I](./Python%20Tkinter%20Treeview) · [II Añadir y quitar](./Python%20Tkinter%20Treeview%20II%20add%20Remove%20Records) · [III Color y estilo](./Python%20Tkinter%20Treeview%20III%20Color%20and%20Style) · [IV Filas alternas](./Python%20Tkinter%20Treeview%20IV%20Striped%20Rows) · [V Scrollbar](./Python%20Tkinter%20Treeview%20V%20Scrollbar) · [VI Actualizar](./Python%20Tkinter%20Treeview%20VI%20update%20records) · [VII Mover filas](./Python%20Tkinter%20Treeview%20VII%20Binding%20and%20Moving%20Rows)
 
-```js
-type: subject
+</details>
 
-body
+<details>
+<summary><b>Texto y formularios</b></summary>
 
-footer
+- [Cuadro de texto](./Python%20Tkinter%20Text-Box)
+- [Negrita y cursiva](./Python%20Tkinter%20Text%20Bold%20and%20Italics%20Text)
+- [Deshacer y rehacer](./Python%20Tkinter%20Undo%20and%20Redo%20Text%20Button)
+- [Imágenes en un cuadro de texto](./Python%20Tkinter%20%20Add%20Images%20to%20Text%20Box)
+- [Leer y escribir archivos de texto](./Python%20Tkinter%20Read%20and%20Write%20to%20Text%20Files)
+- [Fuentes personalizadas](./Python%20Tkinter%20How%20To%20Define%20Custom%20Fonts)
+- [Caracteres Unicode y especiales](./Python%20Tkinter%20Unicode%20Character%20%26%20Special%20Characters)
+- [Widget Message para bloques de texto](./Python%20Tkinter%20How%20To%20Use%20The%20Message%20Widget%20For%20Blocks%20of%20Text)
+- [Posición del texto en etiquetas](./Python%20Tkinter%20How%20To%20Position%20Label%20Text)
+- Etiquetas en la cuadrícula: [Sobrescribir](./Python%20Tkinter%20Overwrite%20Grid%20Labels) · [Eliminar](./Python%20Tkinter%20Remove%20Labels)
+- [Copiar texto de una etiqueta](./Python%20Tkinter%20Secret%20Label%20Copying%20Hach)
+- [Altura de un campo de entrada](./Python%20Tkinter%20How%20To%20Risize%20Entry%20Box%20height)
+- [Validar números enteros](./Python%20Tkinter%20How%20Validate%20an%20Entry%20Widget%20Integer)
+- [Orden de tabulación y foco](./Python%20Tkinter%20How%20To%20ser%20Tab%20Order%20and%20Focus)
+- [Búsqueda y autocompletado](./Python%20Tkinter%20Basic%20Search%20and%20Autofill)
+- [HTML en Tkinter](./Python%20Tkinter%20How%20To%20Use%20HTML%20In%20Your%20Tkinter%20App)
+
+</details>
+
+<details>
+<summary><b>Ventanas y diseño</b></summary>
+
+- [Crear ventanas nuevas](./Python%20Tkinter%20Create%20New%20Windows)
+- [Centrar la ventana](./Python%20Tkinter%20How%20to%20Center%20Windows%20on%20the%20Screen)
+- [Obtener alto y ancho](./Pyhton%20Tkinter%20Get%20Height%20and%20Width)
+- Redimensionar la ventana: [Dinámicamente](./Python%20Tkinter%20How%20to%20Resize%20a%20Window%20Dynamically) · [Sizegrip](./Python%20Tkinter%20How%20To%20Resize%20Your%20App%20With%20The%20Sizegrip%20Widget) · [Panel de control](./Python%20Tkinter%20Window%20Resizer%20Control%20Panel)
+- Botones adaptables: [Tamaño](./Python%20Tkinter%20Dybamically%20Resize%20Buttons%20when%20Resizing%20a%20Window) · [Texto](./Python%20Tkinter%20How%20To%20Dynamically%20Resize%20Button%20Text)
+- Imágenes de fondo: [Uso](./Python%20Tkinter%20How%20To%20Use%20Images%20as%20Backgrounds) · [Adaptables](./Python%20Tkinter%20Dynamically%20Resize%20Background%20Images)
+- [Scrollbar en pantalla completa](./Python%20Tkinter%20Adding%20Full%20Screen%20ScrollBar)
+- [Ventanas transparentes](./Python%20Tkinter%20Transparent%20Windows)
+- [Pantalla de inicio (splash)](./Python%20Tkinter%20how%20To%20Create%20a%20Splash%20Screen)
+- [Margen en un solo lado](./Python%20Tkinter%20one%20SIded%20Widget%20Padding)
+- [Borrar los widgets de un frame](./Python%20Tkinter%20Delete%20Frame%20Children%20Widgets)
+- [Opciones ocultas de un widget](./Python%20Tkinter%20How%20to%20Unlock%20the%20Hidden%20Keys%20of%20f%20a%20Widget)
+- Cuadros de mensaje: [Uso](./Python%20Tkinter%20Message%20Boxes) · [Personalizados](./Python%20Tkinter%20Custom%20Message%20Box%20Popups)
+- [Abrir archivos con un diálogo](./Python%20Tkinter%20Open%20Files%20Dialog%20Box)
+
+</details>
+
+<details>
+<summary><b>Canvas, imágenes, eventos y sonido</b></summary>
+
+- [Dibujar líneas y formas](./Python%20Tkinter%20How%20Draw%20Lines%20and%20Shapes%20with%20Canvas)
+- [Mover figuras con el teclado](./Python%20Tkinter%20Move%20Canvas%20shapes%20with%20Arrow%20Keys)
+- [Mover imágenes](./Python%20Tkinter%20how%20to%20Move%20Images%20on%20Canvas)
+- Arrastrar imágenes con el ratón: [I](./Python%20Tkinter%20Drag%20and%20Drop%20Images%20With%20the%20Mouse) · [II](./Python%20Tkinter%20Drag%20and%20Drop%20Images%20The%20Mouse)
+- [Campos de entrada en un canvas](./Python%20TKinter%20Using%20Entry%20Boxes%20On%20Canvas)
+- [Redimensionar imágenes](./Python%20Tkinter%20How%20to%20Resize%20Images)
+- [Animar widgets](./Python%20Tkinter%20How%20To%20Animate%20Widgets)
+- [Animación al pasar el ratón](./Python%20Tkinter%20Mouse%20On%20Hover%20Image%20Animation)
+- [Cambiar el cursor](./Python%20TKinter%20Changing%20The%20Mouse%20Cursor)
+- [Eventos de teclado](./Python%20Tkinter%20Keyboard%20Event%20Binding)
+- Sonido: [Campana del sistema](./Python%20TKinter%20How%20To%20Ring%20The%20System%20Bell) · [Música](./Python%20Tkinter%20Sounds%20and%20Music)
+- [Gráficos con Matplotlib](./Python%20Tkinter%20Matplolib%20Charts)
+
+</details>
+
+<details>
+<summary><b>Bases de datos, CRM y archivos</b></summary>
+
+- Base de datos SQLite: [Uso](./Python%20Tkinter%20Using%20Databases) · [Construcción](./Python%20Tkinter%20Building%20out%20Database) · [Eliminar registros](./Python%20Tkinter%20Delete%20a%20Record) · [Actualizar I](./Python%20Tkinter%20Update%20a%20Record) · [Actualizar II](./Python%20Tkinter%20Update%20a%20Record%20II)
+- CRM con MySQL/MariaDB: [Conexión](./Python%20Tkinter%20MariaDB) · [Herramienta](./Python%20Tkinter%20Create%20CRM%20database%20Tool) · [Base y tabla](./Python%20Tkinter%20Create%20a%20Database%20and%20Table%20CRM) · [Campos](./Python%20Tkinter%20Add%20Input%20Boxes%20For%20Our%20CRM%20Tool) · [Listar clientes](./Python%20Tkinter%20Lookup%20all%20CustomersCRM) · [Buscar por apellido](./Python%20Tkinter%20Lookup%20Customer%20By%20Last%20Name%20CRM) · [Varios resultados](./Python%20Tkinter%20Multiple%20CRM%20search%20Results) · [Búsqueda con desplegable](./Python%20Tkinter%20Drop%20Box%20Database%20Search%20CRM) · [Actualizar](./Python%20Tkinter%20Update%20MariaDb%20records) · [Exportar a Excel](./Python%20Tkinter%20Export%20CRM%20Database%20to%20Excel%20File) · [Treeview](./Python%20Tkinter%20Add%20Functionality%20To%20Treeview%20CRM%20App)
+- Excel: [Uso](./Python%20Tkinter%20Using%20Excel%20Spreadsheets) · [Abrir](./Python%20Tkinter%20Open%20Excell%20Spreadsheet) · [Columnas a Listbox](./Python%20Tkinter%20How%20To%20add%20Excel%20Spreadsheet%20columns%20to%20listbox)
+- [Leer un PDF](./Python%20Tkinter%20How%20To%20Read%20A%20PDF%20File)
+- [Guardar en `.dat` en lugar de una base de datos](./Python%20Tkinter%20Save%20To%20Dat%20File%20Instead%20of%20Databases)
+
+</details>
+
+<details>
+<summary><b>Aplicaciones completas</b></summary>
+
+- Editor de texto: [I](./Python%20Tkinter%20Build%20A%20text%20Editor) · [II](./Python%20Tkinter%20Build%20A%20text%20Editor%20II) · [III](./Python%20Tkinter%20Build%20A%20text%20Editor%20III) · [IV](./Python%20Tkinter%20Build%20A%20text%20Editor%20IV) · [V](./Python%20Tkinter%20Build%20A%20text%20Editor%20V) · [VI](./Python%20Tkinter%20Build%20A%20text%20Editor%20VI) · [VII](./Python%20Tkinter%20Build%20A%20text%20Editor%20VII) · [VIII](./Python%20Tkinter%20Build%20A%20text%20Editor%20VIII) · [IX](./Python%20Tkinter%20Build%20A%20text%20Editor%20VIX) · [X](./Python%20Tkinter%20Build%20A%20text%20Editor%20X)
+- Lista de tareas: [I](./Python%20Tkinter%20All%20List%20I) · [II Marcar](./Python%20Tkinter%20All%20List%20II%20Cross%20and%20Uncross%20From%20ToDo%20List) · [III Guardar y abrir](./Python%20Tkinter%20All%20List%20III%20Save%20and%20Open%20ToDo%20Lists)
+- Tarjetas de geografía: [Inicio](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20APP) · [I](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20I) · [II](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20II) · [III](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20III) · [IV](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20IV) · [V](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20V) · [VI](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VI) · [VII](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VII) · [VIII](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VIIi) · [IX](./Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20IX)
+- [Tarjetas de idiomas](./Python%20Tkinter%20Build%20A%20Foreign%20Language%20Flashcard%20App)
+- [Reproductor MP3](./Python%20TKinter%20Build%20An%20MP3%20Player)
+- [Paint](./Python%20Tkinter%20Build%20a%20Paint%20APP)
+- [Visor de imágenes](./Python%20Tkinter%20Build%20an%20Imagen%20Viewer)
+- Clima: [App](./Python%20Tkinter%20Build%20a%20Weather%20App) · [Colores](./Python%20Tkinter%20Change%20Colors%20Weather%20App) · [Código postal](./Pyhton%20Tkinter%20Add%20ZipCode)
+- [Precio de Bitcoin con BeautifulSoup](./Python%20Tkinter%20Bitcoin%20Price%20Web%20Scraper%20With%20BeautifulSoup)
+- [Conversor de monedas](./Python%20Tkinter%20Build%20A%20Currency%20Converter%20App)
+- [Buscador de Wikipedia](./Python%20Tkinter%20Build%20A%20Wikipedia%20Search%20App)
+- [Generador de contraseñas](./Python%20Tkinter%20Build%20A%20Strong%20Password%20Generator%20App)
+- Relojes y temporizadores: [Reloj](./Python%20Tkinter%20Timers%20and%20Clocks) · [Cuenta atrás](./Python%20Tkinter%20Dates%20and%202020%20Countdown%20App)
+- [Sorteo aleatorio](./Python%20Tkinter%20Random%20Winner%20Generador)
+- Abrir otros programas: [Externos](./Python%20Tkinter%20How%20to%20Open%20External%20Programns) · [De Python](./Python%20Tkinter%20Using%20Other%20Python%20Programs%20in%20you%20App)
+
+</details>
+
+<details>
+<summary><b>Juegos</b></summary>
+
+- [Tres en raya](./Python%20Tkinter%20Tic%20Tac%20Toe%20Game)
+- [Piedra, papel o tijera](./Python%20Tkinter%20Rock%20Paper%20Scissors%20Game)
+- Parejas: [I](./Python%20Tkinter%20Tile%20Matching%20Game) · [II](./Python%20Tkinter%20Tile%20Matching%20Game%20II)
+- Palabras desordenadas: [I](./Python%20Tkinter%20Word%20Jumble%20Game) · [II](./Python%20Tkinter%20Word%20Jumble%20Game%20II)
+- [Adivina el número](./Python%20Tkinter%20Color%20Changing%20Number%20Guessing%20Game)
+
+</details>
+
+## Qt Designer
+
+Qt Designer permite diseñar interfaces gráficas arrastrando y soltando componentes, y convertir después el diseño en código Python.
+
+<img src="./Images/QtDesigner.png" alt="Ventana de Qt Designer">
+
+| Proyecto | Contenido |
+|---|---|
+| [QT-Formulario](./QT-Formulario) | Formulario básico |
+| [QT-PySide](./QT-PySide) | Interfaz moderna con PySide2 |
+| [QT-RegisterUI](./QT-RegisterUI) | Pantalla de registro |
+| [QT-RenderTimeCalculator](./QT-RenderTimeCalculator) | Calculadora de tiempo de renderizado |
+| [QT-Toggle Menu](./QT-Toogle%20Menu) | Menú lateral desplegable |
+
+> [!NOTE]
+> Estos proyectos usan PySide2 y PyQt5. PySide2 ya no recibe versiones nuevas y no se instala en Python 3.11 o posterior: para ejecutarlos necesitas Python 3.10 o anterior. Para proyectos nuevos, usa [PySide6](https://pypi.org/project/PySide6/).
+
+Convertir los archivos de Qt Designer en código Python:
+
+| Acción | PySide2 | PyQt5 |
+|---|---|---|
+| Interfaz (`.ui`) | `pyside2-uic ventana.ui -o ventana.py` | `pyuic5 -x ventana.ui -o ventana.py` |
+| Recursos (`.qrc`) | `pyside2-rcc recursos.qrc -o recursos_rc.py` | `pyrcc5 recursos.qrc -o recursos_rc.py` |
+
+## Temas avanzados
+
+| Tema | Contenido |
+|---|---|
+| [Voz con IA](./AI-Voice) | Generación de voz con `tortoise-tts` |
+| Reconocimiento facial: [OpenCV](./Reconocimiento%20Facial) · [EasyRecognition](./EasyRecognition) | Detección de rostros con OpenCV |
+| [Gráficos interactivos](./Plotly%20and%20cufflinks) | Plotly y Cufflinks |
+| [Gráficos geográficos](./Geographical%20plottings) | Mapas con Plotly |
+| [Mapa del Perú](./Geographic%20Map%20of%20Peru) | Tarjetas para aprender la geografía del Perú |
+| [Keylogger](./Keylogger) | Registro de teclas con `pynput`. Solo con fines educativos y en equipos propios |
+
+## Guías rápidas
+
+<details>
+<summary><b>Comandos de Python y pip</b></summary>
+
+| Acción | Comando |
+|---|---|
+| Ver la versión de Python | `python --version` |
+| Actualizar pip | `python -m pip install --upgrade pip` |
+| Ver los paquetes instalados | `pip list` |
+| Ver los paquetes desactualizados | `pip list --outdated` |
+| Actualizar un paquete | `pip install --upgrade nombre` |
+| Desinstalar un paquete | `pip uninstall nombre` |
+| Guardar las dependencias | `pip freeze > requirements.txt` |
+| Instalar las dependencias | `pip install -r requirements.txt` |
+
+</details>
+
+<details>
+<summary><b>Crear un ejecutable (.exe)</b></summary>
+
+```powershell
+pip install pyinstaller
+
+# Aplicación con ventana, sin consola
+pyinstaller --windowed archivo.py
+
+# Todo en un solo archivo
+pyinstaller --windowed --onefile archivo.py
 ```
 
-- Example Commit Message
+El resultado se guarda en la carpeta `dist`.
 
+</details>
+
+<details>
+<summary><b>Crear archivos y carpetas en PowerShell</b></summary>
+
+```powershell
+ni archivo.py    # Crear un archivo
+md carpeta       # Crear una carpeta
 ```
-feat: Summarize changes in around 50 characters or less
 
-More detailed explanatory text, if necessary. Wrap it to about 72
-characters or so. In some contexts, the first line is treated as the
-subject of the commit and the rest of the text as the body. The
-blank line separating the summary from the body is critical (unless
-you omit the body entirely); various tools like `log`, `shortlog`
-and `rebase` can get confused if you run the two together.
+</details>
 
-Explain the problem that this commit is solving. Focus on why you
-are making this change as opposed to how (the code explains that).
-Are there side effects or other unintuitive consequenses of this
-change? Here's the place to explain them.
+<details>
+<summary><b>Jupyter Notebook</b></summary>
 
-Further paragraphs come after blank lines.
+<img src="./Images/jupyter.png" alt="Jupyter Notebook">
 
- - Bullet points are okay, too
+```powershell
+pip install notebook              # Instalar
+jupyter notebook                  # Ejecutar
+pip install --upgrade notebook    # Actualizar
+```
 
- - Typically a hyphen or asterisk is used for the bullet, preceded
-   by a single space, with blank lines in between, but conventions
-   vary here
+El tema oscuro viene incluido: menú **Settings > Theme**.
 
-If you use an issue tracker, put references to them at the bottom,
-like this:
+</details>
+
+<details>
+<summary><b>Anaconda</b></summary>
+
+[Anaconda](https://www.anaconda.com/) es una distribución de Python y R orientada a la ciencia de datos y el aprendizaje automático. Incluye las librerías más usadas y facilita la gestión de entornos y paquetes.
+
+<img src="./Images/anaconda.png" alt="Anaconda Navigator">
+
+</details>
+
+<details>
+<summary><b>Buenas prácticas en los commits de Git</b></summary>
+
+Un mensaje de commit tiene un título y, si hace falta, un cuerpo y un pie, separados por líneas en blanco:
+
+```text
+tipo: resumen en unos 50 caracteres
+
+Explica qué cambia y por qué, no cómo (eso ya lo muestra el código).
 
 Resolves: #123
-See also: #456, #789
-```
----
-## Install Jupyter Notebook
-
-![python](./Images/jupyter.png)
-
-```
-pip install jupyter
 ```
 
-- Ejecuta Jupyter
+| Tipo | Uso |
+|---|---|
+| `feat` | Nueva funcionalidad |
+| `fix` | Corrección de un error |
+| `docs` | Cambios en la documentación |
+| `style` | Formato, sin cambios en la lógica |
+| `refactor` | Reorganización del código |
+| `test` | Pruebas |
+| `chore` | Mantenimiento |
 
-```
-jupyter notebook
-```
-- Instalar Temas
+Más información: [guía de estilo de Udacity](https://udacity.github.io/git-styleguide/) · [Notas sobre commits](./GIT)
 
-```
-pip install jupyterthemes
-```
+Para actualizar Git en Windows: `git update-git-for-windows`
 
-- Actualizar Jupyter
+</details>
 
-```
-pip install --upgrade jupyterthemes
-```
+## Otros cursos
 
-```
-pip install --upgrade notebook
-```
+| Curso | Descripción |
+|---|---|
+| [Inteligencia artificial](https://github.com/brian-emarquez/Artificial-intelligence) | NumPy, PyTorch, álgebra lineal, cálculo y redes neuronales |
+| [Python Django](https://github.com/brian-emarquez/Python-Django) | Desarrollo web con el framework [Django](https://www.djangoproject.com/) |
+| [Python Kivy](https://github.com/brian-emarquez/Python-Kivy) | Aplicaciones móviles y multitáctiles con [Kivy](https://kivy.org/) |
 
-- Seleccionar un Tema
+## Libros recomendados
 
-Mostar listado
+| Libro | Autor | Editorial |
+|---|---|---|
+| [Automate the Boring Stuff with Python](https://automatetheboringstuff.com/) (se puede leer gratis en línea) | Al Sweigart | No Starch Press |
+| [Python Crash Course](https://nostarch.com/python-crash-course-3rd-edition) | Eric Matthes | No Starch Press |
 
-```
-jt -l
-```
+## Certificados
 
-Seleccionar
+Certificación de Python (básico) e insignia de 5 estrellas en HackerRank:
 
-```
-jt -t nombretema
-```
+<a href="./Skills%20Certification/PythonBasic.png"><img src="./Skills%20Certification/Badges/python_basic_skill.png" alt="Certificado de Python básico de HackerRank"></a>
+<img src="./Skills%20Certification/Badges/python_5_star.png" alt="Insignia de 5 estrellas en Python de HackerRank">
 
----
+## Créditos
 
-## Anaconda
+Parte del material está basado en los cursos de:
 
-_Anaconda Navigator_
+- [Píldoras Informáticas](https://www.pildorasinformaticas.es/)
+- [Codemy](https://codemy.com/)
+- Itoo.dev
 
-Anaconda es un distribución libre y abierta1​ de los lenguajes Python y R, utilizada en ciencia de datos, y aprendizaje automático (machine learning). Esto incluye procesamiento de grandes volúmenes de información, análisis predictivo y cómputos científicos. Está orientado a simplificar el despliegue y administración de los paquetes de software. [WIKIPEDIA](https://es.wikipedia.org/wiki/Anaconda_(distribuci%C3%B3n_de_Python)).<br>
+## Apoya el proyecto
 
-![anaconda](./Images/anaconda.png)
+Si el curso te resulta útil, deja una estrella ⭐ en el repositorio o [invítame un café por PayPal](https://www.paypal.com/donate?hosted_button_id=98U3T62494H9Y) ☕
 
-📦 [Install Anaconda](https://www.anaconda.com/) Intalador de Anaconda.<br>
+## Licencia
 
----
-
-
-
-## Archivos Externos I
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Archivos Externos I](https://github.com/brian-emarquez/Python-Course/tree/master/Archivos%20Externos%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Archivos Externos II
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Archivos Externos II](https://github.com/brian-emarquez/Python-Course/tree/master/Archivos%20Externos%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## BBDD
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [BBDD I](https://github.com/brian-emarquez/Python-Course/tree/master/BBDD%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [BBDD II](https://github.com/brian-emarquez/Python-Course/tree/master/BBDD%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [BBDD III](https://github.com/brian-emarquez/Python-Course/tree/master/BBDD%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [BBDD IV](https://github.com/brian-emarquez/Python-Course/tree/master/BBDD%20IV)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Bucles 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Bucles](https://github.com/brian-emarquez/Python-Course/tree/master/Bucles)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Cadenas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Cadenas](https://github.com/brian-emarquez/Python-Course/tree/master/Cadenas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Christmas Tree
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Christmas Tree](https://github.com/brian-emarquez/Python-Course/tree/master/Christmas%20tree)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Colas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Colas](https://github.com/brian-emarquez/Python-Course/tree/master/Colas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Condicionales
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Condicionales](https://github.com/brian-emarquez/Python-Course/tree/master/Condicionales)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Conjuntos
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Conjuntos](https://github.com/brian-emarquez/Python-Course/tree/master/Conjuntos)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Datos por teclado
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Datos por teclado](https://github.com/brian-emarquez/Python-Course/tree/master/Datos%20por%20teclado)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Ingreso por Teclado](https://github.com/brian-emarquez/Python-Course/tree/master/Ingreso%20por%20Teclado)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Decoradores 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Decoradores I](https://github.com/brian-emarquez/Python-Course/tree/master/Decoradores%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Decoradores II](https://github.com/brian-emarquez/Python-Course/tree/master/Decoradores%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Diccionarios 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Diccionarios](https://github.com/brian-emarquez/Python-Course/tree/master/Diccionarios)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Diccionario Simple](https://github.com/brian-emarquez/Python-Course/tree/master/Diccionario%20Simple)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Documentacion y Pruebas 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Documentacion y Pruebas I](https://github.com/brian-emarquez/Python-Course/tree/master/Documentacion%20y%20Pruebas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Documentacion y Pruebas II](https://github.com/brian-emarquez/Python-Course/tree/master/Documentacion%20y%20Pruebas%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Documentacion y Pruebas III](https://github.com/brian-emarquez/Python-Course/tree/master/Documentacion%20y%20Pruebas%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Email
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Email](https://github.com/brian-emarquez/Python-Course/tree/master/Email)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Errores y Excepciones
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Errores y Excepciones](https://github.com/brian-emarquez/Python-Course/tree/master/Errores%20y%20Excepciones)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Estructura General
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Estructura General](https://github.com/brian-emarquez/Python-Course/tree/master/Estructura%20General)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Excepciones
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Excepciones](https://github.com/brian-emarquez/Python-Course/tree/master/Excepciones)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Expresiones Regulares I](https://github.com/brian-emarquez/Python-Course/tree/master/Expresiones%20Regulares%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Expresiones Regulares II](https://github.com/brian-emarquez/Python-Course/tree/master/Expresiones%20Regulares%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Expresiones Regulares II](https://github.com/brian-emarquez/Python-Course/tree/master/Expresiones%20Regulares%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes | 
-| [Expresiones Regulares IV](https://github.com/brian-emarquez/Python-Course/tree/master/Expresiones%20Regulares%20IV)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes | 
-
-## Funciones Establecidas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Funcion Filter](https://github.com/brian-emarquez/Python-Course/tree/master/Funcion%20Filter)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Funcion Map](https://github.com/brian-emarquez/Python-Course/tree/master/Funcion%20Map)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Funciones Integradas](https://github.com/brian-emarquez/Python-Course/tree/master/Funciones%20Integradas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Funciones Lambda](https://github.com/brian-emarquez/Python-Course/tree/master/Funciones%20Lambda)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Lambda](https://github.com/brian-emarquez/Python-Course/tree/master/Lambda)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-### Lambda
-
-En Python, una función Lambda se refiere a una pequeña función anónima. Las llamamos “funciones anónimas” porque técnicamente carecen de nombre.
-
-Al contrario que una función normal, no la definimos con la palabra clave estándar def que utilizamos en Python. En su lugar, las funciones Lambda se definen como una línea que ejecuta una sola expresión. Este tipo de funciones pueden tomar cualquier número de argumentos, pero solo pueden tener una expresión.
-
-```python
-#Escribo p1 y p2 como parámetros 1 y 2 de la función.
-lambda p1, p2: expresión 
-```
-
-Como mejor te lo puedo explicar es enseñándote un ejemplo básico, vamos a ver una función normal y un ejemplo de Lambda:
-
-```python
-#Aquí tenemos una función creada para sumar.
-def suma(x,y):
-    return(x + y)
-
-#Aquí tenemos una función Lambda que también suma.
-lambda x,y : x + y
-
-#Para poder utilizarla necesitamos guardarla en una variable.
-suma_dos = lambda x,y : x + y
-```
-
-## Aplicación de Lambdas
-
-Quiero darte algunas ideas de dónde se podrían aplicar las Lambdas. A continuación he creado algunos ejemplos aplicando las Lambdas con diferentes objetivos. Así podras entender mejor como funcionan.
-
-## Lambda en Pandas DataFrame con el método apply()
-
-Se me ocurre que podemos aplicar una función Lambda a data cleaning en Pandas con el método apply(), algo que creo nos puede ser de utilidad para evitar crear un bucle que vaya recorriendo todo el DataFrame:
-
-
-
-## Funciones
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Funciones](https://github.com/brian-emarquez/Python-Course/tree/master/Funciones)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Git
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Git](https://github.com/brian-emarquez/Python-Course/blob/master/GIT/Commint/Commit.txt)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Generadores
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Generadores](https://github.com/brian-emarquez/Python-Course/tree/master/Generadores)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Generacion Ejecutables
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Generacion Ejecutables](https://github.com/brian-emarquez/Python-Course/tree/master/Generacion%20Ejecutables)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Geographic Map of Peru
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Geographic Map of Peru](https://github.com/brian-emarquez/Python-Course/tree/master/Geographic%20Map%20of%20Peru)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Geographical plottings
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Geographical plottings](https://github.com/brian-emarquez/Python-Course/tree/master/Geographical%20plottings)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Guardado Permanenete
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Guardado Permanenete](https://github.com/brian-emarquez/Python-Course/tree/master/Guardado%20Permanenete)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Interfas Grafica
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Interfas Grafica I (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/interfas%20Grafica%20I%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica II (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20II%20(Gui))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica III (GUI))](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20III%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica IV (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20IV%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica V (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20V%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica VI (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20VI%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica VII (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20VII%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica VIII (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20VIII%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica IX (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20IX%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica X (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20X%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica XI (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20XI%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica XII (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20XII%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Interfas Grafica XIII (GUI)](https://github.com/brian-emarquez/Python-Course/tree/master/Interfas%20Grafica%20XIII%20(GUI))          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Listas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Listas](https://github.com/brian-emarquez/Python-Course/tree/master/Listas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Metodos de Cadenas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Metodos de Cadenas](https://github.com/brian-emarquez/Python-Course/tree/master/Metodos%20de%20Cadenas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Modulos Usabiidad
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Modulos Usabiidad](https://github.com/brian-emarquez/Python-Course/tree/master/Modulos%20Usabiidad)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Modulos
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Modulos](https://github.com/brian-emarquez/Python-Course/tree/master/Modulos)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## POO
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [POO](https://github.com/brian-emarquez/Python-Course/tree/master/POO)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [POO 2](https://github.com/brian-emarquez/Python-Course/tree/master/POO%202)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [POO - Polimorfismo](https://github.com/brian-emarquez/Python-Course/tree/master/POO%202%20-%20Polimorfismo)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [POO - Herencia](https://github.com/brian-emarquez/Python-Course/tree/master/POO%202%20-%20Herencia)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [POO - Herencia II](https://github.com/brian-emarquez/Python-Course/tree/master/POO2%20-%20Herencia)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Paquetes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Paquetes](https://github.com/brian-emarquez/Python-Course/tree/master/Paquetes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Paquetes Distribuibles
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Paquetes Distribuibles](https://github.com/brian-emarquez/Python-Course/tree/master/Paquetes_Distribuibles)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Simulando Pilas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Simulando Pilas](https://github.com/brian-emarquez/Python-Course/tree/master/Pilas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Plotly and cufflinks
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Plotly and cufflinks](https://github.com/brian-emarquez/Python-Course/tree/master/Plotly%20and%20cufflinks)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Practica Guiada 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Practica Guiada I](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Practica Guiada II](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Practica Guiada III](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Practica Guiada IV](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20IV)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Practica Guiada V](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20V)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Practica Guiada VI](https://github.com/brian-emarquez/Python-Course/tree/master/Practica%20Guiada%20VI)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Proyect Dictionary
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Proyect Dictionary](https://github.com/brian-emarquez/Python-Course/tree/master/Proyect%20Dictionary)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Proyect Game hangmen
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Proyect Game hangmen](https://github.com/brian-emarquez/Python-Course/tree/master/Proyect%20Game%20hangmen)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Reconocimiento Facial
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Reconocimiento Facial](https://github.com/brian-emarquez/Python-Course/tree/master/Reconocimiento%20Facial)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Robot
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Robot](https://github.com/brian-emarquez/Python-Course/tree/master/Robot)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Salida por pantalla
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Salida por pantalla](https://github.com/brian-emarquez/Python-Course/tree/master/Salida%20por%20pantalla)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Salidas](https://github.com/brian-emarquez/Python-Course/tree/master/Salidas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Screenpet
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Screenpet](https://github.com/brian-emarquez/Python-Course/tree/master/Screenpet)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Serializacion
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Screenpet I](https://github.com/brian-emarquez/Python-Course/tree/master/Serializacion)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-| [Screenpet II](https://github.com/brian-emarquez/Python-Course/tree/master/Serializacion%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Sets
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Sets](https://github.com/brian-emarquez/Python-Course/tree/master/Sets)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Strings
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [String](https://github.com/brian-emarquez/Python-Course/tree/master/Strings)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Test SQLServer
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Test SQLServer](https://github.com/brian-emarquez/Python-Course/tree/master/Test%20SQLServer)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Tipos de datos
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Tipos de datos](https://github.com/brian-emarquez/Python-Course/tree/master/Tipos%20de%20datos)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Tuplas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Tuplas](https://github.com/brian-emarquez/Python-Course/tree/master/Tuplas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## ValidacionEmail
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [ValidacionEmail](https://github.com/brian-emarquez/Python-Course/tree/master/ValidacionEmail)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Variables
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Variables](https://github.com/brian-emarquez/Python-Course/tree/master/Variables)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter
-
-### Interface Grafica TKINTER
-
-![python](./Images/Tkinter-Grid2.jpg)
-<!--![python](./Images/Gui.PNG)-->
-
-El Tkinter módulo ("interfaz Tk") es la interfaz estándar de Python para el kit de herramientas Tk GUI. Tanto Tk como Tkinterestán disponibles en la mayoría de las plataformas Unix, así como en los sistemas Windows. (Tk en sí no es parte de Python; se mantiene en ActiveState).
-
-Ejecutar desde la línea de comando debería abrir una ventana que demuestre una interfaz Tk simple, que le permita saber que está instalado correctamente en su sistema y que también muestre qué versión de Tcl / Tk está instalada, para que pueda leer la documentación específica de Tcl / Tk versión.python -m TkinterTkinter
-
-```
-from tkinter import *
-```
-
----
-
-## QT Designer
-
-![python](./Images/QtDesigner.png)
-
-Qt Designer es una herramienta para crear rápidamente interfaces gráficas de usuario con widgets del marco Qt GUI . Le brinda una interfaz simple de arrastrar y soltar para diseñar componentes como botones, campos de texto, cuadros combinados y más. Aquí hay una captura de pantalla de Qt Designer en Windows.
-
-[Qt Designer Download](https://build-system.fman.io/qt-designer-download)
-
-- Crear Entorno
-
- ```
- python -m venv entornoQt
- ``` 
-
-- Ingreso al Entorno (Steps)
-
-[`cd entornoQt`](https://github.com/brian-emarquez/Python-Course) <br>
-[`cd Scripts`](https://github.com/brian-emarquez/Python-Course) <br>
-[`activate`](https://github.com/brian-emarquez/Python-Course) <br>
-[`python --version`](https://github.com/brian-emarquez/Python-Course) <br>
-
-- Librerias
-
- _Instalar Freeze_
-
-```
-pip install freeze
-```
-
-_Instalar Freese_
-
-```
-pip install pyqt5
-```
-
-_Instalar pyside2_
-
-```
-pip install pyside2
-```
-
-- Generate Python
-
-```
-pyside2-uic example.iu.ui > ui_example.py
-```
-
-```
-pyuic5 -x example.iu.ui -o ui_example5.py
-```
-
-```
-pyrcc5 -o source5.py source.qrc
-```
-
-```
-pyside2-rcc source.qrc > source2.py
-```
-- Home
-
-![python](./Images/QtDesigner2.png)
-
-- Example
-
-![python](./Images/qt.png)
-
-- BUILD_UI
-
-```
-pyside2-uic.exe example.ui -o example.py
-```
-- BUILD_ICON
- 
-```
-pyside2-rcc.exe example1.qrc -o example1_rc.py
-```
-
-- Python Menu
-
-![python](./Images/HOME.png)
-
----
-
-## QT-Formulario
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [QT-Formulario](https://github.com/brian-emarquez/Python-Course/tree/master/QT-Formulario)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## QT-PySide
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [QT-PySide](https://github.com/brian-emarquez/Python-Course/tree/master/QT-PySide)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## QT-RegisterUI
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [QT-RegisterUI](https://github.com/brian-emarquez/Python-Course/tree/master/QT-RegisterUI)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## QT-RenderTimeCalculator
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [QT-RenderTimeCalculator](https://github.com/brian-emarquez/Python-Course/tree/master/QT-RenderTimeCalculator)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## QT-Toogle Menu
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [QT-Toogle Menu](https://github.com/brian-emarquez/Python-Course/tree/master/QT-Toogle%20Menu)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
----
-![IA](./Images/XCC.gif) 
-
-## Pyhton Tkinter Add ZipCode
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Pyhton Tkinter Add ZipCode](https://github.com/brian-emarquez/Python-Course/tree/master/Pyhton%20Tkinter%20Add%20ZipCode)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Pyhton Tkinter Get Height and Width
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Pyhton Tkinter Get Height and Width](https://github.com/brian-emarquez/Python-Course/tree/master/Pyhton%20Tkinter%20Get%20Height%20and%20Width)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
- >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-## Python TKinter Build An MP3 Player
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter Build An MP3 Player](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20Build%20An%20MP3%20Player)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python TKinter Button Bitmaps
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter Button Bitmaps](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20Button%20Bitmaps)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python TKinter Changing The Mouse Cursor
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter Changing The Mouse Cursor](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20Changing%20The%20Mouse%20Cursor)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python TKinter How To Ring The System Bell
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter How To Ring The System Bell](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20How%20To%20Ring%20The%20System%20Bell)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-## Python TKinter Using Entry Boxes On Canvas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter Using Entry Boxes On Canvas](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20Using%20Entry%20Boxes%20On%20Canvas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  | 
-
-
-## Python TKinter Using config to update widget
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python TKinter Using config() to update widget](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20TKinter%20Using%20config()%20to%20update%20widget)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  | 
-
-
-## Python Tkinter Add Images to Text Box
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Add Images to Text Box](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20%20Add%20Images%20to%20Text%20Box)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Add Input Boxes For Our CRM Tool
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Add Input Boxes For Our CRM Tool](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Add%20Input%20Boxes%20For%20Our%20CRM%20Tool)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Add Scrollbars to List Boxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Add Scrollbars to List Boxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Add%20Scrollbars%20to%20List%20Boxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Adding Frames
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Adding Frames](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Adding%20Frames)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Adding Full Screen ScrollBar
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Adding Full Screen ScrollBar](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Adding%20Full%20Screen%20ScrollBar)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-## Python Tkinter Adding a Status Bar
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Adding a Status Bar](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Adding%20a%20Status%20Bar)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter All List
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter All List I](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20All%20List%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-| [Python Tkinter All List II Cross and Uncross From ToDo List](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20All%20List%20II%20Cross%20and%20Uncross%20From%20ToDo%20List)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-| [Python Tkinter All List III Save and Open ToDo Lists](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20All%20List%20III%20Save%20and%20Open%20ToDo%20Lists)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Ballon Text Tools
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Ballon Text Tools](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Ballon%20Text%20Tools)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Python Tkinter Basic Search and Autofill
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Basic Search and Autofill](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Basic%20Search%20and%20Autofill)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-## Python Tkinter Binding Dropdown Menus and Combo Boxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Binding Dropdown Menus and Combo Boxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Binding%20Dropdown%20Menus%20and%20Combo%20Boxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-## Python Tkinter Bitcoin Price Web Scraper With BeautifulSoup
-
-_BeautifulSoup_
-```
-pip install beautifulsoup4
-```
-
-![python](../images/coindesk-BTC-chart-2021-01-19.png)
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Bitcoin Price Web Scraper With BeautifulSoup](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Bitcoin%20Price%20Web%20Scraper%20With%20BeautifulSoup)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-
-
-## Build A Foreign Language Flashcard App
-
-![python](./Images/resp.gif)
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Build A Foreign Language Flashcard App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20Foreign%20Language%20Flashcard%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Build A text Editor
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build A text Editor II](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes | :heavy_check_mark:  |  
-| [Python Tkinter Build A text Editor III](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor IV](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20IV)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  | 
-| [Python Tkinter Build A text Editor V](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20V)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor VI](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20VI)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor VII](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20VII)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor VIII](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20VIII)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor VIX](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20VIX)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build A text Editor X](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor%20X)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Build A text Editor
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build A text Editor](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20text%20Editor)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Build a Geography Flashcard APP
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build a Geography Flashcard APP](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20APP)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP I ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP II ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP III ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20III)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP IV ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20IV)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP V ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20V)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP VI ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VI)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP VII ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VII)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Build a Geography Flashcard APP VIII ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20VIIi)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
- [Python Tkinter Build a Geography Flashcard APP IX ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20IX)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
- [Python Tkinter Build a Geography Flashcard APP X ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Geography%20Flashcard%20X)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Build a Paint APP
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build a Paint APP](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20a%20Paint%20APP)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Build an Imagen Viewer
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build an Imagen Viewer](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20an%20Imagen%20Viewer)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Building out Database
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Building out Database](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Building%20out%20Database)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Button Mouse on Hover Popup Message
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Button Mouse on-Hover Popup Message](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Button%20Mouse%20on-Hover%20Popup%20Message)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Change Colors Weather App
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Change Colors Weather App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Change%20Colors%20Weather%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Checkboxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Checkboxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Checkboxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Classes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Classes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Classes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Color Changing Number Guessing Game
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Color Changing Number Guessing Game](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Color%20Changing%20Number%20Guessing%20Game)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Color Picker
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Color Picker](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Color%20Picker)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Create CRM database Tool
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Create CRM database Too](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Create%20CRM%20database%20Tool)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Create New Windows
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Create New Windows](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Create%20New%20Windows)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Create Tab in Your GUI
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Create Tab in Your GUI](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Create%20Tab%20in%20Your%20GUI)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Create a Data Picker Calendar
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Create a Data Picker Calendar](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Create%20a%20Data%20Picker%20Calendar)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Create a Database and Table CRM
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Create a Database and Table CRM](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Create%20a%20Database%20and%20Table%20CRM)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Creating Buttons
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Creating Buttons](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Creating%20Buttons)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Creating Input fields 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Creating Input fields I](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Creating%20Input%20fields%20I)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Creating Input fields II](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Creating%20Input%20fields%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Creating Multiple Entry Boxes Automatically
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Creating Multiple Entry Boxes Automatically](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Creating%20Multiple%20Entry%20Boxes%20Automatically)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Custom Message Box Popups
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Custom Message Box Popups](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Custom%20Message%20Box%20Popups)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Dates and 2020 Countdown App
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Dates and 2020 Countdown App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dates%20and%202020%20Countdown%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-
-## Python Tkinter Delete Frame Children Widgets
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Delete Frame Children Widgets](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Delete%20Frame%20Children%20Widgets)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Delete a Record
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Delete a Record](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Delete%20a%20Record)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Dependent Drop Downs and List Boxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Delete a Record](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dependent%20Drop%20Downs%20and%20List%20Boxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Dont Packon the same Line
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Delete a Record](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dont%20Packon%20the%20same%20Line)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Drag and Drop Images With the Mouse
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Delete a Record](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Drag%20and%20Drop%20Images%20With%20the%20Mouse)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Drag and Drop Images With the Mouse
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Drag and Drop Images With the Mouse](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Drag%20and%20Drop%20Images%20The%20Mouse)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Drag and Drop Images With the Mouse](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Drag%20and%20Drop%20Images%20With%20the%20Mouse)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Drop Box Database Search CRM
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Drop Box Database Search CRM](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Drop%20Box%20Database%20Search%20CRM)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Dropdown Menus
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Dropdown Menus](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dropdown%20Menus)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Dybamically Resize Buttons when Resizing a Window
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Dybamically Resize Buttons when Resizing a Window](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dybamically%20Resize%20Buttons%20when%20Resizing%20a%20Window)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Dynamically Resize Background Images
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Dynamically Resize Background Images](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Dynamically%20Resize%20Background%20Images)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Export CRM Database to Excel File
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Export CRM Database to Excel File](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Export%20CRM%20Database%20to%20Excel%20File)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How Draw Lines and Shapes with Canvas
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How Draw Lines and Shapes with Canvas](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20Draw%20Lines%20and%20Shapes%20with%20Canvas)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Animate Widgets
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Animate Widgets](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Animate%20Widgets)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Define Custom Fonts
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Define Custom Fonts](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Define%20Custom%20Fonts)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Dynamically Resize Button Text
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Dynamically Resize Button Text](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Dynamically%20Resize%20Button%20Text)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Position Label Text
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Position Label Text](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Position%20Label%20Text)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Read A PDF File
-
-```
-pip install PyPDF2
-```
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Read A PDF File](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Read%20A%20PDF%20File)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How To Resize Your App With The Sizegrip Widget
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Resize Your App With The Sizegrip Widget](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Resize%20Your%20App%20With%20The%20Sizegrip%20Widget)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Risize Entry Box height
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Risize Entry Box height](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Risize%20Entry%20Box%20height)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To Use HTML In Your Tkinter App
-
-_pip install requests_
-```
-pip install requests
-```
-
-_pip install pillow_
-```
-pip install pillow
-```
-
-_tkhtmlview 0.1.0.post1_
-
-[https://pypi.org/project/tkhtmlview/]
-
-
-_tkhtmlview_
-```
-pip install tkhtmlview
-```
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Use HTML In Your Tkinter App](https://github.com/brian-emarquez/Python-Course/blob/master/Python%20Tkinter%20How%20To%20Use%20HTML%20In%20Your%20Tkinter%20App/readme.md)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
->>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
-
-## Python Tkinter How To Use Images as Backgrounds
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Use Images as Backgrounds](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Use%20Images%20as%20Backgrounds)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  | 
-
-
-
-## Python Tkinter How To Use The Message Widget For Blocks of Text
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To Use The Message Widget For Blocks of Text](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20Use%20The%20Message%20Widget%20For%20Blocks%20of%20Text)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter How To add Excel Spreadsheet columns to listbox
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To add Excel Spreadsheet columns to listbox](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20add%20Excel%20Spreadsheet%20columns%20to%20listbox)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How To ser Tab Order and Focus
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How To ser Tab Order and Focus](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20To%20ser%20Tab%20Order%20and%20Focus)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How Validate an Entry Widget Integer
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How Validate an Entry Widget Integer](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20Validate%20an%20Entry%20Widget%20Integer)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter How to Center Windows on the Screen
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Center Windows on the Screen](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Center%20Windows%20on%20the%20Screen)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter How to Open External Programns
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Open External Programns](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Open%20External%20Programns)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How to Reset a Spinbox with Tkinter
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Reset a Spinbox with Tkinter](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Reset%20a%20Spinbox%20with%20Tkinter)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How to Resize Images
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Resize Images](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Resize%20Images)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How to Resize a Window Dynamically
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Resize a Window Dynamically](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Resize%20a%20Window%20Dynamically)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter How to Unlock the Hidden Keys of f a Widget
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter How to Unlock the Hidden Keys of f a Widget](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20How%20to%20Unlock%20the%20Hidden%20Keys%20of%20f%20a%20Widget)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Image Buttons and Rounded Buttons
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Image Buttons and Rounded Buttons](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Image%20Buttons%20and%20Rounded%20Buttons)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes | :heavy_check_mark:  |
-
-
-
-## Python Tkinter Keyboard Event Binding
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Keyboard Event Binding](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Keyboard%20Event%20Binding)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter List Boxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter List Boxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20List%20Boxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Lookup Customer By Last Name CRM
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Lookup Customer By Last Name CRM](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Lookup%20Customer%20By%20Last%20Name%20CRM)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Lookup all CustomersCRM
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Lookup all CustomersCRM](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Lookup%20all%20CustomersCRM)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter MariaDB
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter MariaDB](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20MariaDB)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Matplolib Charts
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Matplolib Charts](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Matplolib%20Charts)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Menu Bars
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Menu Bars](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Menu%20Bars)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Message Boxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Message Boxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Message%20Boxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Mouse On Hover Image Animation
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Mouse On Hover Image Animation](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Mouse%20On%20Hover%20Image%20Animation)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Move Canvas shapes with Arrow Keys
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Move Canvas shapes with Arrow Keys](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Move%20Canvas%20shapes%20with%20Arrow%20Keys)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Multiple CRM search Results
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Multiple CRM search Results](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Multiple%20CRM%20search%20Results)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter On Off Button Switch
-
-![python](../images/on-off.gif)
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter On-Off Button Switch](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20On-Off%20Button%20Switch)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Open Excell Spreadsheet
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Open Excell Spreadsheet](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Open%20Excell%20Spreadsheet)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Open Files Dialog Box
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Open Files Dialog Box](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Open%20Files%20Dialog%20Box)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Overwrite Grid Labels
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Overwrite Grid Labels](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Overwrite%20Grid%20Labels)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Paned Windows
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Paned Windows](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Paned%20Windows)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Positioning 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Positioning](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Positioning)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Progress Bars 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Progress Bars](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Progress%20Bars)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Radio Butttons 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Radio Butttons](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Radio%20Butttons)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Random Winner Generador
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Random Winner Generador](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Random%20Winner%20Generador)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Read and Write to Text Files
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Read and Write to Text Files](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Read%20and%20Write%20to%20Text%20Files)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Remove Labels
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Remove Labels](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Remove%20Labels)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Right Click Menu Popups
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Right Click Menu Popups](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Right%20Click%20Menu%20Popups)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Rock Paper Scissors Game 
-
-### Crear Archivo Python por CMD
-
-```
-ni archivo.py
-```
-### Crear carpeta por CMD
-
-```
-md archivo
-```
-
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Rock Paper Scissors Game](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Rock%20Paper%20Scissors%20Game)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Save To Dat File Instead of Databases
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Save To Dat File Instead of Databases](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Save%20To%20Dat%20File%20Instead%20of%20Databases)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Secret Label Copying Hach
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Secret Label Copying Hach](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Secret%20Label%20Copying%20Hach)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Sliders
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Sliders](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Sliders)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Sounds and Music
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Sounds and Music](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Sounds%20and%20Music)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Spinboxes
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Spinboxes](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Spinboxes)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Standalone EXE Executable 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Standalone EXE Executable](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Standalone%20EXE%20Executable)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Text Bold and Italics Text
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Text Bold and Italics Text](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Text%20Bold%20and%20Italics%20Text)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Text Box 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Text-Box](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Text-Box)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Threading
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Threading](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Threading)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Tic Tac Toe Game
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Tic Tac Toe Game](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Tic%20Tac%20Toe%20Game)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Tile Matching Game 
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Tile Matching Game ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Tile%20Matching%20Game)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Tile Matching Game ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Tile%20Matching%20Game%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Timers and Clocks 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Timers and Clocks](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Timers%20and%20Clocks)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Transparent Windows
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Transparent Windows](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Transparent%20Windows)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Treeview
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Treeview](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview II add Remove Records](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20II%20add%20Remove%20Records)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview III Color and Style](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20III%20Color%20and%20Style)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview IV Striped Rows](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20IV%20Striped%20Rows)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview V Scrollbar](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20V%20Scrollbar)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview VI update records](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20VI%20update%20records)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Treeview VII Binding and Moving Rows](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Treeview%20VII%20Binding%20and%20Moving%20Rows)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Python Tkinter Undo and Redo Text Button 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Undo and Redo Text Button](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Undo%20and%20Redo%20Text%20Button)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Unicode Character & Special Characters
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Unicode Character & Special Characters](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Unicode%20Character%20%26%20Special%20Characters)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Update MariaDb records
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Update MariaDb records](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Update%20MariaDb%20records)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Update a Record
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Update a Record](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Update%20a%20Record)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-| [Python Tkinter Update a Record II](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Update%20a%20Record%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Using Config to update
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Config to update](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Config()%20to%20update)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Using Databases
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Databases](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Databases)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Using Excel Spreadsheets
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Excel Spreadsheets](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Excel%20Spreadsheets)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Using Frames with Menus
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Frames with Menus](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Frames%20with%20Menus)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-
-## Python Tkinter Using Icons Image
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Icons Image](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Icons%2C%20Image)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Using Other Python Programs in you App
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Using Other Python Programs in you App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Using%20Other%20Python%20Programs%20in%20you%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Window Resizer Control Panel
-
-![python](../images/resize.gif)
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Window Resizer Control Panel](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Window%20Resizer%20Control%20Panel)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Word Jumble Game 
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:|
-| [Python Tkinter Word Jumble Game ](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Word%20Jumble%20Game)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |   :heavy_check_mark:  |
-| [Python Tkinter Word Jumble Game II](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Word%20Jumble%20Game%20II)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter how To Create a Splash Screen
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter how To Create a Splash Screen](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20how%20To%20Create%20a%20Splash%20Screen)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter one SIded Widget Padding
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter one SIded Widget Padding](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20one%20SIded%20Widget%20Padding)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python tkinter How to Disable or Delete a Menu item
-
-| Carpeta      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python tkinter How to Disable or Delete a Menu item](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20tkinter%20How%20to%20Disable%20or%20Delete%20a%20Menu%20item)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Build A Wikipedia Search App
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/wikipedia.gif" />
-    </td>
-  </tr>
-</table>
-
-
-| File      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Build A Wikipedia Search App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20Wikipedia%20Search%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-## Build A Strong Password Generator App
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/password.gif" />
-    </td>
-  </tr>
-</table>
-
-
-| File      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Build A Strong Password Generator App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20Strong%20Password%20Generator%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-
-## Python Tkinter Build A Currency Converter App
-
-<table>
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/convertDolar.gif" />
-    </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/solar.png" />
-    </td>
-  </tr>
-</table>
-
-| File      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build A Currency Converter App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20Currency%20Converter%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
-##  Add Functionality To Treeview CRM App
-
-| File      | Link         |   Home     |  Code       | Version     | Estado      |
-|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-----------:| 
-| [Python Tkinter Build A Currency Converter App](https://github.com/brian-emarquez/Python-Course/tree/master/Python%20Tkinter%20Build%20A%20Currency%20Converter%20App)          |     :heavy_check_mark:      | ⬅️ [Atras](#Tabla-de-contenidos) | yes | yes |  :heavy_check_mark:  |
-
----
-
-
-## Python Advance
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/advance.jpg" />
-      <h4 align="center"> Pythonista or Pythoneer </h4>
-    </td>
-  </tr>
-</table>
-
-
-
-## Easy recognition
-
-
-|Number | File         | Link        |     Code    | Version     | Estado      |  Atras  |  Home   |
-|:-----:|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-------:|:-------:| 
-|B1     | [Easy recognition](https://github.com/brian-emarquez/Python-Course/tree/master/Keylogger) | :heavy_check_mark: | yes | yes | :heavy_check_mark: | ⏪ [Atras](https://github.com/brian-emarquez) |◀️ [Tabla de contenidos](#Python-Hacking) |
-
-
-## Keylogger
-
-
-|Number | File         | Link        |     Code    | Version     | Estado      |  Atras  |  Home   |
-|:-----:|--------------|:-----------:|:-----------:|:-----------:|:-----------:|:-------:|:-------:| 
-|B2     | [Keylogger](https://github.com/brian-emarquez/Python-Course/tree/master/Keylogger) | :heavy_check_mark: | yes | yes | :heavy_check_mark: | ⏪ [Atras](https://github.com/brian-emarquez) |◀️ [Tabla de contenidos](#Python-Hacking) |
-
-
-
-
-
-
-
-
----
-
-<table>
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <h4 align="center"> Artificial Intelligence </h4>
-      <img align="center" style="padding=0;" src="./Images/neyronal.jpg" />
-    </td>
-  </tr>
-</table>
-
-## A I Programming with Python
-
-Fundamentos esenciales de la IA: las herramientas de programación (Python, NumPy, PyTorch), las matemáticas (cálculo y álgebra lineal) y las técnicas clave de las redes neuronales (descenso de gradiente y propagación hacia atrás).
-
-### Artificial Intelligence
-
-- Neural networks
-
-Las redes neuronales son un modelo de aprendizaje automático que forma parte de paraguas gigante de la Inteligencia Artificial
-
-
-- Curso de Inteligencia Artificial
-[Artificial Intelligence Link repository](https://github.com/brian-emarquez/Artificial-intelligence).<br>
-
----
-
-## Python Django
-
-Django es un marco web Python de alto nivel que fomenta un desarrollo rápido y un diseño limpio y pragmático. Creado por desarrolladores experimentados, se encarga de gran parte de la molestia del desarrollo web, por lo que puede concentrarse en escribir su aplicación sin necesidad de reinventar la rueda. Es gratis y de código abierto. [Djangoproject](https://www.djangoproject.com/)
-
-
-
-![django](./Images/python-django.png)
-
-- Curso de Python Django
-[Python Django Link repository](https://github.com/brian-emarquez/Python-Django).<br>
-
----
-
-## Python Kivy
-
-Kivy es un marco Python gratuito y de código abierto para desarrollar aplicaciones móviles y otro software de aplicación multitáctil con una interfaz de usuario natural (NUI) . Se distribuye según los términos de la licencia MIT y se puede ejecutar en Android , iOS , GNU / Linux , macOS y Windows .
-
-Kivy es el marco principal desarrollado por la organización Kivy, [3] junto con Python para Android, [4] Kivy iOS, [5] y varias otras bibliotecas destinadas a ser utilizadas en todas las plataformas. En 2012, Kivy obtuvo una subvención de $ 5000 de la Python Software Foundation para trasladarlo a Python 3.3. [6] Kivy también es compatible con Raspberry Pi, que fue financiado a través de Bountysource [Wikipedia](https://en.wikipedia.org/wiki/Kivy_(framework))
-
-
-
-![kivy](./Images/kivy.png)
-
-- Curso de Python Kivy
-[Python Kivy Link repository](https://github.com/brian-emarquez/Python-Kivy).<br>
-
-## Spotify
-🎵 Music Python [List on Spotify 🎤](https://open.spotify.com/playlist/11AwbhmXyh2jKlsHmaxcP9)
-
-<!--<div align="center"><img src="./Images/IA.jpg"></div>-->
----
-## Creditos al Creador del Material 
-
-* [Pildoras Informaticas](https://www.pildorasinformaticas.es/) <br>
-* [Codemy Academy](https://www.pildorasinformaticas.es/) <br>
-* [Itoo.dev Plataforma de educación digital](https://itoo.dev/)
-
----
-
-## Paypal
-
-☕ Invitame un Cafe [PAYPAL](https://www.paypal.com/donate?hosted_button_id=98U3T62494H9Y) 🍵
-
----
-
-## Books
-
-<table align="center">
-  <tr>
-    <td align="center" style="padding=0;width=50%;">
-      <img align="center" style="padding=0;" src="./Images/pythonbook.jpg" />
-    </td>
-  </tr>
-</table>
-
-
-<table>
-
-<tr>
-      <td>Server</td>
-      <td>Name</td>
-      <td>Authors</td>
-      <td>Publisher</td>
-      <td>ISBN</td>
-      <td>Link</td>
-
-</tr>
-
-<tr>
-      <td>OneDrive</td>
-      <td>Automate The Boring Stuff With Python</td>
-      <td>Al Sweigart</td>
-      <td>William Pollock</td>
-      <td>1-59327-992-2</td>
-      <td><a href=https://ucsmedu-my.sharepoint.com/:b:/g/personal/47092136_ucsm_edu_pe/ESWXHtBXbYhFtDjfwHWJA6sBdrrpQ4_D3cJw1ZzpSMk3Aw?e=2VvI0F">Learning Perl</a></td>
-
-</tr>
-  
-<tr>
-      <td>OneDrive</td>
-      <td>Python Crach Course</td>
-      <td>Eric Matthes</td>
-      <td>William Pollock</td>
-      <td>1-59327-603-6</td>
-      <td><a href="https://ucsmedu-my.sharepoint.com/:b:/g/personal/47092136_ucsm_edu_pe/EbZSnheWQM9AuWhzcBGMHKIBu30jzS8exlsG5dCTLicNow?e=NiYn4d">Learning Perl</a></td>
-
-</tr>
-
----
-  
-</table>
-
- <table align="center">
-    <tr>
-      <td colspan="3">A</td>
-        <td>B</td>
-      </tr>
-      <tr>
-        <td>C</td>
-      <td colspan="2"><img align="center" style="padding=0;" src="./Images/sphere.gif" /></td>
-        <td>E</td>
-      </tr>
-      <tr>
-      <td colspan="3">F</td>
-        <td>G</td>
-    </tr>
-</table>
+Distribuido bajo la licencia MIT. Consulta el archivo [LICENCE](./LICENCE).
