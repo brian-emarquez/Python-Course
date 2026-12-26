@@ -27,8 +27,6 @@ ayudaMenu=Menu(barraMenu, tearoff=0)
 ayudaMenu.add_command(label="Licencia")
 ayudaMenu.add_command(label="Acerca de")
 
-<<<<<<< HEAD
-=======
 barraMenu.add_cascade(label="BBDD", menu=bbddMenu)
 barraMenu.add_cascade(label="Borrar", menu=borrarMenu)
 barraMenu.add_cascade(label="CRUD", menu=crudMenu)
@@ -62,23 +60,6 @@ scrollVert=Scrollbar(miFrame, command=textoComentario.yview)
 scrollVert.grid(row=5, column=2, sticky="nsew")
 
 textoComentario.config(yscrollcommand=scrollVert.set)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
->>>>>>> intGrafica
 
 
 root.mainloop()

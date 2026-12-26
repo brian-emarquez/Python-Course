@@ -1,3 +1,4 @@
+from pathlib import Path
 import pickle
 
 class Persona:
@@ -17,7 +18,7 @@ class ListaPersonas:
 
     def __init__ (self):
 
-        listaDePersonas = open("ficheroExterno", "ab+")
+        listaDePersonas = open(Path(__file__).with_name("ficheroExterno"), "ab+")
         listaDePersonas.seek(0)
 
         try:
@@ -40,7 +41,7 @@ class ListaPersonas:
             print(p)
 
     def guardarPersonas(self):
-        listaDePersonas=open("ficheroExterno","wb")
+        listaDePersonas=open(Path(__file__).with_name("ficheroExterno"),"wb")
         pickle.dump(self.personas, listaDePersonas)
         listaDePersonas.close()
         del(listaDePersonas)

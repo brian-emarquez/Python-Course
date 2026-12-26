@@ -224,7 +224,7 @@ Un buen diseño busca además alta **cohesión** (cada clase hace una sola cosa)
 | [Mensajes de WhatsApp](./sendWhatsApp) | Envío programado con `pywhatkit` y Twilio |
 | [Renombrar archivos](./rename) | Renombra reportes según la fecha |
 | [Copiar archivos](./Copy) | Automatiza la copia de archivos |
-| Espacio en disco: [Script](./Disk_usage) · [Ejecutable](./tamanoDisco) | Muestra el espacio total, usado y libre con `psutil` |
+| Espacio en disco: [Script](./Disk_usage) · [Eligiendo el disco](./tamanoDisco) | Muestra el espacio total, usado y libre con `psutil` |
 | [Generar ejecutables](./Generacion%20Ejecutables) | Crear un `.exe` con PyInstaller |
 | [Diccionario](./Proyect%20Dictionary) | Buscador de palabras |
 | [Ahorcado](./Proyect%20Game%20hangmen) | Juego clásico de adivinar palabras |

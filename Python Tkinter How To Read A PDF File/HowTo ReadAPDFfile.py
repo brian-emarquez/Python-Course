@@ -13,7 +13,7 @@ from tkinter import filedialog
 
 root = Tk()
 root.title("Python Tkinter How To Read A PDF File")
-root.iconbitmap("Python Tkinter How To Read A PDF File/icons/adobe.ico")
+root.iconbitmap("Python Tkinter How To Read A PDF File/icons/document.ico")
 root.geometry('500x500')
 
 # Create a Textbox

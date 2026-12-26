@@ -1,4 +1,5 @@
 # Serializacion de Objetos
+from pathlib import Path
 import pickle
 
 
@@ -33,7 +34,7 @@ Coche2=Vehiculos("seat","Leon")
 Coche3=Vehiculos("Renault","Megane")
 
 coches =[Coche1, Coche2, Coche3]
-fichero = open("LosCoches","wb")
+fichero = open(Path(__file__).with_name("LosCoches"),"wb")
 
 pickle.dump(coches, fichero)
 fichero.close()

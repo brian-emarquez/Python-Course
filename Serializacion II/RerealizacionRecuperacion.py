@@ -1,9 +1,10 @@
 # Recuperar Objetos
 
+from pathlib import Path
 import pickle
 from SerializacionII import Vehiculos
 
-ficheroApertura = open("LosCoches","rb")
+ficheroApertura = open(Path(__file__).with_name("LosCoches"),"rb")
 
 misCoches = pickle.load(ficheroApertura)
 
