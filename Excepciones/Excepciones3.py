@@ -1,13 +1,18 @@
-#Excepciones 3
-#Excepcion dentro de una funcion
+# Excepciones 3
+# Excepcion dentro de una funcion
 
-def divide ():
-    
+
+def divide():
+
     try:
-        op1=(float(input("Introduce el primer Numero: ")))
-        op2=(float(input("Introduce el segundo Numero:                                                                         ")))
+        op1 = float(input("Introduce el primer Numero: "))
+        op2 = float(
+            input(
+                "Introduce el segundo Numero:                                                                         "
+            )
+        )
 
-        print("La Division es: " +str(op1/op2))
+        print("La Division es: " + str(op1 / op2))
 
     except ValueError:
         print("Caracteres no aceptados")
@@ -16,8 +21,7 @@ def divide ():
         print("No se aceptar divicion entrer 0")
 
     finally:
-        print("Calculo finalizado")#siempre se ejecutara
+        print("Calculo finalizado")  # siempre se ejecutara
+
 
 divide()
-
-

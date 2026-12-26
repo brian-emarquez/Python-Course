@@ -1,13 +1,16 @@
 # Python Tkinter Read and Write to Text Files
 # Python Tkinter leer y escribir en archivos de texto
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
 
-root.title('Python Tkinter Read and Write to Text Files')
-root.iconbitmap('Python Tkinter Text-Box/panda.ico')
+root.title("Python Tkinter Read and Write to Text Files")
+root.iconbitmap(BASE_DIR.parent / "Python Tkinter Text-Box/panda.ico")
 root.geometry("600x700")
 
 # Read Only r
@@ -17,16 +20,22 @@ root.geometry("600x700")
 # Append Only a (end of file)
 # Append and Read a+ (end of file)
 
+
 def open_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Read and Write to Text Files/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "", title="Open Text File", filetypes=(("Text Files", "*.txt"),)
+    )
     text_file = open(text_file, "r")
     stuff = text_file.read()
 
     my_text.insert(END, stuff)
     text_file.close()
 
+
 def save_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Read and Write to Text Files/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "", title="Open Text File", filetypes=(("Text Files", "*.txt"),)
+    )
     text_file = open(text_file, "w")
     text_file.write(my_text.get(1.0, END))
 

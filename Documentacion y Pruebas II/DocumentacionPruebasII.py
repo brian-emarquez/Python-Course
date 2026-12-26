@@ -3,9 +3,9 @@
 
 import doctest
 
-def areaTriangulo(base , altura):
 
-    #Test 
+def areaTriangulo(base, altura):
+    # Test
     """
     Calcula el area de un triangulo dado
     >>> areaTriangulo(3, 6)
@@ -18,6 +18,7 @@ def areaTriangulo(base , altura):
     'El area del triangulo es 13.5'
 
     """
-    return "El area del triangulo es " +str((base*altura)/2)
+    return "El area del triangulo es " + str((base * altura) / 2)
+
 
 doctest.testmod()

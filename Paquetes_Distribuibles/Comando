@@ -1,2 +1,2 @@
 python setup.py sdist
-pip3 install paqueteCalculos-.1.0.0.tar.gz 
+pip3 install dist/paquetescalculos-1.0.0.tar.gz 

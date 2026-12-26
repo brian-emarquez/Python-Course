@@ -3,35 +3,26 @@
 # Cuadros de lista y desplegables dependientes de Python Tkinter
 ##########################################################
 
+from pathlib import Path
 from tkinter import *
 from tkinter import ttk
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Dependent Drop Downs and List Boxes')
-root.iconbitmap('Python Tkinter Dependent Drop Downs and List Boxes/icons/arrow.ico')
+root.title("Python Tkinter Dependent Drop Downs and List Boxes")
+root.iconbitmap(BASE_DIR / "icons/arrow.ico")
 root.geometry("500x500")
 
 # Creatinf a list of sizes
-sizes = [
-    "Small",
-    "Medium",
-    "Large"
-]
+sizes = ["Small", "Medium", "Large"]
 
 # Create a lsit of colors
-small_colors = [
-    "Red",
-    "Green",
-    "Blue",
-    "Black"
-]
-medium_colors = [
-    "Red",
-    "Green"]
+small_colors = ["Red", "Green", "Blue", "Black"]
+medium_colors = ["Red", "Green"]
 
-large_colors = [
-    "Blue",
-    "Black"]
+large_colors = ["Blue", "Black"]
+
 
 # show small_colors
 def pick_color(e):
@@ -46,6 +37,7 @@ def pick_color(e):
     if my_combo.get() == "Large":
         color_combo.config(value=large_colors)
         color_combo.current(0)
+
 
 # Create a drop Box
 my_combo = ttk.Combobox(root, value=sizes)
@@ -70,6 +62,7 @@ my_list2 = Listbox(my_frame)
 my_list1.grid(row=0, column=0)
 my_list2.grid(row=0, column=1, padx=20)
 
+
 def list_color(e):
     my_list2.delete(0, END)
 
@@ -85,7 +78,8 @@ def list_color(e):
         for item in large_colors:
             my_list2.insert(END, item)
 
-#add items to list1
+
+# add items to list1
 for item in sizes:
     my_list1.insert(END, item)
 

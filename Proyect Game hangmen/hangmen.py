@@ -1,10 +1,25 @@
 import random
+
+
 def hangman():
 
-    word = random.choice(["pugger" , "littlepugger" , "tiger" , "superman" , "thor" , "pokemon" , "avengers" , "savewater" , "earth" , "annable" ])
-    validLetters = 'abcdefghijklmnopqrstuvwxyz'
+    word = random.choice(
+        [
+            "pugger",
+            "littlepugger",
+            "tiger",
+            "superman",
+            "thor",
+            "pokemon",
+            "avengers",
+            "savewater",
+            "earth",
+            "annable",
+        ]
+    )
+    validLetters = "abcdefghijklmnopqrstuvwxyz"
     turns = 10
-    guessmade = ''
+    guessmade = ""
 
     while len(word) > 0:
         main = ""
@@ -20,7 +35,7 @@ def hangman():
             print("You win!")
             break
 
-        print("Guess the word:" , main)
+        print("Guess the word:", main)
         guess = input()
 
         if guess in validLetters:
@@ -54,44 +69,44 @@ def hangman():
                 print("  --------  ")
                 print("     O      ")
                 print("     |      ")
-                print("    / \     ")
+                print(r"    / \     ")
             if turns == 4:
                 print("4 turns left")
                 print("  --------  ")
-                print("   \ O      ")
+                print(r"   \ O      ")
                 print("     |      ")
-                print("    / \     ")
+                print(r"    / \     ")
             if turns == 3:
                 print("3 turns left")
                 print("  --------  ")
-                print("   \ O /    ")
+                print(r"   \ O /    ")
                 print("     |      ")
-                print("    / \     ")
+                print(r"    / \     ")
             if turns == 2:
                 print("2 turns left")
                 print("  --------  ")
-                print("   \ O /|   ")
+                print(r"   \ O /|   ")
                 print("     |      ")
-                print("    / \     ")
+                print(r"    / \     ")
             if turns == 1:
                 print("1 turns left")
                 print("Last breaths counting, Take care!")
                 print("  --------  ")
-                print("   \ O_|/   ")
+                print(r"   \ O_|/   ")
                 print("     |      ")
-                print("    / \     ")
+                print(r"    / \     ")
             if turns == 0:
                 print("You loose")
                 print("You let a kind man die")
                 print("  --------  ")
                 print("     O_|    ")
-                print("    /|\      ")
-                print("    / \     ")
+                print(r"    /|\      ")
+                print(r"    / \     ")
                 break
 
 
 name = input("Enter your name")
-print("Welcome" , name )
+print("Welcome", name)
 print("-------------------")
 print("try to guess the word in less than 10 attempts")
 hangman()

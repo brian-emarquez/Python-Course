@@ -2,15 +2,18 @@
 # Hoja de cálculo de Python Tkinter Open Excell
 
 # pip install pandas
-# pip install xlrd
+# pip install openpyxl
 
+from pathlib import Path
 from tkinter import *
 import pandas as pd
 from tkinter import ttk, filedialog
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Open Excell Spreadsheetx')
-root.iconbitmap('Python Tkinter Open Excell Spreadsheet/icons/excel.ico')
+root.title("Python Tkinter Open Excell Spreadsheetx")
+root.iconbitmap(BASE_DIR / "icons/excel.ico")
 root.geometry("800x400")
 
 # Create Frame
@@ -20,14 +23,14 @@ my_frame.pack(pady=20)
 # Create treeview
 my_tree = ttk.Treeview(my_frame)
 
+
 # File open Function
 def file_open():
     filename = filedialog.askopenfilename(
-
-        initialdir="Python Tkinter Open Excell Spreadsheet/documents",
-        title = "Open A File", 
-        filetype = (("xlsx files", "*.xlsx"), ("All Files", "*.*"))
-        )
+        initialdir=BASE_DIR / "documents",
+        title="Open A File",
+        filetype=(("xlsx files", "*.xlsx"), ("All Files", "*.*")),
+    )
 
     if filename:
         try:
@@ -37,19 +40,19 @@ def file_open():
             my_label.config(text="File couldn't Be Opened.. try again!")
         except FileNotFoundError:
             my_label.config(text="File couldn't Be Found.. try again!")
-    
+
     clear_tree()
 
     # Set up new trereview
     my_tree["column"] = list(df.columns)
     my_tree["show"] = "headings"
 
-    #loop thru column list
+    # loop thru column list
     for column in my_tree["column"]:
         my_tree.heading(column, text=column)
 
     # Put data in trereView
-    df_rows = df.to_numpy(). tolist()
+    df_rows = df.to_numpy().tolist()
     for row in df_rows:
         my_tree.insert("", "end", values=row)
 
@@ -59,6 +62,7 @@ def file_open():
 
 def clear_tree():
     my_tree.delete(*my_tree.get_children())
+
 
 # Add a menu
 my_menu = Menu(root)

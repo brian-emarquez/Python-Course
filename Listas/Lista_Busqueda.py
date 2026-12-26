@@ -1,6 +1,6 @@
-#Buscar en Listas
-buscar = [1,1,2,3,4,"brian"]
-print (3 in buscar)
+# Buscar en Listas
+buscar = [1, 1, 2, 3, 4, "brian"]
+print(3 in buscar)
 
 print("==============================================================")
 # en que indice se encuentra

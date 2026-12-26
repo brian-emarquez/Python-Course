@@ -1,15 +1,12 @@
-
 # Documentacion y Pruebas II
 # Modulo doctest
 
 
-
 def compruebaMail(mailUsuario):
-
-    #TEST
+    # TEST
     """
-    la funcion compruebaMail evalue un mail 
-    recibido en busca de la @ si tiene una @ es correcto, 
+    la funcion compruebaMail evalue un mail
+    recibido en busca de la @ si tiene una @ es correcto,
     si tiene mas de una @ es incorrecto si la @
     esta a final es incorrecto
 
@@ -27,12 +24,17 @@ def compruebaMail(mailUsuario):
 
     """
 
-    arroba=mailUsuario.count('@')
-    if (arroba!=1 or mailUsuario.rfind('@') == (len(mailUsuario)-1) or mailUsuario.find('@')==0):
+    arroba = mailUsuario.count("@")
+    if (
+        arroba != 1
+        or mailUsuario.rfind("@") == (len(mailUsuario) - 1)
+        or mailUsuario.find("@") == 0
+    ):
         return False
     else:
         return True
 
 
 import doctest
+
 doctest.testmod()

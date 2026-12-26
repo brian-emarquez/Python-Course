@@ -1,33 +1,43 @@
 from random import randint
 import random
 
-answer_list=[]
+answer_list = []
 
 global our_states
-our_states = ['california', 'florida', 'illinois', 'kentucky','nebraska', 'nevada', 'newyork', 'oregon', 'texas']
+our_states = [
+    "california",
+    "florida",
+    "illinois",
+    "kentucky",
+    "nebraska",
+    "nevada",
+    "newyork",
+    "oregon",
+    "texas",
+]
 
 global our_state_capitals
 our_state_capitals = {
-'california':"sacramento",
-'florida':"tallahasse", 
-'illinois':"sorinfield", 
-'kentucky':"frankfort",
-'nebraska': "lincoln", 
-'nevada':"carson city", 
-'newyork': "albany", 
-'oregon': "salem", 
-'texas':"austin"
+    "california": "sacramento",
+    "florida": "tallahasse",
+    "illinois": "sorinfield",
+    "kentucky": "frankfort",
+    "nebraska": "lincoln",
+    "nevada": "carson city",
+    "newyork": "albany",
+    "oregon": "salem",
+    "texas": "austin",
 }
 
 # Generate a random number
 global rando
-rando = randint(0, len(our_states)-1)
+rando = randint(0, len(our_states) - 1)
 
 # print(our_states[rando])
 # print (our_state_capitals[our_states[rando]])
 
 answer = our_states[rando]
-'''
+"""
 # add our first random selection to our anwer_list list
 answer_list.append(our_states[rando])
 
@@ -53,12 +63,12 @@ answer_list.append(our_states[rando])
 
 print(answer_list)
 print(answer)
-'''
+"""
 count = 1
 while count < 4:
     # if first selection, make it our answer
-    rando = randint(0, len(our_states)-1)
-    if count == 1: 
+    rando = randint(0, len(our_states) - 1)
+    if count == 1:
         answer = our_states[rando]
 
     # add our first selection to a new list
@@ -78,5 +88,3 @@ random.shuffle(answer_list)
 print(answer_list)
 
 print(our_state_capitals[answer])
-
-

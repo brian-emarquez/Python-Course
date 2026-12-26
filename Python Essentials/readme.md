@@ -13,11 +13,11 @@
 
 ```python	
 # insertar un elemento en un índice en específico
-nombres.insert(1, 'Octavio')
+nombres.insert(1, "Octavio")
 print(nombres)
 
 # remover un elemento
-nombres.remove('Octavio')
+nombres.remove("Octavio")
 print(nombres)
 
 # remover el último valor agregado

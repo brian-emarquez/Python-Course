@@ -1,22 +1,28 @@
 # Python Tkinter Create Tabs in Your GUI Interface Using Notebook
 # Python Tkinter Cree pestañas en su interfaz GUI usando Notebook
 
+from pathlib import Path
 from tkinter import *
 from tkinter import ttk
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Create Tab in Your GUI')
-root.iconbitmap('Python Tkinter Create Tab in Your GUI/api.ico')
+root.title("Python Tkinter Create Tab in Your GUI")
+root.iconbitmap(BASE_DIR / "api.ico")
 root.geometry("500x500")
 
 my_notebook = ttk.Notebook(root)
 my_notebook.pack(pady=15)
 
+
 def hide():
-    my_notebook.hide(1) #  Muestra el primner tab
+    my_notebook.hide(1)  #  Muestra el primner tab
+
 
 def show():
     my_notebook.add(my_frame2, text="Red tab")
+
 
 def select():
     my_notebook.select(1)
@@ -42,5 +48,3 @@ my_button3 = Button(my_frame1, text="Navigate", command=select).pack(pady=10)
 
 
 root.mainloop()
-
-

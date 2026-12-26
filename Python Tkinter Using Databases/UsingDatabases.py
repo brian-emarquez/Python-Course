@@ -1,23 +1,25 @@
 # Python Tkinter Using Databases
 
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
 import sqlite3
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Learn to Tkinter')
-root.iconbitmap('Python Tkinter Using Databases/db.ico')
-root.geometry("400x400") 
+root.title("Learn to Tkinter")
+root.iconbitmap(BASE_DIR / "db.ico")
+root.geometry("400x400")
 
 # Databases
 # Create a database or connect to one
-conn = sqlite3.connect('Python Tkinter Using Databases/address_book.db')
+conn = sqlite3.connect(BASE_DIR / "address_book.db")
 
 # create cursor
 c = conn.cursor()
 
 # Create Tables
-c. execute("""CREATE TABLE adreesses (
+c.execute("""CREATE TABLE IF NOT EXISTS adreesses (
             first_name text, 
             last_name text,
             address text,

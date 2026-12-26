@@ -1,16 +1,16 @@
 # dict (key, value)
 diccionario = {
-    'IDE':'Integrated Development Environment',
-    'OOP':'Object Oriented Programming',
-    'DBMS':'Database Management System'
+    "IDE": "Integrated Development Environment",
+    "OOP": "Object Oriented Programming",
+    "DBMS": "Database Management System",
 }
 print(diccionario)
-#largo
+# largo
 print(len(diccionario))
 # acceder a un elemento (key)
-print( diccionario['IDE'])
+print(diccionario["IDE"])
 # otra forma de recuperar un elemento
-print(diccionario.get('OOP'))
+print(diccionario.get("OOP"))
 # modificando elementos
-diccionario['IDE'] = 'integrated development environment'
+diccionario["IDE"] = "integrated development environment"
 print(diccionario)

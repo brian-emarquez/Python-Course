@@ -1,0 +1,40 @@
+# Librerías de los ejemplos. Los temas básicos no necesitan ninguna.
+# No incluye Qt, Cufflinks ni tortoise-tts: consulta el README.
+
+# Tkinter
+pillow
+tkcalendar
+tkhtmlview
+PyPDF2
+pygame-ce
+mutagen
+
+# Datos y gráficos
+numpy
+pandas
+openpyxl
+matplotlib
+plotly
+
+# Bases de datos
+mysql-connector-python
+mariadb
+pyodbc
+
+# Web y APIs
+requests
+beautifulsoup4
+wikipedia
+yt-dlp
+
+# Automatización
+psutil
+schedule
+pywhatkit
+twilio
+pynput
+pywin32; sys_platform == "win32"
+
+# Visión por computadora
+opencv-contrib-python
+imutils

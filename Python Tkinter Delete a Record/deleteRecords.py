@@ -1,18 +1,20 @@
 # Python Tkinter Delete A Records our Database
 # Python Tkinter Delete A Records nuestra base de datos
 
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
 import sqlite3
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Delete a Record')
-root.iconbitmap('Python Tkinter Delete a Record/db.ico')
-root.geometry("380x550") 
+root.title("Python Tkinter Delete a Record")
+root.iconbitmap(BASE_DIR / "db.ico")
+root.geometry("380x550")
 
 # Databases
 # Create a database or connect to one
-conn = sqlite3.connect('Python Tkinter Delete a Record/address_book.db')
+conn = sqlite3.connect(BASE_DIR / "address_book.db")
 
 # create cursor
 c = conn.cursor()
@@ -27,38 +29,42 @@ c = conn.cursor()
             zipcode integer
             )""")
 '''
+
+
 # Create Function to delete a Record
 def delete():
     # create a database or conect to one
-    conn = sqlite3.connect('Python Tkinter Delete a Record/address_book.db')
+    conn = sqlite3.connect(BASE_DIR / "address_book.db")
     c = conn.cursor()
 
-    #query the database
-    c.execute("DELETE from adreesses WHERE oid = " + delete_box.get())
-    
+    # query the database
+    c.execute("DELETE from adreesses WHERE oid = ?", (delete_box.get(),))
+
     delete_box.delete(0, END)
 
     conn.commit()
     conn.close()
 
+
 # Create submit Function For database
 def submit():
 
-    conn = sqlite3.connect('Python Tkinter Delete a Record/address_book.db')
-    
-    c = conn.cursor()
-    
-    c.execute("INSERT INTO adreesses VALUES(:f_name, :l_name, :address, :city, :state, :zipcode)",
+    conn = sqlite3.connect(BASE_DIR / "address_book.db")
 
+    c = conn.cursor()
+
+    c.execute(
+        "INSERT INTO adreesses VALUES(:f_name, :l_name, :address, :city, :state, :zipcode)",
         {
-            'f_name': f_name.get(),
-            'l_name': l_name.get(),
-            'address': address.get(),
-            'city': city.get(),
-            'state': state.get(),
-            'zipcode': zipcode.get()
-        })
-    
+            "f_name": f_name.get(),
+            "l_name": l_name.get(),
+            "address": address.get(),
+            "city": city.get(),
+            "state": state.get(),
+            "zipcode": zipcode.get(),
+        },
+    )
+
     conn.commit()
     conn.close()
 
@@ -70,26 +76,29 @@ def submit():
     state.delete(0, END)
     zipcode.delete(0, END)
 
-#Create Query Function
+
+# Create Query Function
+
 
 def query():
-    conn = sqlite3.connect('Python Tkinter Delete a Record/address_book.db')
+    conn = sqlite3.connect(BASE_DIR / "address_book.db")
     c = conn.cursor()
 
-    #query the databaseç
+    # query the databaseç
     c.execute("SELECT * , oid FROM adreesses ")
     records = c.fetchall()  # fetchone, fetchmany(45)
     print(records)
 
-    print_records = ''
+    print_records = ""
     for record in records:
         print_records += str(record[0]) + " " + str(record[1]) + " " + "\t" + str(record[6]) + "\n"
-    
+
     query_label = Label(root, text=print_records)
     query_label.grid(row=11, column=0, columnspan=2)
 
     conn.commit()
     conn.close()
+
 
 # Create Text Boxes
 f_name = Entry(root, width=30)
@@ -136,7 +145,7 @@ delete_box_label = Label(root, text="Delete ID")
 delete_box_label.grid(row=9, column=0, pady=5)
 
 
-#Create submit button
+# Create submit button
 submit_btn = Button(root, text="Add record to Database", command=submit)
 submit_btn.grid(row=6, column=0, columnspan=2, pady=10, padx=10, ipadx=100)
 

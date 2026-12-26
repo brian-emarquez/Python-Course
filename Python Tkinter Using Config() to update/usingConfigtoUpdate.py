@@ -1,11 +1,14 @@
 # Python Tkinter Using.config() to update Widgets
-# 
+#
 
+from pathlib import Path
 from tkinter import *
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Using Config() to update')
-root.iconbitmap('Python Tkinter Using Config() to update/avatar.ico')
+root.title("Python Tkinter Using Config() to update")
+root.iconbitmap(BASE_DIR / "avatar.ico")
 root.geometry("400x600")
 
 
@@ -14,8 +17,9 @@ def something():
     root.config(bg="blue")
     my_button.config(text="You've been configged", state=DISABLED, pady=30)
 
+
 global my_label
-my_label = Label (root, text="This is my Text", font=("helvetica", 17))
+my_label = Label(root, text="This is my Text", font=("helvetica", 17))
 my_label.pack(pady=10)
 
 global my_button

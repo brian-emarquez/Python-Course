@@ -1,14 +1,17 @@
 # Python Tkinter Build A text Editor II - Open and Save as Files
 # Python Tkinter Build A editor de texto
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
-from tkinter import font
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
-root.title('Python Tkinter Build A text Editor II')
-root.iconbitmap('Python Tkinter Build A text Editor II/icons/document.ico')
+root.title("Python Tkinter Build A text Editor II")
+root.iconbitmap(BASE_DIR / "icons/document.ico")
 root.geometry("1000x660")
+
 
 # Create New File Function
 def new_file():
@@ -18,22 +21,32 @@ def new_file():
     root.title("New File - TextPad!")
     status_bar.config(text="New File        ")
 
+
 # Open Files
 def open_file():
     # Delete Precios Text
     my_text.delete("1.0", END)
 
     # Grab Filename
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Build A text Editor II/documents/", title="Open File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
-    
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "documents/",
+        title="Open File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
+
     # Updaet status bars
     name = text_file
-    status_bar.config(text=f'{name}         ')
-    name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor II/documents/", "")
-    root.title(f'{name} - TextPad!')
+    status_bar.config(text=f"{name}         ")
+    name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+    root.title(f"{name} - TextPad!")
 
     # Open the File
-    text_file = open(text_file, 'r')
+    text_file = open(text_file, "r")
     stuff = text_file.read()
 
     # Close the opened file
@@ -42,20 +55,32 @@ def open_file():
     # Add File textbox
     my_text.insert(END, stuff)
 
-#Save as file
+
+# Save as file
 def save_as_file():
-    text_file = filedialog.asksaveasfilename(defaultextension=".*", initialdir="C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor II/documents/", title="Save File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
+    text_file = filedialog.asksaveasfilename(
+        defaultextension=".*",
+        initialdir=BASE_DIR / "documents/",
+        title="Save File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
     if text_file:
         # Updates Status Bars
         name = text_file
-        status_bar.config(text=f'{name}         ')
-        name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor II/documents/", "")
-        root.title(f'{name} - TextPad!')
-        
+        status_bar.config(text=f"{name}         ")
+        name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+        root.title(f"{name} - TextPad!")
+
         # Save File
         text_file = open(text_file, "w")
         text_file.write(my_text.get(1.0, END))
         text_file.close()
+
 
 # Creare Main Frame
 my_frame = Frame(root)
@@ -66,7 +91,16 @@ text_scroll = Scrollbar(my_frame)
 text_scroll.pack(side=RIGHT, fill=Y)
 
 # Create Text Box
-my_text = Text(my_frame, width=97, height=25, font=("Helvetica", 16), selectbackground="#4FDECD", selectforeground="black", undo=True, yscrollcommand=text_scroll.set)
+my_text = Text(
+    my_frame,
+    width=97,
+    height=25,
+    font=("Helvetica", 16),
+    selectbackground="#4FDECD",
+    selectforeground="black",
+    undo=True,
+    yscrollcommand=text_scroll.set,
+)
 my_text.pack()
 
 # Configure our Scroolbar
@@ -76,7 +110,7 @@ text_scroll.config(command=my_text.yview)
 my_menu = Menu(root)
 root.config(menu=my_menu)
 
-#A Add File Menu
+# A Add File Menu
 file_menu = Menu(my_menu, tearoff=False)
 my_menu.add_cascade(label="File", menu=file_menu)
 file_menu.add_command(label="New", command=new_file)

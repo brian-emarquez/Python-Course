@@ -1,9 +1,10 @@
-#Excepciones 4
+# Excepciones 4
+
 
 def evalua(edad):
-    if edad<0:
+    if edad < 0:
         raise TypeError("No se permite edades negativas")
-    if edad<20:
+    if edad < 20:
         return "Eres muy Joven"
     elif edad < 40:
         return "Eres joven"
@@ -11,9 +12,6 @@ def evalua(edad):
         return " Eres Maduro"
     elif edad < 100:
         return " Cuidate..."
-    
 
 
 print(evalua(-18))
-    
-    

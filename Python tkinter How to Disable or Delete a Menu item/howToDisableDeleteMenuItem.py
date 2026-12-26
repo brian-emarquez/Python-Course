@@ -1,35 +1,44 @@
 #  Python tkinter How to Disable or Delete a Menu item
 #  Python tkinter Cómo deshabilitar o eliminar un elemento del menú
 
+from pathlib import Path
 from tkinter import *
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
 root.title("Python Tkinter How to Disable or Delete a Menu item")
-root.iconbitmap("Python Tkinter How to Disable or Delete a Menu item/icons/cat_blacK.ico")
-root.geometry('500x500')
+root.iconbitmap(BASE_DIR / "icons/cat_blacK.ico")
+root.geometry("500x500")
+
 
 def new():
     pass
 
+
 def open():
     pass
+
 
 # Disable the New Menue Item
 def disable_new():
     file_menu.entryconfig("New", state="disabled")
 
+
 # Enable the new Menu Item
 def enable_new():
     file_menu.entryconfig("New", state="normal")
 
+
 def delete_new():
     file_menu.delete("New")
+
 
 # Create Menu
 my_menu = Menu(root)
 root.config(menu=my_menu)
 
-#ass menu Items
+# ass menu Items
 file_menu = Menu(my_menu, tearoff=False)
 my_menu.add_cascade(label="File", menu=file_menu)
 

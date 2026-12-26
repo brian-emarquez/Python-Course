@@ -1,45 +1,59 @@
 # Python Tkinter Build a Geography Flashcard III
 # Python Tkinter Construye una tarjeta de geografía
 
+from pathlib import Path
 from tkinter import *
 from PIL import ImageTk, Image
 from random import randint
 
+BASE_DIR = Path(__file__).resolve().parent
+
 
 root = Tk()
-root.title('Python Tkinter Build a Geography Flashcard III')
-root.iconbitmap('Python Tkinter Build a Geography Flashcard III/avatar.ico')
+root.title("Python Tkinter Build a Geography Flashcard III")
+root.iconbitmap(BASE_DIR / "avatar.ico")
 root.geometry("500x600")
+
 
 # Create answer function
 def state_answer():
 
     answer = answer_input.get()
-    answer = answer.replace(" ", "") # Remplaza, quitando el espacio
+    answer = answer.replace(" ", "")  # Remplaza, quitando el espacio
 
     # Determine if our answer if right or wring!
     if answer.lower() == our_states[rando]:
         response = "Correct!"
     else:
-        response="Incorrect!"
+        response = "Incorrect!"
 
     answer_label.config(text=response)
+
 
 # Create state flascard Function
 def states():
     # Hide previous frames
-    hice_all_frames() # borra el frame anterior
+    hice_all_frames()  # borra el frame anterior
     state_frame.pack(fill="both", expand=1)
-    #my_label = Label(state_frame, text="States").pack()
+    # my_label = Label(state_frame, text="States").pack()
 
     # Create list of state names
     global our_states
-    our_states = ['california', 'florida', 'illinois', 'kentucky','nebraska', 'newyork', 'oregon', 'texas']
+    our_states = [
+        "california",
+        "florida",
+        "illinois",
+        "kentucky",
+        "nebraska",
+        "newyork",
+        "oregon",
+        "texas",
+    ]
 
     # Generate a random number
     global rando
-    rando = randint(0, len(our_states)-1)
-    state = "Python Tkinter Build a Geography Flashcard III/states/" + our_states[rando] + ".png"
+    rando = randint(0, len(our_states) - 1)
+    state = f"{BASE_DIR}/states/" + our_states[rando] + ".png"
 
     # Create our State Images
     global state_image
@@ -49,7 +63,7 @@ def states():
 
     # Create a aswer input box
     global answer_input
-    answer_input = Entry (state_frame, font=("Helvetica", 18))
+    answer_input = Entry(state_frame, font=("Helvetica", 18))
     answer_input.pack(pady=15)
 
     # Create Button randomize state Images
@@ -62,19 +76,22 @@ def states():
 
     # Create a Label to tell us if we got the answer right or not
     global answer_label
-    answer_label = Label(state_frame, text="",  font=("Helvetica", 18))
+    answer_label = Label(state_frame, text="", font=("Helvetica", 18))
     answer_label.pack(pady=15)
+
 
 # Create State Capital Flashcard Function
 def state_capitals():
     # Hide previous frames
-    hice_all_frames() # borra el frame anterior
+    hice_all_frames()  # borra el frame anterior
     state_capitals_frame.pack(fill="both", expand=1)
-    #my_label = Label(state_capitals_frame, text="States Capitals").pack()
+    # my_label = Label(state_capitals_frame, text="States Capitals").pack()
+
 
 # Create our Menu
 my_menu = Menu(root)
 root.config(menu=my_menu)
+
 
 # Hide all previous frames
 def hice_all_frames():
@@ -86,6 +103,7 @@ def hice_all_frames():
 
     state_frame.pack_forget()
     state_capitals_frame.pack_forget()
+
 
 # Create Geography Menu Items
 states_menu = Menu(my_menu)

@@ -1,53 +1,59 @@
 # Python Tkinter Add Input Boxes For Our CRM Tool
 # Python Tkinter agrega cuadros de entrada para nuestra herramienta CRM
 
+import os
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
-#import mysql.connector
+
+# import mysql.connector
 import mysql.connector as mariadb
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Add Input Boxes For Our CRM Tool')
-root.iconbitmap('Python Tkinter Add Input Boxes For Our CRM Tool/check.ico')
-root.geometry("400x600") 
+root.title("Python Tkinter Add Input Boxes For Our CRM Tool")
+root.iconbitmap(BASE_DIR / "check.ico")
+root.geometry("400x600")
 
 # Connect DATABASE
 mydb = mariadb.connect(
-#mydb = mysql.connector.connect(
+    # mydb = mysql.connector.connect(
     host="127.0.0.1",
-    port = 3307,
+    port=3307,
     user="briandb",
-    password="briandb",
-    database = "cmd"
+    password=os.getenv("DB_PASSWORD", ""),
+    database="cmd",
 )
 
-#Check to see if connection to MYSQL was created
+# Check to see if connection to MYSQL was created
 print(mydb)
 
-#create a cursor and initialize it
+# create a cursor and initialize it
 my_cursor = mydb.cursor()
 
 # Create Database
-#my_cursor.execute("CREATE DATABASE cmd")
+# my_cursor.execute("CREATE DATABASE cmd")
 
-# Test to seee if database was created 
-#my_cursor.execute("SHOW DATABASES")
-#print(my_cursor)
-#for db in my_cursor:
+# Test to seee if database was created
+# my_cursor.execute("SHOW DATABASES")
+# print(my_cursor)
+# for db in my_cursor:
 #    print(db)
 
 # Drop Table
-#my_cursor.execute("DROP TABLE customers")
+# my_cursor.execute("DROP TABLE customers")
 
 # Create Table
-my_cursor.execute("CREATE TABLE IF NOT EXISTS customers (first_name VARCHAR(255),\
+my_cursor.execute(
+    "CREATE TABLE IF NOT EXISTS customers (first_name VARCHAR(255),\
     last_name VARCHAR(255), \
     zipcade INT(10), \
     price_paid DECIMAL(10, 2),\
-    user_id INT AUTO_INCREMENT PRIMARY KEY)")
+    user_id INT AUTO_INCREMENT PRIMARY KEY)"
+)
 
 # Alter Table
-#my_cursor.execute("ALTER TABLE customers ADD (\
+# my_cursor.execute("ALTER TABLE customers ADD (\
 #    email VARCHAR(255),\
 #    address_1 VARCHAR(255), \
 #    address_2  VARCHAR(255), \
@@ -59,10 +65,10 @@ my_cursor.execute("CREATE TABLE IF NOT EXISTS customers (first_name VARCHAR(255)
 #    dicount_code VARCHAR(255))")
 
 # Show table
-#my_cursor.execute("SELECT * FROM customers")
-#print(my_cursor.description)
+# my_cursor.execute("SELECT * FROM customers")
+# print(my_cursor.description)
 
-#for thing in my_cursor.description:
+# for thing in my_cursor.description:
 #    print(thing)
 
 
@@ -82,8 +88,9 @@ def clear_fields():
     dicount_cod_box.delete(0, END)
     price_paid_box.delete(0, END)
 
-#create label
-title_label = Label (root, text="MariaDb customer database", font=("helvetica", 16))
+
+# create label
+title_label = Label(root, text="MariaDb customer database", font=("helvetica", 16))
 title_label.grid(row=0, column=0, columnspan=2, pady="10")
 
 # create Main to Enter customer Data
@@ -97,19 +104,35 @@ zipcade_label = Label(root, text="Zipcode").grid(row=7, column=0)
 country_label = Label(root, text="Country").grid(row=8, column=0)
 phone_label = Label(root, text="Phone Number").grid(row=9, column=0)
 email_label = Label(root, text="Email Address").grid(row=10, column=0)
-#username_label = Label(root, text="Username").grid(row=11, column=0)
+# username_label = Label(root, text="Username").grid(row=11, column=0)
 payment_method_label = Label(root, text="Payment Method").grid(row=11, column=0)
 dicount_code_label = Label(root, text="Discount Code").grid(row=12, column=0)
 price_paid_label = Label(root, text="Price Paid").grid(row=13, column=0)
 
+
 # Submit cistomer To Database
 def add_customer():
     sql_command = "INSERT INTO customers(first_name, last_name, address_1, address_2, city, state, zipcade, country, phone, email, payment_method, dicount_code, price_paid) Values (%s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s, %s)"
-    values = (first_name_box.get(), last_name_box.get(), address_1_box.get() ,address_2_box.get(), city_box.get(), state_box.get(), zipcade_box.get(), country_box.get(), phone_box.get(), email_box.get(), payment_method_box.get(), dicount_cod_box.get(), price_paid_box.get())
+    values = (
+        first_name_box.get(),
+        last_name_box.get(),
+        address_1_box.get(),
+        address_2_box.get(),
+        city_box.get(),
+        state_box.get(),
+        zipcade_box.get(),
+        country_box.get(),
+        phone_box.get(),
+        email_box.get(),
+        payment_method_box.get(),
+        dicount_cod_box.get(),
+        price_paid_box.get(),
+    )
     my_cursor.execute(sql_command, values)
 
     mydb.commit()
     clear_fields()
+
 
 # Create Entry Boxes
 first_name_box = Entry(root)
@@ -153,15 +176,15 @@ price_paid_box.grid(row=13, column=1, pady=5)
 
 # Create Buttons
 
-add_customers_button = Button(root, text= "Add customer To Database", command=add_customer)
+add_customers_button = Button(root, text="Add customer To Database", command=add_customer)
 add_customers_button.grid(row=14, column=0, padx=10, pady=10)
 
-clear_fields_button = Button(root, text= "Cler Fileds", command=clear_fields)
+clear_fields_button = Button(root, text="Cler Fileds", command=clear_fields)
 clear_fields_button.grid(row=14, column=1)
 
 my_cursor.execute("SELECT * FROM customers")
 result = my_cursor.fetchall()
 for x in result:
-    print (x)
+    print(x)
 
 root.mainloop()

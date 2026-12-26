@@ -1,22 +1,27 @@
 # Python Tkinter Text Box
 # Caja de texto
 
+from pathlib import Path
 from tkinter import *
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
 
-root.title('Learn To Code at Python Tkinter Text Box')
-root.iconbitmap('Python Tkinter Text-Box/panda.ico')
+root.title("Learn To Code at Python Tkinter Text Box")
+root.iconbitmap(BASE_DIR / "panda.ico")
 root.geometry("600x600")
+
 
 # Create Clear Function
 def clear():
     my_text.delete(1.0, END)
-    
-# Grab the text from the text box    
+
+
+# Grab the text from the text box
 def get_text():
     my_label.configure(text=my_text.get(1.0, END))
-    
+
 
 my_text = Text(root, width=60, height=20, font=("Helvetica", 16))
 my_text.pack(pady=20)

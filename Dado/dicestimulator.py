@@ -1,9 +1,10 @@
 import random
+
 print("This is a dice stimulator")
 x = "y"
 
 while x == "y":
-    number = random.randint(1,6)
+    number = random.randint(1, 6)
 
     if number == 1:
         print("----------")
@@ -42,4 +43,3 @@ while x == "y":
         print("| O    O |")
         print("----------")
     x = input("Press y to roll again")
-    

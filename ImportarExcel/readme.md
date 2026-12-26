@@ -1,6 +1,16 @@
-## Importar Excell
+# Importar Excel
 
-<image src="..\ImportarExcel\images\pandas.svg" alt="Descripción de la imagen">
+<img src="./images/pandas.svg" alt="Logo de pandas">
 
+```powershell
+pip install pandas openpyxl
+```
 
-- INSTALAR - [PANDAS](https://pypi.org/project/pandas/)
+```python
+import pandas as pd
+
+df = pd.read_excel("Libro1.xlsx")
+print(df.head())
+```
+
+Documentación: [pandas](https://pypi.org/project/pandas/)

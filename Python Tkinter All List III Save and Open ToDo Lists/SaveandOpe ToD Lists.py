@@ -3,37 +3,39 @@
 # Python Tkinter All List III Guardar y abrir listas de tareas pendientes
 ############################################################################
 
+from pathlib import Path
 from tkinter import *
 from tkinter.font import Font
 from tkinter import filedialog
 import pickle
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
 root.title("Python Tkinter All List III Save and Open ToDo Lists")
-root.iconbitmap("Python Tkinter All List III Save and Open ToDo Lists/icons/drink.ico")
-root.geometry('500x500')
+root.iconbitmap(BASE_DIR / "icons/drink.ico")
+root.geometry("500x500")
 
 # Define our Font
-my_font = Font(
-    family="Brush Script MT",
-    size =30,
-    weight="bold") 
+my_font = Font(family="Brush Script MT", size=30, weight="bold")
 
 my_frame = Frame(root)
 my_frame.pack(pady=10)
 
 # Create listbox
-my_list = Listbox(my_frame,
+my_list = Listbox(
+    my_frame,
     font=my_font,
     width=25,
     height=5,
     bg="SystemButtonFace",
     bd=0,
     fg="#464646",
-    #Seleccion con color
+    # Seleccion con color
     highlightthickness=0,
     selectbackground="#a6a6a6",
-    activestyle="none")
+    activestyle="none",
+)
 
 my_list.pack(side=LEFT, fill=BOTH)
 
@@ -52,39 +54,40 @@ my_scrollbar.pack(side=RIGHT, fill=BOTH)
 my_list.config(yscrollcommand=my_scrollbar.set)
 my_scrollbar.config(command=my_list.yview)
 
-# create entry box to add items to the list 
-my_entry = Entry(root, font=("Helvetica", 24),width=26)
+# create entry box to add items to the list
+my_entry = Entry(root, font=("Helvetica", 24), width=26)
 my_entry.pack(pady=20)
 
 # Create a button frame
 button_frame = Frame(root)
 button_frame.pack(pady=20)
 
+
 # Funtions
 def delete_item():
     my_list.delete(ANCHOR)
+
 
 def add_item():
     my_list.insert(END, my_entry.get())
     my_entry.delete(0, END)
 
+
 def cross_off_item():
     # Cross off item
-    my_list.itemconfig(
-        my_list.curselection(),
-        fg="#dedede")
+    my_list.itemconfig(my_list.curselection(), fg="#dedede")
 
     # Get rid of selection bar
     my_list.select_clear(0, END)
+
 
 def uncross_item():
     # unross off item
-    my_list.itemconfig(
-        my_list.curselection(),
-        fg="#464646")
+    my_list.itemconfig(my_list.curselection(), fg="#464646")
 
     # Get rid of selection bar
     my_list.select_clear(0, END)
+
 
 # Delete Selecttetd
 def delete_crossed():
@@ -95,21 +98,20 @@ def delete_crossed():
         else:
             count += 1
 
+
 def save_list():
     file_name = filedialog.asksaveasfilename(
-        initialdir="Python Tkinter All List III Save and Open ToDo Lists/data",
+        initialdir=BASE_DIR / "data",
         title="Save File",
-        filetypes=(
-            ("Dat Files", "*.dat"),
-            ("All Files", "*.*"))
-        )
+        filetypes=(("Dat Files", "*.dat"), ("All Files", "*.*")),
+    )
     if file_name:
         if file_name.endswith(".dat"):
             pass
         else:
-            file_name = f'{file_name}.dat'   
+            file_name = f"{file_name}.dat"
 
-    # Delete crossed off items before save 
+        # Delete crossed off items before save
         count = 0
         while count < my_list.size():
             if my_list.itemcget(count, "fg") == "#dedede":
@@ -120,35 +122,36 @@ def save_list():
     stuff = my_list.get(0, END)
 
     # Open the File
-    output_file = open(file_name, 'wb')
+    output_file = open(file_name, "wb")
 
     # Actually add the stuff to the fil
     pickle.dump(stuff, output_file)
 
+
 def open_list():
     file_name = filedialog.asksaveasfilename(
-        initialdir="Python Tkinter All List III Save and Open ToDo Lists/data",
+        initialdir=BASE_DIR / "data",
         title="open File",
-        filetypes=(
-            ("Dat Files", "*.dat"),
-            ("All Files", "*.*"))
-        )
+        filetypes=(("Dat Files", "*.dat"), ("All Files", "*.*")),
+    )
     if file_name:
         # Delete currently open list
         my_list.delete(0, END)
 
         # Open the File
-        input_file = open(file_name, 'rb')
+        input_file = open(file_name, "rb")
 
         # load thwe data
         stuff = pickle.load(input_file)
 
-        #out stuff rto the screen
+        # out stuff rto the screen
         for item in stuff:
             my_list.insert(END, item)
 
+
 def clear_list():
     my_list.delete(0, END)
+
 
 # Create Menu
 my_menu = Menu(root)
@@ -158,7 +161,7 @@ root.config(menu=my_menu)
 file_menu = Menu(my_menu, tearoff=False)
 my_menu.add_cascade(label="File", menu=file_menu)
 
-#addd dropdown items
+# addd dropdown items
 file_menu.add_command(label="Save List", command=save_list)
 file_menu.add_command(label="Open List", command=open_list)
 file_menu.add_separator()

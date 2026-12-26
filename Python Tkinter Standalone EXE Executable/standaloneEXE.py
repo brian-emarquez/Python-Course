@@ -5,22 +5,30 @@ from tkinter import *
 from random import randint
 
 root = Tk()
-root.title('Python Tkinter Standalone EXE Executable!')
-#root.iconbitmap('Python Tkinter Standalone EXE Executable/umbrella.ico')
-root.geometry("400x600") 
+root.title("Python Tkinter Standalone EXE Executable!")
+# root.iconbitmap('Python Tkinter Standalone EXE Executable/umbrella.ico')
+root.geometry("400x600")
+
 
 def pick():
 
     # 6 Entries
-    entries = ['Sanbid Ray chowdhurry ', 'The Refuge Malik', 'Google India', 'DotDotCom', 'jon Label', 'Brian Marquez']
-    
+    entries = [
+        "Sanbid Ray chowdhurry ",
+        "The Refuge Malik",
+        "Google India",
+        "DotDotCom",
+        "jon Label",
+        "Brian Marquez",
+    ]
+
     # Convert to a set
     entries_set = set(entries)
     # Convert back to list
     unique_entries = list(entries_set)
 
-    #create our list size variable
-    our_number = len(unique_entries) -1
+    # create our list size variable
+    our_number = len(unique_entries) - 1
 
     # create a random number between 0 and 5
     rando = randint(0, our_number)

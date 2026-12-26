@@ -3,6 +3,5 @@
 a = 1
 b = 2
 
-resultado = (a == b)
-print(f"el resultado: ", {resultado})
-
+resultado = a == b
+print("el resultado: ", {resultado})

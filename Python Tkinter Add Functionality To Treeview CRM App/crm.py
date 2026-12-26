@@ -1,24 +1,27 @@
+from pathlib import Path
 from tkinter import *
 from tkinter import ttk
 import sqlite3
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Add Functionality To Treeview CRM App')
-root.iconbitmap('Python Tkinter Add Functionality To Treeview CRM App/icons/currency.ico')
+root.title("Python Tkinter Add Functionality To Treeview CRM App")
+root.iconbitmap(BASE_DIR / "icons/currency.ico")
 root.geometry("1000x500")
 
 # Add Fake Data
 
 data = [
-	["John", "Elder", 1, "123 Elder St.", "Las Vegas", "NV", "89137"],
-	["Mary", "Smith", 2, "435 West Lookout", "Chicago", "IL", "60610"],
-	["Tim", "Tanaka", 3, "246 Main St.", "New York", "NY", "12345"],
+    ["John", "Elder", 1, "123 Elder St.", "Las Vegas", "NV", "89137"],
+    ["Mary", "Smith", 2, "435 West Lookout", "Chicago", "IL", "60610"],
+    ["Tim", "Tanaka", 3, "246 Main St.", "New York", "NY", "12345"],
 ]
 
 
 # Do some database stuff
 # Create a database or connect to one that exists
-conn = sqlite3.connect('Python Tkinter Add Functionality To Treeview CRM App/tree_crm.db')
+conn = sqlite3.connect(BASE_DIR / "tree_crm.db")
 
 # Create a cursor instance
 c = conn.cursor()
@@ -36,17 +39,18 @@ c.execute("""CREATE TABLE if not exists customers (
 # Add dummy data to table
 
 for record in data:
-	c.execute("INSERT INTO customers VALUES (:first_name, :last_name, :id, :address, :city, :state, :zipcode)", 
-		{
-		'first_name': record[0],
-		'last_name': record[1],
-		'id': record[2],
-		'address': record[3],
-		'city': record[4],
-		'state': record[5],
-		'zipcode': record[6]
-		}
-		)
+    c.execute(
+        "INSERT INTO customers VALUES (:first_name, :last_name, :id, :address, :city, :state, :zipcode)",
+        {
+            "first_name": record[0],
+            "last_name": record[1],
+            "id": record[2],
+            "address": record[3],
+            "city": record[4],
+            "state": record[5],
+            "zipcode": record[6],
+        },
+    )
 
 
 # Commit changes
@@ -55,53 +59,79 @@ conn.commit()
 # Close our connection
 conn.close()
 
+
 def query_database():
-	# Create a database or connect to one that exists
-	conn = sqlite3.connect('Python Tkinter Add Functionality To Treeview CRM App/tree_crm.db')
+    # Create a database or connect to one that exists
+    conn = sqlite3.connect(BASE_DIR / "tree_crm.db")
 
-	# Create a cursor instance
-	c = conn.cursor()
+    # Create a cursor instance
+    c = conn.cursor()
 
-	c.execute("SELECT * FROM customers")
-	records = c.fetchall()
-	
-	# Add our data to the screen
-	global count
-	count = 0
+    c.execute("SELECT * FROM customers")
+    records = c.fetchall()
 
-	for record in records:
-		if count % 2 == 0:
-			my_tree.insert(parent='', index='end', iid=count, text='', values=(record[0], record[1], record[2], record[3], record[4], record[5], record[6]), tags=('evenrow',))
-		else:
-			my_tree.insert(parent='', index='end', iid=count, text='', values=(record[0], record[1], record[2], record[3], record[4], record[5], record[6]), tags=('oddrow',))
-		# increment counter
-		count += 1
+    # Add our data to the screen
+    global count
+    count = 0
 
+    for record in records:
+        if count % 2 == 0:
+            my_tree.insert(
+                parent="",
+                index="end",
+                iid=count,
+                text="",
+                values=(
+                    record[0],
+                    record[1],
+                    record[2],
+                    record[3],
+                    record[4],
+                    record[5],
+                    record[6],
+                ),
+                tags=("evenrow",),
+            )
+        else:
+            my_tree.insert(
+                parent="",
+                index="end",
+                iid=count,
+                text="",
+                values=(
+                    record[0],
+                    record[1],
+                    record[2],
+                    record[3],
+                    record[4],
+                    record[5],
+                    record[6],
+                ),
+                tags=("oddrow",),
+            )
+        # increment counter
+        count += 1
 
-	# Commit changes
-	conn.commit()
+    # Commit changes
+    conn.commit()
 
-	# Close our connection
-	conn.close()
-
+    # Close our connection
+    conn.close()
 
 
 # Add Some Style
 style = ttk.Style()
 
 # Pick A Theme
-style.theme_use('default')
+style.theme_use("default")
 
 # Configure the Treeview Colors
-style.configure("Treeview",
-	background="#D3D3D3",
-	foreground="black",
-	rowheight=25,
-	fieldbackground="#D3D3D3")
+style.configure(
+    "Treeview", background="#D3D3D3", foreground="black", rowheight=25, fieldbackground="#D3D3D3"
+)
 
 # Change Selected Color
-style.map('Treeview',
-	background=[('selected', "#347083")])
+style.map("Treeview", background=[("selected", "#347083")])
 
 # Create a Treeview Frame
 tree_frame = Frame(root)
@@ -119,7 +149,7 @@ my_tree.pack()
 tree_scroll.config(command=my_tree.yview)
 
 # Define Our Columns
-my_tree['columns'] = ("First Name", "Last Name", "ID", "Address", "City", "State", "Zipcode")
+my_tree["columns"] = ("First Name", "Last Name", "ID", "Address", "City", "State", "Zipcode")
 
 # Format Our Columns
 my_tree.column("#0", width=0, stretch=NO)
@@ -144,9 +174,8 @@ my_tree.heading("Zipcode", text="Zipcode", anchor=CENTER)
 
 
 # Create Striped Row Tags
-my_tree.tag_configure('oddrow', background="white")
-my_tree.tag_configure('evenrow', background="lightblue")
-
+my_tree.tag_configure("oddrow", background="white")
+my_tree.tag_configure("evenrow", background="lightblue")
 
 
 # Add Record Entry Boxes
@@ -188,87 +217,105 @@ zipcode_label.grid(row=1, column=6, padx=10, pady=10)
 zipcode_entry = Entry(data_frame)
 zipcode_entry.grid(row=1, column=7, padx=10, pady=10)
 
+
 # Move Row Up
 def up():
-	rows = my_tree.selection()
-	for row in rows:
-		my_tree.move(row, my_tree.parent(row), my_tree.index(row)-1)
+    rows = my_tree.selection()
+    for row in rows:
+        my_tree.move(row, my_tree.parent(row), my_tree.index(row) - 1)
+
 
 # Move Rown Down
 def down():
-	rows = my_tree.selection()
-	for row in reversed(rows):
-		my_tree.move(row, my_tree.parent(row), my_tree.index(row)+1)
+    rows = my_tree.selection()
+    for row in reversed(rows):
+        my_tree.move(row, my_tree.parent(row), my_tree.index(row) + 1)
+
 
 # Remove one record
 def remove_one():
-	x = my_tree.selection()[0]
-	my_tree.delete(x)
+    x = my_tree.selection()[0]
+    my_tree.delete(x)
+
 
 # Remove Many records
 def remove_many():
-	x = my_tree.selection()
-	for record in x:
-		my_tree.delete(record)
+    x = my_tree.selection()
+    for record in x:
+        my_tree.delete(record)
+
 
 # Remove all records
 def remove_all():
-	for record in my_tree.get_children():
-		my_tree.delete(record)
+    for record in my_tree.get_children():
+        my_tree.delete(record)
+
 
 # Clear entry boxes
 def clear_entries():
-	# Clear entry boxes
-	fn_entry.delete(0, END)
-	ln_entry.delete(0, END)
-	id_entry.delete(0, END)
-	address_entry.delete(0, END)
-	city_entry.delete(0, END)
-	state_entry.delete(0, END)
-	zipcode_entry.delete(0, END)
+    # Clear entry boxes
+    fn_entry.delete(0, END)
+    ln_entry.delete(0, END)
+    id_entry.delete(0, END)
+    address_entry.delete(0, END)
+    city_entry.delete(0, END)
+    state_entry.delete(0, END)
+    zipcode_entry.delete(0, END)
 
 
 # Select Record
 def select_record(e):
-	# Clear entry boxes
-	fn_entry.delete(0, END)
-	ln_entry.delete(0, END)
-	id_entry.delete(0, END)
-	address_entry.delete(0, END)
-	city_entry.delete(0, END)
-	state_entry.delete(0, END)
-	zipcode_entry.delete(0, END)
+    # Clear entry boxes
+    fn_entry.delete(0, END)
+    ln_entry.delete(0, END)
+    id_entry.delete(0, END)
+    address_entry.delete(0, END)
+    city_entry.delete(0, END)
+    state_entry.delete(0, END)
+    zipcode_entry.delete(0, END)
 
-	# Grab record Number
-	selected = my_tree.focus()
-	# Grab record values
-	values = my_tree.item(selected, 'values')
+    # Grab record Number
+    selected = my_tree.focus()
+    # Grab record values
+    values = my_tree.item(selected, "values")
 
-	# outpus to entry boxes
-	fn_entry.insert(0, values[0])
-	ln_entry.insert(0, values[1])
-	id_entry.insert(0, values[2])
-	address_entry.insert(0, values[3])
-	city_entry.insert(0, values[4])
-	state_entry.insert(0, values[5])
-	zipcode_entry.insert(0, values[6])
+    # outpus to entry boxes
+    fn_entry.insert(0, values[0])
+    ln_entry.insert(0, values[1])
+    id_entry.insert(0, values[2])
+    address_entry.insert(0, values[3])
+    city_entry.insert(0, values[4])
+    state_entry.insert(0, values[5])
+    zipcode_entry.insert(0, values[6])
+
 
 # Update record
 def update_record():
-	# Grab the record number
-	selected = my_tree.focus()
-	# Update record
-	my_tree.item(selected, text="", values=(fn_entry.get(), ln_entry.get(), id_entry.get(), address_entry.get(), city_entry.get(), state_entry.get(), zipcode_entry.get(),))
+    # Grab the record number
+    selected = my_tree.focus()
+    # Update record
+    my_tree.item(
+        selected,
+        text="",
+        values=(
+            fn_entry.get(),
+            ln_entry.get(),
+            id_entry.get(),
+            address_entry.get(),
+            city_entry.get(),
+            state_entry.get(),
+            zipcode_entry.get(),
+        ),
+    )
 
-	# Clear entry boxes
-	fn_entry.delete(0, END)
-	ln_entry.delete(0, END)
-	id_entry.delete(0, END)
-	address_entry.delete(0, END)
-	city_entry.delete(0, END)
-	state_entry.delete(0, END)
-	zipcode_entry.delete(0, END)
-
+    # Clear entry boxes
+    fn_entry.delete(0, END)
+    ln_entry.delete(0, END)
+    id_entry.delete(0, END)
+    address_entry.delete(0, END)
+    city_entry.delete(0, END)
+    state_entry.delete(0, END)
+    zipcode_entry.delete(0, END)
 
 
 # Add Buttons

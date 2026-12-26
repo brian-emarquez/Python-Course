@@ -1,22 +1,22 @@
 # Python Tkinter Radio Butttons
 
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
-root.title('Learn to Python')
-root.iconbitmap('Python Tkinter Radio Butttons/icon.ico')
+root.title("Learn to Python")
+root.iconbitmap(BASE_DIR / "icon.ico")
 
 r = IntVar()
 r.set("2")
 
 MODES = [
-
-    ("Pepperoni","Pepperoni"),
-    ("Cheese","Cheese"),
-    ("Mushroom","Mushroom"),
-    ("Onion","Onion"),
-
+    ("Pepperoni", "Pepperoni"),
+    ("Cheese", "Cheese"),
+    ("Mushroom", "Mushroom"),
+    ("Onion", "Onion"),
 ]
 
 pizza = StringVar()
@@ -31,8 +31,8 @@ def clicked(value):
     myLabel.pack()
 
 
-#Radiobutton(root, text="Option 1", variable=r, value=1, command=lambda: clicked(r.get())).pack()
-#Radiobutton(root, text="Option 2", variable=r, value=2, command=lambda: clicked(r.get())).pack()
+# Radiobutton(root, text="Option 1", variable=r, value=1, command=lambda: clicked(r.get())).pack()
+# Radiobutton(root, text="Option 2", variable=r, value=2, command=lambda: clicked(r.get())).pack()
 
 myLabel = Label(root, text=pizza.get())
 myLabel.pack()

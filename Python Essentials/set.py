@@ -3,28 +3,28 @@
 # no existe un orden en sus indices
 # no se pueden duplicar elementos
 
-planetas = {'Marte', 'Júpiter', 'Venus'}
+planetas = {"Marte", "Júpiter", "Venus"}
 print(planetas)
 
-#largo
+# largo
 print(len(planetas))
 # revisar si un elemento está presente
-print('Marte' in planetas)
+print("Marte" in planetas)
 
 # agregar un elemento
-planetas.add('Tierra')
-print( planetas)
+planetas.add("Tierra")
+print(planetas)
 
-#no se pueden duplicar elementos
-planetas.add('Tierra')
+# no se pueden duplicar elementos
+planetas.add("Tierra")
 print(planetas)
 
 # eliminar elemento posiblemente arrojando un error
-planetas.remove('Tierra')
+planetas.remove("Tierra")
 print(planetas)
 
 # eliminar elemento sin arrojar error
-planetas.discard('Júpiters')
+planetas.discard("Júpiters")
 print(planetas)
 
 # limpiar set

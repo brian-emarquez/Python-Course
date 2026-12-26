@@ -1,20 +1,20 @@
-colors = ['red', "blue", "red"]
+colors = ["red", "blue", "red"]
 
-#insertar un color en una posicion dada
+# insertar un color en una posicion dada
 
 colors.insert(0, "White")
-print (colors)
+print(colors)
 
-#insertar al final de la cadena
+# insertar al final de la cadena
 colors.insert(len(colors), "violete")
-print (colors)
+print(colors)
 
-#Eliminar un elemento de la lista
+# Eliminar un elemento de la lista
 colors.pop()
-print (colors)
+print(colors)
 
 print("==============================================================")
 
-lista = [1,2,3]
-lista.extend([4,5,6])
+lista = [1, 2, 3]
+lista.extend([4, 5, 6])
 print(lista)

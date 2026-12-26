@@ -5,14 +5,14 @@
 from pathlib import Path
 import pickle
 
-lista_Nombre= ["Brian", "Ana", "Maria", "Isabel"]
+lista_Nombre = ["Brian", "Ana", "Maria", "Isabel"]
 
-fichero_binario=open(Path(__file__).with_name("Lista_nombres"),"wb") # wb escrtura binaria
+fichero_binario = open(Path(__file__).with_name("Lista_nombres"), "wb")  # wb escrtura binaria
 
-#volcado de la lista
+# volcado de la lista
 pickle.dump(lista_Nombre, fichero_binario)
 
 fichero_binario.close()
 
-#Borrado de memoria (Opcional)
-del (fichero_binario)
+# Borrado de memoria (Opcional)
+del fichero_binario

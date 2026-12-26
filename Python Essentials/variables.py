@@ -1,7 +1,7 @@
 # Variables
 
 miVariable = "Hola Brian"
-print (miVariable)
+print(miVariable)
 
-x =  10
-print(type(x)) # tipo de variable
+x = 10
+print(type(x))  # tipo de variable

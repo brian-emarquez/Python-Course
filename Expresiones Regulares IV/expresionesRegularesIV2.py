@@ -3,16 +3,13 @@
 
 import re
 
-cadena1="Jara Lopez"
+cadena1 = "Jara Lopez"
 
-cadena2= "456435646"
+cadena2 = "456435646"
 
-cadena3="a2342343"
+cadena3 = "a2342343"
 
-if re.match("\d", cadena2): # numero
+if re.match(r"\d", cadena2):  # numero
     print("Hemos encontrado el numero")
 else:
     print("No Hemos encontrado el nombre")
-
-
-

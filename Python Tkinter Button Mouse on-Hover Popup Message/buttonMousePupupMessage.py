@@ -1,19 +1,21 @@
 # Python Tkinter Button Mouse on-Hover Popup Message
 # PMensaje emergente de desplazamiento del mouse del botón Tktinter de Python
 
+from pathlib import Path
 from tkinter import *
-from random import choice
-from random import shuffle
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
-root.title('Python Tkinter Button Mouse on-Hover Popup Message')
-root.iconbitmap('Python Tkinter Button Mouse on-Hover Popup Message/elvis.ico')
-root.geometry("500x400") 
+root.title("Python Tkinter Button Mouse on-Hover Popup Message")
+root.iconbitmap(BASE_DIR / "elvis.ico")
+root.geometry("500x400")
 
 
 def button_hover(e):
     my_button["bg"] = "white"
     status_label.config(text="I m Hovering Over The Button")
+
 
 def button_hover_leave(e):
     my_button["bg"] = "SystemButtonFace"

@@ -1,14 +1,18 @@
 # Python Tkinter How to Open External Programns
 # Python Tkinter Cómo abrir programas externos
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
 import os
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter How to Open External Programns')
-root.iconbitmap('Python Tkinter How to Open External Programns/pineapple.ico')
-root.geometry("600x600") 
+root.title("Python Tkinter How to Open External Programns")
+root.iconbitmap(BASE_DIR / "pineapple.ico")
+root.geometry("600x600")
+
 
 def open_programa():
     my_program = filedialog.askopenfilename()
@@ -16,9 +20,11 @@ def open_programa():
     # Open the program
     os.system('"%s"' % my_program)
 
+
 def open_notepad():
-    notepad = 'c:/Windows/system32/notepad.exe'
-    os.system('"%s"' % notepad) # Open Notepad
+    notepad = "c:/Windows/system32/notepad.exe"
+    os.system('"%s"' % notepad)  # Open Notepad
+
 
 my_button = Button(root, text="Open Program", command=open_programa)
 my_button.pack(pady=20)

@@ -3,17 +3,21 @@
 # Limpiar Campos
 # Insertar Registros
 
+from pathlib import Path
 from tkinter import *
 from tkinter import messagebox
 import sqlite3
 
+BASE_DIR = Path(__file__).resolve().parent
+
+
 # -------------------- Funciones--------------------
 def conexionBBDD():
-    miConexion=sqlite3.connect("Practica Guiada IV/Usuarios")
-    miCursor=miConexion.cursor()
+    miConexion = sqlite3.connect(BASE_DIR / "Usuarios")
+    miCursor = miConexion.cursor()
 
     try:
-        miCursor.execute('''
+        miCursor.execute("""
             CREATE TABLE DATOSUSUARIOS(
             ID INTEGER PRIMARY KEY AUTOINCREMENT,
             NOMBRE_USUARIO VARCHAR(50),
@@ -21,17 +25,19 @@ def conexionBBDD():
             APELLIDO VARCHAR(10),
             DIRECCION VARCHAR(50),
             COMENTARIOS VARCHAR (100))
-            ''')
+            """)
 
         messagebox.showinfo("BBDD", "BBDD creada con exito")
 
-    except:
+    except sqlite3.OperationalError:
         messagebox.showwarning("Atencion", "La BBDD ya existe")
 
+
 def salirAplicacion():
-    valor=messagebox.askquestion("Salir","Deseas salir de la aplicacion")
-    if valor=="yes":
+    valor = messagebox.askquestion("Salir", "Deseas salir de la aplicacion")
+    if valor == "yes":
         root.destroy()
+
 
 def limpiarCampos():
     miNombre.set("")
@@ -41,40 +47,48 @@ def limpiarCampos():
     miPass.set("")
     textoComentario.delete(1.0, END)
 
+
 def crear():
-    miConexion=sqlite3.connect("Practica Guiada IV/Usuarios")
-    miCursor=miConexion.cursor()
-    miCursor.execute("INSERT INTO DATOSUSUARIOS VALUES(NULL, '" + miNombre.get() + 
-        "','" + miPass.get() +
-        "','" + miApellido.get() +
-        "','" + miDireccion.get() +
-        "','" + textoComentario.get("1.0", END) + "')")
+    miConexion = sqlite3.connect(BASE_DIR / "Usuarios")
+    miCursor = miConexion.cursor()
+    miCursor.execute(
+        "INSERT INTO DATOSUSUARIOS VALUES(NULL, '"
+        + miNombre.get()
+        + "','"
+        + miPass.get()
+        + "','"
+        + miApellido.get()
+        + "','"
+        + miDireccion.get()
+        + "','"
+        + textoComentario.get("1.0", END)
+        + "')"
+    )
 
     miConexion.commit()
     messagebox.showinfo("BBDD", "Registro Insertado con Exito")
 
 
+# ------------------------------------------------------
+root = Tk()
 
-#------------------------------------------------------
-root=Tk()
-
-barraMenu=Menu(root)
+barraMenu = Menu(root)
 root.config(menu=barraMenu, width=300, height=300)
 
-bbddMenu=Menu(barraMenu, tearoff=0)
+bbddMenu = Menu(barraMenu, tearoff=0)
 bbddMenu.add_command(label="Conectar", command=conexionBBDD)
 bbddMenu.add_command(label="Salir", command=salirAplicacion)
 
-borrarMenu=Menu(barraMenu, tearoff=0)
+borrarMenu = Menu(barraMenu, tearoff=0)
 borrarMenu.add_command(label="Borrar Campos", command=limpiarCampos)
 
-crudMenu=Menu(barraMenu, tearoff=0)
+crudMenu = Menu(barraMenu, tearoff=0)
 crudMenu.add_command(label="Crear", command=crear)
 crudMenu.add_command(label="Leer")
 crudMenu.add_command(label="Actualizar")
 crudMenu.add_command(label="Borrar")
 
-ayudaMenu=Menu(barraMenu, tearoff=0)
+ayudaMenu = Menu(barraMenu, tearoff=0)
 ayudaMenu.add_command(label="Licencia")
 ayudaMenu.add_command(label="Acerca de")
 
@@ -85,36 +99,36 @@ barraMenu.add_cascade(label="Ayuda", menu=ayudaMenu)
 
 # -------------------- Comienzo de campos--------------------
 
-miFrame=Frame(root)
+miFrame = Frame(root)
 miFrame.pack()
 
-miId=StringVar()
-miNombre=StringVar()
-miApellido=StringVar()
-miPass=StringVar()
-miDireccion=StringVar()
+miId = StringVar()
+miNombre = StringVar()
+miApellido = StringVar()
+miPass = StringVar()
+miDireccion = StringVar()
 
 
-cuadroID=Entry(miFrame, textvariable=miId)
+cuadroID = Entry(miFrame, textvariable=miId)
 cuadroID.grid(row=0, column=1, padx=10, pady=10)
 
-cuadroNombre=Entry(miFrame, textvariable=miNombre)
+cuadroNombre = Entry(miFrame, textvariable=miNombre)
 cuadroNombre.grid(row=1, column=1, padx=10, pady=10)
 cuadroNombre.config(fg="red", justify="right")
 
-cuadroPass=Entry(miFrame, textvariable=miPass)
+cuadroPass = Entry(miFrame, textvariable=miPass)
 cuadroPass.grid(row=2, column=1, padx=10, pady=10)
 cuadroPass.config(show="*")
 
-cuadroApellido=Entry(miFrame, textvariable=miApellido)
+cuadroApellido = Entry(miFrame, textvariable=miApellido)
 cuadroApellido.grid(row=3, column=1, padx=10, pady=10)
 
-cuadroDireccion=Entry(miFrame, textvariable=miDireccion)
+cuadroDireccion = Entry(miFrame, textvariable=miDireccion)
 cuadroDireccion.grid(row=4, column=1, padx=10, pady=10)
 
-textoComentario=Text(miFrame, width=16, height=5)
+textoComentario = Text(miFrame, width=16, height=5)
 textoComentario.grid(row=5, column=1, padx=10, pady=10)
-scrollVert=Scrollbar(miFrame, command=textoComentario.yview)
+scrollVert = Scrollbar(miFrame, command=textoComentario.yview)
 scrollVert.grid(row=5, column=2, sticky="nsew")
 
 textoComentario.config(yscrollcommand=scrollVert.set)
@@ -141,23 +155,21 @@ comentariosLabel = Label(miFrame, text="Comentarios:")
 comentariosLabel.grid(row=5, column=0, sticky="e", padx=10, pady=10)
 
 
-
 # ----------------------------Botones--------------------------
 
-miFrame2=Frame(root)
+miFrame2 = Frame(root)
 miFrame2.pack()
 
-botonCrear=Button(miFrame2, text="Create", command=crear)
-botonCrear.grid(row=1, column=0, sticky="e", padx=10, pady=10 )
+botonCrear = Button(miFrame2, text="Create", command=crear)
+botonCrear.grid(row=1, column=0, sticky="e", padx=10, pady=10)
 
-botonLeer=Button(miFrame2, text="Read")
-botonLeer.grid(row=1, column=1, sticky="e", padx=10, pady=10 )
+botonLeer = Button(miFrame2, text="Read")
+botonLeer.grid(row=1, column=1, sticky="e", padx=10, pady=10)
 
-botonActualizar=Button(miFrame2, text="Update")
-botonActualizar.grid(row=1, column=2, sticky="e", padx=10, pady=10 )
+botonActualizar = Button(miFrame2, text="Update")
+botonActualizar.grid(row=1, column=2, sticky="e", padx=10, pady=10)
 
-botonBorrar=Button(miFrame2, text="Delete")
-botonBorrar.grid(row=1, column=3, sticky="e", padx=10, pady=10 )
+botonBorrar = Button(miFrame2, text="Delete")
+botonBorrar.grid(row=1, column=3, sticky="e", padx=10, pady=10)
 
 root.mainloop()
-

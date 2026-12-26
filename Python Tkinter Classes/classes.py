@@ -1,16 +1,17 @@
 # Python Tkinter Classes
 
+from pathlib import Path
 from tkinter import *
 
-root = Tk()
-root.title('Python Tkinter Classes!')
-root.iconbitmap('Python Tkinter Classes/classes.ico')
-root.geometry("400x400") 
+BASE_DIR = Path(__file__).resolve().parent
 
+root = Tk()
+root.title("Python Tkinter Classes!")
+root.iconbitmap(BASE_DIR / "classes.ico")
+root.geometry("400x400")
 
 
 class Brian:
-
     def __init__(self, master):
         myFrame = Frame(master)
         myFrame.pack()
@@ -21,8 +22,8 @@ class Brian:
     def clicker(self):
         print("Loook at you.. you clicked a button!")
 
-e = Brian(root)
 
+e = Brian(root)
 
 
 root.mainloop()

@@ -14,7 +14,7 @@ conn_str = (
     f"UID={USERNAME};"
     f"PWD={PASSWORD};"
     "Encrypt=yes;"
-    "TrustServerCertificate=yes;"   # igual que "Trust Server Certificate" en SSMS
+    "TrustServerCertificate=yes;"  # igual que "Trust Server Certificate" en SSMS
 )
 
 

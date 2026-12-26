@@ -3,12 +3,15 @@
 # Python Tkinter redimensiona dinámicamente los botones al redimensionar una ventana
 #############################################################################################
 
+from pathlib import Path
 from tkinter import *
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Dybamically Resize Buttons when Resizing a Window')
-root.iconbitmap('Python Tkinter Dybamically Resize Buttons when Resizing a Window/icons/theapplication.ico')
-root.geometry("500x500") 
+root.title("Python Tkinter Dybamically Resize Buttons when Resizing a Window")
+root.iconbitmap(BASE_DIR / "icons/theapplication.ico")
+root.geometry("500x500")
 
 
 # Config row 2
@@ -19,7 +22,6 @@ button_1 = Button(root, text="Button 1")
 button_2 = Button(root, text="Button 2")
 button_3 = Button(root, text="Button 3")
 button_4 = Button(root, text="Button 4")
-
 
 
 # Grid thm to the screen
@@ -37,10 +39,7 @@ row_number = 0
 for button in button_list:
     Grid.rowconfigure(root, row_number, weight=1)
     # Increments the counter
-    row_number +=1
-
-
-
+    row_number += 1
 
 
 root.mainloop()

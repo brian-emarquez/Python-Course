@@ -4,8 +4,8 @@ contador = 0
 email = input("Ingrese su correo electronico: ")
 
 for i in email:
-    if ("@" or "."):
-        contador = contador+1
+    if i == "@" or i == ".":
+        contador = contador + 1
 
 if contador == 2:
     print("Correo Valido")

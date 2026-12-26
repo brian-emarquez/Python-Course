@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 *.egg-info/
+.ruff_cache/
 
 # Entornos virtuales
 .venv/
@@ -27,6 +28,7 @@ Thumbs.db
 # Claves y datos locales
 .env
 PyWhatKit_DB.txt
+keylogger_*.txt
 
 # Videos descargados
 descargas/

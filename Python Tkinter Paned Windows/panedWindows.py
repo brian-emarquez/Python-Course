@@ -1,12 +1,15 @@
 # Python Tkinter Paned Windows
 # ventanas con paneles de Python Tkinter
 
+from pathlib import Path
 from tkinter import *
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Paned Windows!')
-root.iconbitmap('Python Tkinter Paned Windows/menu.ico')
-root.geometry("400x400") 
+root.title("Python Tkinter Paned Windows!")
+root.iconbitmap(BASE_DIR / "menu.ico")
+root.geometry("400x400")
 
 # Panel
 panel_1 = PanedWindow(bd=4, relief="raised", bg="red")

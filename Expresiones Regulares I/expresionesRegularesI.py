@@ -5,13 +5,15 @@
 
 import re
 
-cadena = "Vamos a aprender expresiones regulares en python. python es un lenguaje de sintaxis sencilla"
+cadena = (
+    "Vamos a aprender expresiones regulares en python. python es un lenguaje de sintaxis sencilla"
+)
 
-#buscarmos las palabre aprender
-#print(re.search("aprender", cadena))
+# buscarmos las palabre aprender
+# print(re.search("aprender", cadena))
 
-textoBuscar="aprender"
-textoBuscar1="python"
+textoBuscar = "aprender"
+textoBuscar1 = "python"
 
 
 if re.search(textoBuscar, cadena) is not None:
@@ -21,12 +23,14 @@ else:
     print("No Encontre el texto")
 
 ###########################################################
-textoEncontrado=re.search(textoBuscar,cadena)
-print(textoEncontrado.start())# buscar el nuevo de caracteres hasta llegar a la palabra deficinida (aprender)
-print(textoEncontrado.end())# carancte donde finaliza
-print(textoEncontrado.span())# hace los 2 primeros metodos
+textoEncontrado = re.search(textoBuscar, cadena)
+print(
+    textoEncontrado.start()
+)  # buscar el nuevo de caracteres hasta llegar a la palabra deficinida (aprender)
+print(textoEncontrado.end())  # carancte donde finaliza
+print(textoEncontrado.span())  # hace los 2 primeros metodos
 
 
 ###########################################################
 print(re.findall(textoBuscar1, cadena))
-print(len(re.findall(textoBuscar1, cadena))) #longitud
+print(len(re.findall(textoBuscar1, cadena)))  # longitud

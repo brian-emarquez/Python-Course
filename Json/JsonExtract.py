@@ -1,8 +1,10 @@
 """
-Estraer Json
+Extraer JSON
 """
 
-datos_JSON =  """
+import json
+
+datos_JSON = """
 {
     "tamano": "mediana",
     "precio": 15.67,

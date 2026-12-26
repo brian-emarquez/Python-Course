@@ -1,61 +1,76 @@
 # Python Tkinter Build a Geography Flashcard VI
 # Python Tkinter Construye una tarjeta de geografía
 
+from pathlib import Path
 from tkinter import *
 from PIL import ImageTk, Image
 from random import randint
 import random
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Build a Geography Flashcard VI')
-root.iconbitmap('Python Tkinter Build a Geography Flashcard VI/avatar.ico')
+root.title("Python Tkinter Build a Geography Flashcard VI")
+root.iconbitmap(BASE_DIR / "avatar.ico")
 root.geometry("500x600")
+
 
 # Create Radomizing state function
 def random_state():
 
     # Create list of state names
     global our_states
-    our_states = ['california', 'florida', 'illinois', 'kentucky','nebraska', 'nevada', 'newyork', 'oregon', 'texas']
+    our_states = [
+        "california",
+        "florida",
+        "illinois",
+        "kentucky",
+        "nebraska",
+        "nevada",
+        "newyork",
+        "oregon",
+        "texas",
+    ]
 
     # Generate a random number
     global rando
-    rando = randint(0, len(our_states)-1)
-    state = "Python Tkinter Build a Geography Flashcard VI/states/" + our_states[rando] + ".png"
+    rando = randint(0, len(our_states) - 1)
+    state = f"{BASE_DIR}/states/" + our_states[rando] + ".png"
 
     # Create our State Images
     global state_image
     state_image = ImageTk.PhotoImage(Image.open(state))
     show_state.config(image=state_image)
-    
+
 
 # Create answer function
 def state_answer():
 
     answer = answer_input.get()
-    answer = answer.replace(" ", "") # Remplaza, quitando el espacio
+    answer = answer.replace(" ", "")  # Remplaza, quitando el espacio
 
     # Determine if our answer if right or wring!
     if answer.lower() == our_states[rando]:
         response = "Correct " + our_states[rando].title()
     else:
-        response="Incorrect " + our_states[rando].title()
+        response = "Incorrect " + our_states[rando].title()
 
     answer_label.config(text=response)
-    
+
     # clear the entrey box
-    answer_input.delete(0, 'end')
+    answer_input.delete(0, "end")
 
     random_state()
+
 
 # Create state flascard Function
 def states():
     # Hide previous frames
-    hide_all_frames() # borra el frame anterior
+    hide_all_frames()  # borra el frame anterior
     state_frame.pack(fill="both", expand=1)
-    #my_label = Label(state_frame, text="States").pack()
+    # my_label = Label(state_frame, text="States").pack()
 
-    '''
+    """
     # Create list of state names
     global our_states
     our_states = ['california', 'florida', 'illinois', 'kentucky','nebraska', 'newyork', 'oregon', 'texas']
@@ -68,7 +83,7 @@ def states():
     # Create our State Images
     global state_image
     state_image = ImageTk.PhotoImage(Image.open(state))
-    '''
+    """
 
     global show_state
     show_state = Label(state_frame)
@@ -77,7 +92,7 @@ def states():
 
     # Create a aswer input box
     global answer_input
-    answer_input = Entry (state_frame, font=("Helvetica", 18), bg="white")
+    answer_input = Entry(state_frame, font=("Helvetica", 18), bg="white")
     answer_input.pack(pady=15)
 
     # Create Button randomize state Images
@@ -90,48 +105,59 @@ def states():
 
     # Create a Label to tell us if we got the answer right or not
     global answer_label
-    answer_label = Label(state_frame, text="",  font=("Helvetica", 18), bg="white")
+    answer_label = Label(state_frame, text="", font=("Helvetica", 18), bg="white")
     answer_label.pack(pady=15)
+
 
 # Create State Capital Flashcard Function
 def state_capitals():
     # Hide previous frames
-    hide_all_frames() # borra el frame anterior
+    hide_all_frames()  # borra el frame anterior
     state_capitals_frame.pack(fill="both", expand=1)
-    #my_label = Label(state_capitals_frame, text="States Capitals").pack()
+    # my_label = Label(state_capitals_frame, text="States Capitals").pack()
 
     global show_state
     show_state = Label(state_capitals_frame)
     show_state.pack(pady=15)
 
     global our_states
-    our_states = ['california', 'florida', 'illinois', 'kentucky','nebraska', 'nevada', 'newyork', 'oregon', 'texas']
+    our_states = [
+        "california",
+        "florida",
+        "illinois",
+        "kentucky",
+        "nebraska",
+        "nevada",
+        "newyork",
+        "oregon",
+        "texas",
+    ]
 
     global our_state_capitals
     our_state_capitals = {
-    'california':"sacramento",
-    'florida':"tallahasse", 
-    'illinois':"sorinfield", 
-    'kentucky':"frankfort",
-    'nebraska': "lincoln", 
-    'nevada':"carson city", 
-    'newyork': "albany", 
-    'oregon': "salem", 
-    'texas':"austin"
+        "california": "sacramento",
+        "florida": "tallahasse",
+        "illinois": "sorinfield",
+        "kentucky": "frankfort",
+        "nebraska": "lincoln",
+        "nevada": "carson city",
+        "newyork": "albany",
+        "oregon": "salem",
+        "texas": "austin",
     }
 
     # create empty answer list and counter
-    answer_list =[]
+    answer_list = []
     count = 1
 
     # Generate our theree randon capitals
     while count < 4:
         # if first selection, make it our answer
-        rando = randint(0, len(our_states)-1)
-        if count == 1: 
+        rando = randint(0, len(our_states) - 1)
+        if count == 1:
             answer = our_states[rando]
             global state_image
-            state = "Python Tkinter Build a Geography Flashcard VI/states/" + our_states[rando] + ".png"
+            state = f"{BASE_DIR}/states/" + our_states[rando] + ".png"
             state_image = ImageTk.PhotoImage(Image.open(state))
             show_state.config(image=state_image)
 
@@ -151,9 +177,24 @@ def state_capitals():
     global capital_radio
     capital_radio = IntVar()
 
-    capital_radio_button1 = Radiobutton(state_capitals_frame, text=our_state_capitals[answer_list[0]], variable=capital_radio, value=1).pack()
-    capital_radio_button2 = Radiobutton(state_capitals_frame, text=our_state_capitals[answer_list[1]], variable=capital_radio, value=2).pack()
-    capital_radio_button3 = Radiobutton(state_capitals_frame, text=our_state_capitals[answer_list[2]], variable=capital_radio, value=3).pack()
+    capital_radio_button1 = Radiobutton(
+        state_capitals_frame,
+        text=our_state_capitals[answer_list[0]],
+        variable=capital_radio,
+        value=1,
+    ).pack()
+    capital_radio_button2 = Radiobutton(
+        state_capitals_frame,
+        text=our_state_capitals[answer_list[1]],
+        variable=capital_radio,
+        value=2,
+    ).pack()
+    capital_radio_button3 = Radiobutton(
+        state_capitals_frame,
+        text=our_state_capitals[answer_list[2]],
+        variable=capital_radio,
+        value=3,
+    ).pack()
 
     # Add a Pass Button
     pass_button = Button(state_capitals_frame, text="Pass", command=state_capitals)
@@ -171,6 +212,7 @@ def hide_all_frames():
 
     state_frame.pack_forget()
     state_capitals_frame.pack_forget()
+
 
 # Create our menu
 my_menu = Menu(root)

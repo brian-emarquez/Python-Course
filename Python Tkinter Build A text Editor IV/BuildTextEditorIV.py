@@ -1,13 +1,15 @@
 # Python Tkinter Build A text Editor IV - Cut Copy Paste
 # Python Tkinter Build A editor de texto
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
-from tkinter import font
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
-root.title('Python Tkinter Build A text Editor IV')
-root.iconbitmap('Python Tkinter Build A text Editor IV/icons/document.ico')
+root.title("Python Tkinter Build A text Editor IV")
+root.iconbitmap(BASE_DIR / "icons/document.ico")
 root.geometry("1000x660")
 
 # Set Variable for opne file name
@@ -16,6 +18,7 @@ open_status_name = False
 
 global selected
 selected = False
+
 
 # Create New File Function
 def new_file():
@@ -28,14 +31,24 @@ def new_file():
     global open_status_name
     open_status_name = False
 
+
 # Open Files
 def open_file():
     # Delete Precios Text
     my_text.delete("1.0", END)
 
     # Grab Filename
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Build A text Editor IV/documents/", title="Open File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
-    
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "documents/",
+        title="Open File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
+
     # Check to see if there is a file name
     if text_file:
         # Make filename global so we can access it later
@@ -44,12 +57,12 @@ def open_file():
 
     # Updaet status bars
     name = text_file
-    status_bar.config(text=f'{name}         ')
-    name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor IV/documents/", "")
-    root.title(f'{name} - TextPad!')
+    status_bar.config(text=f"{name}         ")
+    name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+    root.title(f"{name} - TextPad!")
 
     # Open the File
-    text_file = open(text_file, 'r')
+    text_file = open(text_file, "r")
     stuff = text_file.read()
 
     # Close the opened file
@@ -58,21 +71,33 @@ def open_file():
     # Add File textbox
     my_text.insert(END, stuff)
 
-#Save as file
+
+# Save as file
 def save_as_file():
-    text_file = filedialog.asksaveasfilename(defaultextension=".*", initialdir="C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor IV/documents/", title="Save File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
+    text_file = filedialog.asksaveasfilename(
+        defaultextension=".*",
+        initialdir=BASE_DIR / "documents/",
+        title="Save File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
     if text_file:
         # Updates Status Bars
         name = text_file
-        status_bar.config(text=f'{name}         ')
-        name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor IV/documents/", "")
-        root.title(f'{name} - TextPad!')
-        
+        status_bar.config(text=f"{name}         ")
+        name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+        root.title(f"{name} - TextPad!")
+
         # Save File
         text_file = open(text_file, "w")
         text_file.write(my_text.get(1.0, END))
-        #close the file
+        # close the file
         text_file.close()
+
 
 # Save File
 def save_file():
@@ -81,17 +106,18 @@ def save_file():
         # Save File
         text_file = open(open_status_name, "w")
         text_file.write(my_text.get(1.0, END))
-        #close the file
+        # close the file
         text_file.close()
         # put status
-        status_bar.config(text=f'{open_status_name}         ')
+        status_bar.config(text=f"{open_status_name}         ")
     else:
         save_as_file()
+
 
 # cut Text
 def cut_text(e):
     global selected
-    
+
     if e:
         selected = root.clipboard_get()
 
@@ -100,14 +126,15 @@ def cut_text(e):
             selected = my_text.selection_get()
             # Delected selected text from box
             my_text.delete("sel.first", "sel.last")
-            #clear the clipboard then append
+            # clear the clipboard then append
             root.clipboard_clear()
             root.clipboard_append(selected)
+
 
 # copy Text
 def copy_text(e):
     global selected
-    #CHECK TO SEE IF WE USED KEYBOARD SHORTCUTS
+    # CHECK TO SEE IF WE USED KEYBOARD SHORTCUTS
     if e:
         selected = root.clipboard_get()
 
@@ -116,6 +143,7 @@ def copy_text(e):
         selected = my_text.selection_get()
         root.clipboard_clear()
         root.clipboard_append(selected)
+
 
 # paste Text
 def paste_text(e):
@@ -137,7 +165,16 @@ text_scroll = Scrollbar(my_frame)
 text_scroll.pack(side=RIGHT, fill=Y)
 
 # Create Text Box
-my_text = Text(my_frame, width=97, height=25, font=("Helvetica", 16), selectbackground="#4FDECD", selectforeground="black", undo=True, yscrollcommand=text_scroll.set)
+my_text = Text(
+    my_frame,
+    width=97,
+    height=25,
+    font=("Helvetica", 16),
+    selectbackground="#4FDECD",
+    selectforeground="black",
+    undo=True,
+    yscrollcommand=text_scroll.set,
+)
 my_text.pack()
 
 # Configure our Scroolbar
@@ -147,7 +184,7 @@ text_scroll.config(command=my_text.yview)
 my_menu = Menu(root)
 root.config(menu=my_menu)
 
-#A Add File Menu
+# A Add File Menu
 file_menu = Menu(my_menu, tearoff=False)
 my_menu.add_cascade(label="File", menu=file_menu)
 file_menu.add_command(label="New", command=new_file)
@@ -170,8 +207,8 @@ status_bar = Label(root, text="Ready        ", anchor=E)
 status_bar.pack(fill=X, side=BOTTOM, ipady=5)
 
 # Edit Bindings
-root.bind('<Control-Key-x>', cut_text)
-root.bind('<Control-Key-c>', copy_text)
-root.bind('<Control-Key-v>', paste_text)
+root.bind("<Control-Key-x>", cut_text)
+root.bind("<Control-Key-c>", copy_text)
+root.bind("<Control-Key-v>", paste_text)
 
 root.mainloop()

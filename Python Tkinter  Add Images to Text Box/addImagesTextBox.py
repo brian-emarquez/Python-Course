@@ -1,13 +1,16 @@
 # Python Tkinter  Add Images to Text Box
 # Python Tkinter Agregar imágenes al cuadro de texto
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
 
-root.title('Python Tkinter  Add Images to Text Box')
-root.iconbitmap('Python Tkinter  Add Images to Text Box/icons/panda.ico')
+root.title("Python Tkinter  Add Images to Text Box")
+root.iconbitmap(BASE_DIR / "icons/panda.ico")
 root.geometry("600x600")
 
 # Read Only r
@@ -17,27 +20,37 @@ root.geometry("600x600")
 # Append Only a (end of file)
 # Append and Read a+ (end of file)
 
+
 def open_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter  Add Images to Text Box/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "", title="Open Text File", filetypes=(("Text Files", "*.txt"),)
+    )
     text_file = open(text_file, "r")
     stuff = text_file.read()
 
     my_text.insert(END, stuff)
     text_file.close()
 
+
 def save_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter  Add Images to Text Boxs/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir="Python Tkinter  Add Images to Text Boxs/",
+        title="Open Text File",
+        filetypes=(("Text Files", "*.txt"),),
+    )
     text_file = open(text_file, "w")
     text_file.write(my_text.get(1.0, END))
 
+
 def add_image():
-    # Add Image 
+    # Add Image
     global my_image
-    my_image = PhotoImage(file="Python Tkinter  Add Images to Text Box/images/softwares.png")
+    my_image = PhotoImage(file=BASE_DIR / "images/softwares.png")
     position = my_text.index(INSERT)
     my_text.image_create(position, image=my_image)
 
     my_label.config(text=position)
+
 
 my_frame = Frame(root)
 my_frame.pack(pady=10)
@@ -46,7 +59,15 @@ my_frame.pack(pady=10)
 text_scroll = Scrollbar(my_frame)
 text_scroll.pack(side=RIGHT, fill=Y)
 
-my_text = Text(my_frame, width=40, height=10, font=("Helvetica", 16), selectbackground="red", selectforeground="black", yscrollcommand=text_scroll)
+my_text = Text(
+    my_frame,
+    width=40,
+    height=10,
+    font=("Helvetica", 16),
+    selectbackground="red",
+    selectforeground="black",
+    yscrollcommand=text_scroll,
+)
 my_text.pack()
 
 # Configure our scrollbar

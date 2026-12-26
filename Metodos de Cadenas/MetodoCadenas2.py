@@ -4,14 +4,13 @@
 # Metodos para manipular cadenas
 # Numeros
 
-edad=input("Introduce su edad: ")
+edad = input("Introduce su edad: ")
 
-while (edad.isdigit()==False):
+while not edad.isdigit():
     print("vuelva a ingresar")
-    edadUsuario=input("Introduce su edad: ")
+    edad = input("Introduce su edad: ")
 
-if(int(edad)<18):
+if int(edad) < 18:
     print("No puede pasar")
 else:
     print("Puedes Pasar")
-5

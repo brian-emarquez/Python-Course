@@ -1,18 +1,20 @@
 # Python Tkinter building Out the GUI for our database APP
 # Python Tkinter construyendo la GUI para nuestra aplicación de base de datos
 
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
 import sqlite3
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Building out Database')
-root.iconbitmap('Python Tkinter Building out Database/db.ico')
-root.geometry("400x400") 
+root.title("Python Tkinter Building out Database")
+root.iconbitmap(BASE_DIR / "db.ico")
+root.geometry("400x400")
 
 # Databases
 # Create a database or connect to one
-conn = sqlite3.connect('Python Tkinter Building out Database/address_book.db')
+conn = sqlite3.connect(BASE_DIR / "address_book.db")
 
 # create cursor
 c = conn.cursor()
@@ -27,24 +29,27 @@ c = conn.cursor()
             zipcode integer
             )""")
 '''
+
+
 # Create submit Function For database
 def submit():
 
-    conn = sqlite3.connect('Python Tkinter Building out Database/address_book.db')
-    
-    c = conn.cursor()
-    
-    c.execute("INSERT INTO adreesses VALUES(:f_name, :l_name, :address, :city, :state, :zipcode)",
+    conn = sqlite3.connect(BASE_DIR / "address_book.db")
 
+    c = conn.cursor()
+
+    c.execute(
+        "INSERT INTO adreesses VALUES(:f_name, :l_name, :address, :city, :state, :zipcode)",
         {
-            'f_name': f_name.get(),
-            'l_name': l_name.get(),
-            'address': address.get(),
-            'city': city.get(),
-            'state': state.get(),
-            'zipcode': zipcode.get()
-        })
-    
+            "f_name": f_name.get(),
+            "l_name": l_name.get(),
+            "address": address.get(),
+            "city": city.get(),
+            "state": state.get(),
+            "zipcode": zipcode.get(),
+        },
+    )
+
     conn.commit()
     conn.close()
 
@@ -56,26 +61,29 @@ def submit():
     state.delete(0, END)
     zipcode.delete(0, END)
 
-#Create Query Function
+
+# Create Query Function
+
 
 def query():
-    conn = sqlite3.connect('Python Tkinter Building out Database/address_book.db')
+    conn = sqlite3.connect(BASE_DIR / "address_book.db")
     c = conn.cursor()
 
-    #query the database
+    # query the database
     c.execute("SELECT * , oid FROM adreesses ")
     records = c.fetchall()  # fetchone, fetchmany(45)
     print(records)
 
-    print_records = ''
+    print_records = ""
     for record in records:
         print_records += str(record[0]) + " " + str(record[1]) + "\n"
-    
+
     query_label = Label(root, text=print_records)
     query_label.grid(row=8, column=0, columnspan=2)
 
     conn.commit()
     conn.close()
+
 
 # Create Tsext Box
 f_name = Entry(root, width=30)
@@ -117,7 +125,7 @@ zipcode_label = Label(root, text="Zipcode")
 zipcode_label.grid(row=5, column=0)
 
 
-#Create submit button
+# Create submit button
 submit_btn = Button(root, text="Add record to Database", command=submit)
 submit_btn.grid(row=6, column=0, columnspan=2, pady=10, padx=10, ipadx=100)
 

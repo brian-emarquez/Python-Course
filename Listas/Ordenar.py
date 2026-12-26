@@ -1,13 +1,12 @@
-colors = ['yellow', "red", "black"]
+colors = ["yellow", "red", "black"]
 
-#ordenar alfabeticamente
+# ordenar alfabeticamente
 colors.sort()
 print(colors)
 
-#ordenar alfabeticamente reversa
+# ordenar alfabeticamente reversa
 colors.sort(reverse=True)
 print(colors)
 
-#para optener el indice de un color
-print(colors.index("red"))  #1
-
+# para optener el indice de un color
+print(colors.index("red"))  # 1

@@ -1,10 +1,10 @@
-#Diccionarios
+# Diccionarios
 
 equipo = {
-	10: "Paulo Divala",
-	11: "Luis Medina",
-	12: "Carlos Miranda",
-	13: "Erick Cruz",
+    10: "Paulo Divala",
+    11: "Luis Medina",
+    12: "Carlos Miranda",
+    13: "Erick Cruz",
 }
 
 print()
@@ -14,7 +14,7 @@ print(equipo[11])
 
 # Si no existe el Numero
 
-print(equipo.get(6,"no exixte ese jugador"))
+print(equipo.get(6, "no exixte ese jugador"))
 
 # si se encuentra en el equipo
 
@@ -24,7 +24,7 @@ print(11 in equipo)
 
 print(len(equipo))
 
-#Eliminar todo el equipo
+# Eliminar todo el equipo
 
 equipo.clear()
 print(equipo)

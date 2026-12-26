@@ -1,5 +1,5 @@
-## Documentacion
+# Documentación
 
-![python](../Images/resp1.gif)
+![Python](../Images/resp1.gif)
 
-[Documentacion](https://docs.python.org/3/)
+[Documentación oficial de Python](https://docs.python.org/es/3/)

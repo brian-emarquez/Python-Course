@@ -1,18 +1,19 @@
 # Python Tkinter Build A text Editor VIX - Select All and Clear
 # Python Tkinter Build A editor de texto
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
 from tkinter import font
 from tkinter import colorchooser
-import os, sys
-import win32print
 import win32api
+
+BASE_DIR = Path(__file__).resolve().parent
 
 
 root = Tk()
-root.title('Python Tkinter Build A text Editor VIX')
-root.iconbitmap('Python Tkinter Build A text Editor VIX/icons/document.ico')
+root.title("Python Tkinter Build A text Editor VIX")
+root.iconbitmap(BASE_DIR / "icons/document.ico")
 root.geometry("1000x700")
 
 # Set Variable for opne file name
@@ -22,7 +23,8 @@ open_status_name = False
 global selected
 selected = False
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Create New File Function
 def new_file():
     # Delete previos text
@@ -34,15 +36,25 @@ def new_file():
     global open_status_name
     open_status_name = False
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Open Files
 def open_file():
     # Delete Precios Text
     my_text.delete("1.0", END)
 
     # Grab Filename
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Build A text Editor VIX/documents/", title="Open File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
-    
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "documents/",
+        title="Open File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
+
     # Check to see if there is a file name
     if text_file:
         # Make filename global so we can access it later
@@ -51,12 +63,12 @@ def open_file():
 
     # Updaet status bars
     name = text_file
-    status_bar.config(text=f'{name}         ')
-    name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor VIX/documents/", "")
-    root.title(f'{name} - TextPad!')
+    status_bar.config(text=f"{name}         ")
+    name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+    root.title(f"{name} - TextPad!")
 
     # Open the File
-    text_file = open(text_file, 'r')
+    text_file = open(text_file, "r")
     stuff = text_file.read()
 
     # Close the opened file
@@ -65,24 +77,36 @@ def open_file():
     # Add File textbox
     my_text.insert(END, stuff)
 
-#-------------------------------------------------------------------------------------------------------#
-#Save as file
+
+# -------------------------------------------------------------------------------------------------------#
+# Save as file
 def save_as_file():
-    text_file = filedialog.asksaveasfilename(defaultextension=".*", initialdir="C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor VIX/documents/", title="Save File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
+    text_file = filedialog.asksaveasfilename(
+        defaultextension=".*",
+        initialdir=BASE_DIR / "documents/",
+        title="Save File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
     if text_file:
         # Updates Status Bars
         name = text_file
-        status_bar.config(text=f'{name}         ')
-        name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor VIX/documents/", "")
-        root.title(f'{name} - TextPad!')
-        
+        status_bar.config(text=f"{name}         ")
+        name = name.replace(f"{BASE_DIR.as_posix()}/documents/", "")
+        root.title(f"{name} - TextPad!")
+
         # Save File
         text_file = open(text_file, "w")
         text_file.write(my_text.get(1.0, END))
-        #close the file
+        # close the file
         text_file.close()
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Save File
 def save_file():
     global open_status_name
@@ -90,18 +114,19 @@ def save_file():
         # Save File
         text_file = open(open_status_name, "w")
         text_file.write(my_text.get(1.0, END))
-        #close the file
+        # close the file
         text_file.close()
         # put status
-        status_bar.config(text=f'{open_status_name}         ')
+        status_bar.config(text=f"{open_status_name}         ")
     else:
         save_as_file()
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # cut Text
 def cut_text(e):
     global selected
-    
+
     if e:
         selected = root.clipboard_get()
 
@@ -110,15 +135,16 @@ def cut_text(e):
             selected = my_text.selection_get()
             # Delected selected text from box
             my_text.delete("sel.first", "sel.last")
-            #clear the clipboard then append
+            # clear the clipboard then append
             root.clipboard_clear()
             root.clipboard_append(selected)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # copy Text
 def copy_text(e):
     global selected
-    #CHECK TO SEE IF WE USED KEYBOARD SHORTCUTS
+    # CHECK TO SEE IF WE USED KEYBOARD SHORTCUTS
     if e:
         selected = root.clipboard_get()
 
@@ -128,7 +154,8 @@ def copy_text(e):
         root.clipboard_clear()
         root.clipboard_append(selected)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # paste Text
 def paste_text(e):
     global selected
@@ -139,7 +166,8 @@ def paste_text(e):
             position = my_text.index(INSERT)
             my_text.insert(position, selected)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Bold Text
 def bold_it():
     # Create our font
@@ -159,7 +187,8 @@ def bold_it():
     else:
         my_text.tag_add("bold", "sel.first", "sel.last")
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Italics Text
 def italics_it():
     # Create our font
@@ -179,14 +208,14 @@ def italics_it():
     else:
         my_text.tag_add("italic", "sel.first", "sel.last")
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Change Selected text Color
 def text_color():
 
     # Pick a color
     my_color = colorchooser.askcolor()[1]
     if my_color:
-
         status_bar.config(text=my_color)
 
         # Create our font
@@ -205,53 +234,64 @@ def text_color():
         else:
             my_text.tag_add("colored", "sel.first", "sel.last")
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Change bg color
 def bg_colors():
     my_color = colorchooser.askcolor()[1]
     if my_color:
         my_text.config(bg=my_color)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Change All text color
 def all_text_color():
     my_color = colorchooser.askcolor()[1]
     if my_color:
         my_text.config(bg=my_color)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Print File Fuction
 def print_file():
-    #printer_name = win32print.GetDefaultPrinter()
-    #status_bar.config(text=printer_name) # detencio de nombre de impresora
+    # printer_name = win32print.GetDefaultPrinter()
+    # status_bar.config(text=printer_name) # detencio de nombre de impresora
 
-    file_to_print = filedialog.asksaveasfilename(defaultextension=".*", initialdir="C:/Users/brian/Documents/Python-Course/Python Tkinter Build A text Editor VIX/documents/", title="Save File", filetypes=(("Text Files", "*.txt"), ("HTML Files", "*.html"), ("Python Files", "*.py"), ("All Files", "*.*")))
+    file_to_print = filedialog.asksaveasfilename(
+        defaultextension=".*",
+        initialdir=BASE_DIR / "documents/",
+        title="Save File",
+        filetypes=(
+            ("Text Files", "*.txt"),
+            ("HTML Files", "*.html"),
+            ("Python Files", "*.py"),
+            ("All Files", "*.*"),
+        ),
+    )
 
     if file_to_print:
         win32api.ShellExecute(0, "print", file_to_print, None, ".", 0)
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # Select All text
 def selected_all(e):
     # add sel tag to sel"ect all text
     my_text.tag_add("sel", "1.0", "end")
 
-#-------------------------------------------------------------------------------------------------------#
+
+# -------------------------------------------------------------------------------------------------------#
 # clear All text
 def clear_all(e):
     my_text.delete(1.0, END)
 
 
-
-
-
-
-#-------------------------------------------------------------------------------------------------------#
+# -------------------------------------------------------------------------------------------------------#
 # Create a toolbar frame
 toolbar_frame = Frame(root)
 toolbar_frame.pack(fill=X)
 
-#-------------------------------------------------------------------------------------------------------#
+# -------------------------------------------------------------------------------------------------------#
 # Creare Main Frame
 my_frame = Frame(root)
 my_frame.pack(pady=5)
@@ -261,11 +301,22 @@ text_scroll = Scrollbar(my_frame)
 text_scroll.pack(side=RIGHT, fill=Y)
 
 # Horizontal Scrollbar
-hor_scroll = Scrollbar(my_frame, orient='horizontal')
+hor_scroll = Scrollbar(my_frame, orient="horizontal")
 hor_scroll.pack(side=BOTTOM, fill=X)
 
 # Create Text Box
-my_text = Text(my_frame, width=97, height=25, font=("Helvetica", 16), selectbackground="#4FDECD", selectforeground="black", undo=True, yscrollcommand=text_scroll.set, wrap="none",  xscrollcommand=hor_scroll.set)
+my_text = Text(
+    my_frame,
+    width=97,
+    height=25,
+    font=("Helvetica", 16),
+    selectbackground="#4FDECD",
+    selectforeground="black",
+    undo=True,
+    yscrollcommand=text_scroll.set,
+    wrap="none",
+    xscrollcommand=hor_scroll.set,
+)
 my_text.pack()
 
 # Configure our Scroolbar
@@ -276,7 +327,7 @@ hor_scroll.config(command=my_text.xview)
 my_menu = Menu(root)
 root.config(menu=my_menu)
 
-#A Add File Menu
+# A Add File Menu
 file_menu = Menu(my_menu, tearoff=False)
 my_menu.add_cascade(label="File", menu=file_menu)
 file_menu.add_command(label="New", command=new_file)
@@ -298,7 +349,9 @@ edit_menu.add_separator()
 edit_menu.add_command(label="Undo", command=my_text.edit_undo, accelerator="(Ctrl+z)")
 edit_menu.add_command(label="Redo", command=my_text.edit_redo, accelerator="(Ctrl+y)")
 edit_menu.add_separator()
-edit_menu.add_command(label="Select All", command=lambda: selected_all(True), accelerator="(Ctrl+a)")
+edit_menu.add_command(
+    label="Select All", command=lambda: selected_all(True), accelerator="(Ctrl+a)"
+)
 edit_menu.add_command(label="Clear", command=lambda: clear_all(True), accelerator="(Ctrl+x)")
 
 
@@ -315,9 +368,9 @@ status_bar = Label(root, text="Ready        ", anchor=E)
 status_bar.pack(fill=X, side=BOTTOM, ipady=15)
 
 # Edit Bindings
-root.bind('<Control-Key-x>', cut_text)
-root.bind('<Control-Key-c>', copy_text)
-root.bind('<Control-Key-v>', paste_text)
+root.bind("<Control-Key-x>", cut_text)
+root.bind("<Control-Key-c>", copy_text)
+root.bind("<Control-Key-v>", paste_text)
 
 
 # Select Binding

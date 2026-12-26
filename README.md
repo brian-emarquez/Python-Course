@@ -68,17 +68,17 @@ En Linux o macOS, el entorno se activa con `source .venv/bin/activate`.
 python "Dado/dicestimulator.py"
 ```
 
-Las comillas son necesarias cuando el nombre de la carpeta tiene espacios. Algunos ejemplos cargan imágenes, iconos o bases de datos con rutas relativas: si aparece un error de archivo no encontrado, entra primero en la carpeta del ejemplo y ejecútalo desde ahí.
+Las comillas son necesarias cuando el nombre de la carpeta tiene espacios. Los ejemplos encuentran sus imágenes, iconos y bases de datos desde cualquier carpeta. Los proyectos de Qt son la excepción: ejecútalos desde su propia carpeta.
 
 ### Librerías
 
-Los temas básicos no necesitan instalar nada. Para el resto, instala solo lo que uses:
+Los temas básicos no necesitan instalar nada. Para el resto, instala solo lo que uses, o casi todo a la vez con `pip install -r requirements.txt` (no incluye Qt, Cufflinks ni la voz con IA):
 
 | Para qué | Comando |
 |---|---|
 | Imágenes en Tkinter | `pip install pillow` |
 | Calendario, HTML y PDF en Tkinter | `pip install tkcalendar tkhtmlview PyPDF2` |
-| Audio y reproductor MP3 | `pip install pygame mutagen` |
+| Audio y reproductor MP3 | `pip install pygame-ce mutagen` |
 | Excel y análisis de datos | `pip install openpyxl pandas numpy matplotlib` |
 | MySQL | `pip install mysql-connector-python` |
 | MariaDB | `pip install mariadb` |
@@ -89,6 +89,31 @@ Los temas básicos no necesitan instalar nada. Para el resto, instala solo lo qu
 | Gráficos interactivos | `pip install plotly cufflinks` |
 | Automatización | `pip install psutil schedule pywhatkit twilio pywin32` |
 | Descarga de videos | `pip install yt-dlp` |
+
+### Claves y contraseñas
+
+Los ejemplos que usan servicios externos leen sus datos de variables de entorno, para no guardarlos en el código:
+
+| Variable | Dónde se usa |
+|---|---|
+| `DB_PASSWORD` | Contraseña de MySQL, MariaDB y SQL Server |
+| `AIRNOW_API_KEY` | Aplicaciones del clima ([clave gratuita](https://docs.airnowapi.org/)) |
+| `WHATSAPP_NUMERO` | Número de destino en `sendWhatsApp/whatsapp.py` |
+| `TWILIO_ACCOUNT_SID` y `TWILIO_AUTH_TOKEN` | Mensajes con Twilio |
+
+```powershell
+$env:DB_PASSWORD = "tu_contraseña"
+```
+
+### Revisar el código
+
+El estilo se comprueba con [Ruff](https://docs.astral.sh/ruff/), también en cada push:
+
+```powershell
+pip install ruff
+ruff check .
+ruff format .
+```
 
 ## Temario
 
@@ -140,6 +165,7 @@ Una función lambda es una función pequeña y anónima. Se escribe en una sola 
 def suma(x, y):
     return x + y
 
+
 # La misma función como lambda
 suma_lambda = lambda x, y: x + y
 
@@ -152,7 +178,7 @@ Su uso más habitual es pasarla como argumento a otra función:
 numeros = [1, 2, 3, 4]
 
 pares = list(filter(lambda n: n % 2 == 0, numeros))  # [2, 4]
-dobles = list(map(lambda n: n * 2, numeros))         # [2, 4, 6, 8]
+dobles = list(map(lambda n: n * 2, numeros))  # [2, 4, 6, 8]
 ```
 
 También sirve para transformar una columna de pandas sin escribir un bucle:

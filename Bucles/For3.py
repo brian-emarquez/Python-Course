@@ -1,7 +1,7 @@
-#Example Python (FOR 3)
+# Example Python (FOR 3)
 print("============================================================================")
 veces = 4
-#veces = int(input("¿Cuántas veces quieres que te hola? "))
+# veces = int(input("¿Cuántas veces quieres que te hola? "))
 
 for i in range(veces):
     print("Hola ", end="")
@@ -22,6 +22,6 @@ for i in range(1, 6):
     if i % 2 == 0:
         encontrado = True
 if encontrado:
-    print(f"Entre 1 y 5 hay al menos un múltiplo de 2.")
+    print("Entre 1 y 5 hay al menos un múltiplo de 2.")
 else:
-    print(f"Entre 1 y 5 no hay ningún múltiplo de 2.")
+    print("Entre 1 y 5 no hay ningún múltiplo de 2.")

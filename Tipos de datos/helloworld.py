@@ -1,3 +1,2 @@
-#mi primer hola mundo en python
-print ("hello world")
-
+# mi primer hola mundo en python
+print("hello world")

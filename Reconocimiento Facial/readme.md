@@ -1,13 +1,5 @@
-## Reconocimiento Facial
+# Reconocimiento facial
 
--    OpenCV2
-
-```
-pip install opencv-python
-```
-
-- Imutils
-
-```
-pip install imutils
+```powershell
+pip install opencv-python imutils
 ```

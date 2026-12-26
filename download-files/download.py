@@ -30,10 +30,10 @@ def descargar_contenido(
         "noplaylist": True,
         "quiet": False,
         "ignoreerrors": False,
-        "retries": 5,                # reintenta si falla la red
+        "retries": 5,  # reintenta si falla la red
         "socket_timeout": 20,
         "restrictfilenames": False,  # permite títulos con acentos
-        "user_agent": (             # algunas webs bloquean bots por defecto
+        "user_agent": (  # algunas webs bloquean bots por defecto
             "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
             "AppleWebKit/537.36 (KHTML, like Gecko) "
             "Chrome/120.0.0.0 Safari/537.36"
@@ -41,11 +41,13 @@ def descargar_contenido(
     }
 
     if solo_audio and tiene_ffmpeg:
-        opciones["postprocessors"] = [{
-            "key": "FFmpegExtractAudio",
-            "preferredcodec": "mp3",
-            "preferredquality": "192",
-        }]
+        opciones["postprocessors"] = [
+            {
+                "key": "FFmpegExtractAudio",
+                "preferredcodec": "mp3",
+                "preferredquality": "192",
+            }
+        ]
 
     # Si el sitio pide login, descomenta esto y usa tu navegador ya autenticado:
     # opciones["cookiesfrombrowser"] = ("chrome",)  # o ("firefox",), ("edge",)...

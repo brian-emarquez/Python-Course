@@ -1,6 +1,8 @@
-### Keylogger
+# Keylogger
 
-```python
+Solo con fines educativos y en equipos propios.
+
+```powershell
 pip install pynput
 ```
 

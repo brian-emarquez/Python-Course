@@ -1,15 +1,17 @@
 # MODULOS DE NOSOTROS MISMOS
-#python modules
-#modulos de internet
-#modulo de Python
+# python modules
+# modulos de internet
+# modulo de Python
 
 import datetime
-print(datetime.date.today())#muestra la fecha
-print(datetime.timedelta(minutes= 70))#cambio a minutos
+
+print(datetime.date.today())  # muestra la fecha
+print(datetime.timedelta(minutes=70))  # cambio a minutos
 
 print("================================================================")
 
-from datetime import timedelta,date
+from datetime import date
+
 print(date.today())
 
 print("MYMATH====================================================")
@@ -20,5 +22,4 @@ print("MYMATH====================================================")
 import mymath
 
 mymath.sumar(20, 30)
-#mymath.restar(20, 30)
-
+# mymath.restar(20, 30)

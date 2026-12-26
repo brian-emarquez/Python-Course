@@ -1,13 +1,16 @@
 # Python Tkinter Undo and Redo Text Button
 # Botón de deshacer y rehacer texto de Python Tkinter
 
+from pathlib import Path
 from tkinter import *
 from tkinter import filedialog
 from tkinter import font
 
+BASE_DIR = Path(__file__).resolve().parent
+
 root = Tk()
-root.title('Python Tkinter Undo and Redo Text Button')
-root.iconbitmap('Python Tkinter Undo and Redo Text Button/icons/panda.ico')
+root.title("Python Tkinter Undo and Redo Text Button")
+root.iconbitmap(BASE_DIR / "icons/panda.ico")
 root.geometry("600x650")
 
 # Read Only r
@@ -17,36 +20,45 @@ root.geometry("600x650")
 # Append Only a (end of file)
 # Append and Read a+ (end of file)
 
-#----------------------------------------------------------------------------Function--------------------------------------------------------------------------#
+
+# ----------------------------------------------------------------------------Function--------------------------------------------------------------------------#
 def open_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Undo and Redo Text Button/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "", title="Open Text File", filetypes=(("Text Files", "*.txt"),)
+    )
     name = text_file
-    name = name.replace("C:/Users/brian/Documents/Python-Course/Python Tkinter Undo and Redo Text Button/", "")
+    name = name.replace(f"{BASE_DIR.as_posix()}/", "")
     text_file = open(text_file, "r")
     stuff = text_file.read()
 
     my_text.insert(END, stuff)
     text_file.close()
 
-    root.title(f'{name} -Texpad' )
+    root.title(f"{name} -Texpad")
+
 
 def save_txt():
-    text_file = filedialog.askopenfilename(initialdir="Python Tkinter Undo and Redo Text Button/", title ="Open Text File", filetypes=(("Text Files", "*.txt"),))
+    text_file = filedialog.askopenfilename(
+        initialdir=BASE_DIR / "", title="Open Text File", filetypes=(("Text Files", "*.txt"),)
+    )
     text_file = open(text_file, "w")
     text_file.write(my_text.get(1.0, END))
 
+
 def add_image():
-    # Add Image 
+    # Add Image
     global my_image
-    my_image = PhotoImage(file="Python Tkinter Undo and Redo Text Button/images/softwares.png")
+    my_image = PhotoImage(file=BASE_DIR / "images/softwares.png")
     position = my_text.index(INSERT)
     my_text.image_create(position, image=my_image)
 
     my_label.config(text=position)
 
+
 def select_text():
     selected = my_text.selection_get()
     my_label.config(text=selected)
+
 
 def bolder():
     bold_font = font.Font(my_text, my_text.cget("font"))
@@ -55,7 +67,7 @@ def bolder():
     my_text.tag_configure("bold", font=bold_font)
 
     current_tags = my_text.tag_names("sel.first")
-    
+
     if "bold" in current_tags:
         my_text.tag_remove("bold", "sel.first", "sel.last")
     else:
@@ -63,20 +75,21 @@ def bolder():
 
 
 def italics_it():
-    
+
     italic_font = font.Font(my_text, my_text.cget("font"))
     italic_font.configure(slant="italic")
 
     my_text.tag_configure("italic", font=italic_font)
 
     current_tags = my_text.tag_names("sel.first")
-    
+
     if "italic" in current_tags:
         my_text.tag_remove("italic", "sel.first", "sel.last")
     else:
         my_text.tag_add("italic", "sel.first", "sel.last")
 
-#-------------------------------------------------Frame-------------------------------------------------------#
+
+# -------------------------------------------------Frame-------------------------------------------------------#
 my_frame = Frame(root)
 my_frame.pack(pady=10)
 
@@ -84,7 +97,16 @@ my_frame.pack(pady=10)
 text_scroll = Scrollbar(my_frame)
 text_scroll.pack(side=RIGHT, fill=Y)
 
-my_text = Text(my_frame, width=40, height=10, font=("Helvetica", 16), selectbackground="green", selectforeground="black", yscrollcommand=text_scroll.set, undo=True)
+my_text = Text(
+    my_frame,
+    width=40,
+    height=10,
+    font=("Helvetica", 16),
+    selectbackground="green",
+    selectforeground="black",
+    yscrollcommand=text_scroll.set,
+    undo=True,
+)
 my_text.pack()
 
 # Configure our scrollbar

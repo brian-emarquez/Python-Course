@@ -1,12 +1,14 @@
 # Python Tkinter ListBox
-# 
+#
 
+from pathlib import Path
 from tkinter import *
-from PIL import ImageTk, Image
+
+BASE_DIR = Path(__file__).resolve().parent
 
 root = Tk()
-root.title('Python Tkinter List Boxes')
-root.iconbitmap('Python Tkinter List Boxes/avatar.ico')
+root.title("Python Tkinter List Boxes")
+root.iconbitmap(BASE_DIR / "avatar.ico")
 root.geometry("400x400")
 
 # List Box
@@ -25,12 +27,15 @@ my_list = ["One", "Two", "Three"]
 for item in my_list:
     my_listbox.insert(END, item)
 
+
 def delete():
     my_listbox.delete(ANCHOR)
-    my_label.config(text='')
+    my_label.config(text="")
+
 
 def select():
     my_label.config(text=my_listbox.get(ANCHOR))
+
 
 my_button = Button(root, text="Delete", command=delete)
 my_button.pack(pady=10)
@@ -39,7 +44,10 @@ my_button2 = Button(root, text="Select", command=select)
 my_button2.pack(pady=10)
 
 global my_label
-my_label = Label(root, text="", )
+my_label = Label(
+    root,
+    text="",
+)
 my_label.pack(pady=5)
 
 root.mainloop()

@@ -1,0 +1,22 @@
+# Configuración de Ruff: https://docs.astral.sh/ruff/
+[tool.ruff]
+target-version = "py310"
+line-length = 100
+extend-exclude = [
+    "QT-*",     # código generado por Qt Designer
+    "*.ipynb",
+]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "W"]
+ignore = [
+    "E402",  # imports fuera del inicio en algunos ejemplos
+    "E712",  # comparaciones con True y False en ejercicios básicos
+    "E731",  # los ejemplos de lambda las asignan a variables
+    "E741",  # nombres de variable cortos
+    "F403",  # los ejemplos de Tkinter usan "from tkinter import *"
+    "F405",
+    "F841",  # variables declaradas solo como demostración
+    "W291",  # espacios finales dentro de textos de varias líneas
+    "W293",
+]

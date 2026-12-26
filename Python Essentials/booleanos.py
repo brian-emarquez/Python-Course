@@ -9,6 +9,3 @@ if myVariable:
     print("El resultado fue verdadero")
 else:
     print("el resultado fue falso")
-    
-
-

@@ -1,20 +1,24 @@
-#----------------------------------------------------------#
+# ----------------------------------------------------------#
 # Python Tkinter Tic Tac Toe Game
-#----------------------------------------------------------#
+# ----------------------------------------------------------#
 
+from pathlib import Path
 from tkinter import *
 from tkinter import messagebox
+
+BASE_DIR = Path(__file__).resolve().parent
 
 
 root = Tk()
 
-root.title('Python Tkinter Tic Tac Toe Game')
-root.iconbitmap('Python Tkinter Tic Tac Toe Game/Icons/tic-tac-toe.ico')
-#root.geometry("500x400")
+root.title("Python Tkinter Tic Tac Toe Game")
+root.iconbitmap(BASE_DIR / "Icons/tic-tac-toe.ico")
+# root.geometry("500x400")
 
 # X starts so true
 clicked = True
-count = 0 
+count = 0
+
 
 # disable all the buttons
 def disable_all_buttons():
@@ -28,6 +32,7 @@ def disable_all_buttons():
     b7.config(state=DISABLED)
     b8.config(state=DISABLED)
     b9.config(state=DISABLED)
+
 
 # Check to see if someone won
 def checkifwon():
@@ -133,8 +138,8 @@ def checkifwon():
         disable_all_buttons()
 
     elif b2["text"] == "O" and b5["text"] == "O" and b8["text"] == "O":
-        b2.config(bg="red")     
-        b5.config(bg="red") 
+        b2.config(bg="red")
+        b5.config(bg="red")
         b8.config(bg="red")
         winner = True
         messagebox.showinfo("Tic Tac Toe", "O Es el ganador!!")
@@ -165,13 +170,13 @@ def checkifwon():
         disable_all_buttons()
 
     # Creck if Tie
-    if count == 9 and winner ==False:
-        messagebox.showinfo("Tic Tac Toe", "Es un Empate" )
+    if count == 9 and winner == False:
+        messagebox.showinfo("Tic Tac Toe", "Es un Empate")
         disable_all_buttons()
 
 
 # Button clicked function
-def  b_click(b):
+def b_click(b):
     global clicked, count
 
     if b["text"] == " " and clicked == True:
@@ -186,7 +191,10 @@ def  b_click(b):
         count += 1
         checkifwon()
     else:
-        messagebox.showerror("Tic Tac Toe", "Hey ! the box has ready been selected○\nPick Another Box...")
+        messagebox.showerror(
+            "Tic Tac Toe", "Hey ! the box has ready been selected○\nPick Another Box..."
+        )
+
 
 # Start the game Over
 def reset():
@@ -196,17 +204,89 @@ def reset():
     clicked = True
     count = 0
 
-    b1 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b1))
-    b2 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b2))
-    b3 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b3))
+    b1 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b1),
+    )
+    b2 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b2),
+    )
+    b3 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b3),
+    )
 
-    b4 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b4))
-    b5 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b5))
-    b6 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b6))
+    b4 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b4),
+    )
+    b5 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b5),
+    )
+    b6 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b6),
+    )
 
-    b7 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b7))
-    b8 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b8))
-    b9 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b9))
+    b7 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b7),
+    )
+    b8 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b8),
+    )
+    b9 = Button(
+        root,
+        text=" ",
+        font=("Helvetica", 20),
+        height=3,
+        width=6,
+        bg="SystemButtonFace",
+        command=lambda: b_click(b9),
+    )
 
     # Grid our buttons to the screen
     b1.grid(row=0, column=0)
@@ -221,18 +301,91 @@ def reset():
     b8.grid(row=2, column=1)
     b9.grid(row=2, column=2)
 
+
 # Build our Buttons
-b1 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b1))
-b2 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b2))
-b3 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b3))
+b1 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b1),
+)
+b2 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b2),
+)
+b3 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b3),
+)
 
-b4 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b4))
-b5 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b5))
-b6 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b6))
+b4 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b4),
+)
+b5 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b5),
+)
+b6 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b6),
+)
 
-b7 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b7))
-b8 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b8))
-b9 = Button(root, text=" ", font=("Helvetica", 20), height=3, width=6, bg="SystemButtonFace", command=lambda: b_click(b9))
+b7 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b7),
+)
+b8 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b8),
+)
+b9 = Button(
+    root,
+    text=" ",
+    font=("Helvetica", 20),
+    height=3,
+    width=6,
+    bg="SystemButtonFace",
+    command=lambda: b_click(b9),
+)
 
 # Grid our buttons to the screen
 b1.grid(row=0, column=0)
