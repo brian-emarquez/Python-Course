@@ -1,2 +1,32 @@
-__pycache__/*
-.vs/*
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+entornoQt/
+
+# Compilados e instaladores
+build/
+dist/
+geographic_install/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editores y sistema
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Claves y datos locales
+.env
+PyWhatKit_DB.txt
+
+# Videos descargados
+descargas/
